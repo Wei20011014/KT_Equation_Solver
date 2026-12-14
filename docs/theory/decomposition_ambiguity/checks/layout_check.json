@@ -1,0 +1,16 @@
+{
+  "pages": 26,
+  "boundary_issues": [],
+  "unresolved_references": 0,
+  "unique_labels": 118,
+  "original_input_hashes_unchanged": true,
+  "latex_warnings": 0,
+  "changed_pages_since_first_visual_review": [
+    2,
+    3,
+    4,
+    22,
+    23,
+    25
+  ]
+}

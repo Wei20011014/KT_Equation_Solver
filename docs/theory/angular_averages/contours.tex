@@ -1,0 +1,372 @@
+\section{Contour deformation and numerical angular integration}
+\label{sec:explicit-hat-contours}
+
+The explicit hat functions in the new appendix are linear combinations of
+moments of one crossed-channel SVF at a time. Their algebraic coefficients do
+not change under analytic continuation; the integration contour does. The
+angular averages must be continued from a nondecay region to the physical
+parent mass with
+\begin{equation}
+ M^2\longrightarrow M^2+i\epsilon,\qquad \epsilon>0,
+ \qquad M=M_{D_1},\quad m=M_D,\quad p=m_\pi.
+ \label{eq:hc-parent}
+\end{equation}
+The limit is taken after the required integrations. This is the usual
+Khuri--Treiman prescription; the associated pseudothreshold singularities
+are discussed, for example, by Gasser and Rusetsky,
+\textit{Eur. Phys. J. C} \textbf{78} (2018) 906,
+DOI: 10.1140/epjc/s10052-018-6378-8, Secs.~1 and 3.
+
+The supplied Stoffer example, Sec.~3.4, exploits analyticity inside an egg
+whose interior lies below the crossed threshold. In the present decay the
+egg intersects a crossed unitarity cut. Consequently, two paths with the
+same endpoints are equivalent only if one can be continuously deformed into
+the other without crossing that cut. In particular, a straight angular
+path and an arbitrary route along either side of the egg are not generally
+equivalent.
+
+\subsection{One formula for all crossed-source moments}
+Define
+\begin{align}
+ \Sigma_0&=M^2+m^2+2p^2,& A&=(M^2-p^2)(m^2-p^2),\notag\\
+ s_\pi&=4p^2,&s_D&=(m+p)^2,\notag\\
+ K_s(s)&=\sigma_\pi(s)\lambda^{1/2}(s,M^2,m^2),&
+ K_D(q)&=\frac{\lambda^{1/2}(q,M^2,p^2)
+                       \lambda^{1/2}(q,m^2,p^2)}{q}.
+ \label{eq:hc-notation}
+\end{align}
+Here $q$ denotes the direct-channel invariant, not a three-momentum, and
+$K_s=4Xq_\pi$, $K_D=4p_tq_t$ in the earlier notation.
+Every crossed argument has the affine form
+\begin{equation}
+ x(q,z)=\frac{C_x(q)+\eta_x K_q(q)z}{2},\qquad
+ x_\pm(q)=\frac{C_x(q)\pm K_q(q)}2,\qquad
+ z_\eta(x)=\eta_x\frac{2x-C_x(q)}{K_q(q)}.
+ \label{eq:hc-affine}
+\end{equation}
+The signs on $x_\pm$ are algebraic endpoint labels, not labels for $z=\pm1$.
+The complete dictionary is
+\begin{center}
+\begin{tabular}{ccccc}
+\hline
+Direct variable & Crossed argument & $C_x$ & $\eta_x$ & Threshold $x_{\rm th}$\\
+\hline
+$s$ & $t$ & $\Sigma_0-s$ & $-1$ & $s_D$\\
+$s$ & $u$ & $\Sigma_0-s$ & $+1$ & $s_D$\\
+$t$ & $s$ & $\Sigma_0-t-A/t$ & $+1$ & $s_\pi$\\
+$t$ & $u$ & $\Sigma_0-t+A/t$ & $-1$ & $s_D$\\
+$u$ & $s$ & $\Sigma_0-u-A/u$ & $+1$ & $s_\pi$\\
+$u$ & $t$ & $\Sigma_0-u+A/u$ & $-1$ & $s_D$\\
+\hline
+\end{tabular}
+\end{center}
+For any SVF $H$ and nonnegative integer $n$, define its continued moment by
+\begin{equation}
+ \boxed{\displaystyle
+ \langle z^nH\rangle_q^x(q)
+ =\frac1{K_q(q)}\int_{\mathcal C_x(q)}
+       dx\,[z_\eta(x)]^n H(x),\qquad
+       \mathcal C_x:x_-\longrightarrow x_+.}
+ \label{eq:hc-moment}
+\end{equation}
+Before continuation this equals $\tfrac12\int_{-1}^1dz\,z^nH(x(q,z))$.
+For $\eta_x=-1$, reversing the endpoints cancels the minus sign in
+$dz/dx$; there is no extra overall minus sign in
+\eqref{eq:hc-moment}. The same equation holds for a polynomial weight $W(z)$
+by replacing $z^n$ with $W(z)$.
+
+\subsection{Sheet, endpoint migration, and deformation windows}
+For the parent-recoil square root the continued sheet is
+\begin{equation}
+ K_q(q)=
+ \begin{cases}
+ +|K_q(q)|,&q_{\rm th}<q<a_q,\\
+ +i|K_q(q)|,&a_q<q<b_q,\\
+ -|K_q(q)|,&q>b_q,
+ \end{cases}\qquad
+ \begin{array}{c|ccc}
+ q&q_{\rm th}&a_q&b_q\\\hline
+ s&s_\pi&(M-m)^2&(M+m)^2\\
+ t,u&s_D&(M-p)^2&(M+p)^2
+ \end{array}
+ \label{eq:hc-root-sheet}
+\end{equation}
+An unambiguous finite-$\epsilon$ implementation uses
+$M_\epsilon=\sqrt{M^2+i\epsilon}$ and
+\begin{equation}
+ \lambda^{1/2}(q,M_\epsilon^2,m_r^2)
+ =\sqrt{(M_\epsilon-m_r)^2-q}\,
+  \sqrt{(M_\epsilon+m_r)^2-q},
+ \qquad m_r=m\ \hbox{or}\ p,
+ \label{eq:hc-factor-root}
+\end{equation}
+where the two individual square roots are principal roots. It gives
+\eqref{eq:hc-root-sheet} for real $q$; taking a principal square root of
+$\lambda$ afresh at each point would lose the sign above $b_q$.
+
+Below $a_q$, the upper algebraic endpoint stays on the upper rim.
+The lower endpoint touches the crossed threshold at $q_c$ and then moves
+onto the lower rim:
+\begin{equation}
+ x_+\in\hbox{upper rim},\qquad
+ x_-\in
+ \begin{cases}
+ \hbox{upper rim},&q<q_c,\\
+ \hbox{lower rim},&q_c<q<a_q.
+ \end{cases}
+ \label{eq:hc-rims}
+\end{equation}
+This follows directly by expanding the endpoints in $\epsilon$. With
+\begin{align}
+ \chi_s(s)&=\sigma_\pi(s)
+ \frac{M^2-s-m^2}{\lambda^{1/2}(s,M^2,m^2)},\notag\\
+ \chi_D(q)&=\frac{\lambda^{1/2}(q,m^2,p^2)}q
+ \frac{M^2-q-p^2}{\lambda^{1/2}(q,M^2,p^2)},
+\end{align}
+the coefficients of $i\epsilon$ in $2x_\pm$ are
+$1\pm\chi_s$, $1-(m^2-p^2)/q\pm\chi_D$, and
+$1+(m^2-p^2)/q\pm\chi_D$, for the three source types below.
+Setting the minus-endpoint coefficient to zero gives
+\begin{align}
+ s_c^{D}&=\frac{p(M^2-m^2)}{m+p},
+ &&x_-(s_c^D)=s_D,\notag\\
+ q_c^{\pi}&=\frac{M^2+m^2-2p^2}{2},
+ &&x_-(q_c^\pi)=s_\pi,\notag\\
+ q_c^{D}&=\frac{m(M^2-p^2)-p(m^2-p^2)}{m+p},
+ &&x_-(q_c^D)=s_D\quad(q=t,u).
+ \label{eq:hc-critical-starts}
+\end{align}
+The first line concerns $s$-channel projections of $D\pi$ SVFs; the last
+two concern $t$- or $u$-channel projections of $\pi\pi$ and $D\pi$ SVFs,
+respectively. Thus deformation already starts below the direct
+pseudothreshold, while the algebraic endpoints are still real.
+
+In the egg region $a_q<q<b_q$, $x_-$ lies below and $x_+$ above the real
+axis. Their straight connecting segment intersects the cut as long as
+$C_x(q)/2\geq x_{\rm th}$. The endpoints of this interval are
+\begin{align}
+ s_d^D&=\Sigma_0-2s_D,\notag\\
+ q_d^\pi&=\frac{\Sigma_0-2s_\pi+
+       \sqrt{(\Sigma_0-2s_\pi)^2-4A}}2,\notag\\
+ q_d^D&=\frac{\Sigma_0-2s_D+
+       \sqrt{(\Sigma_0-2s_D)^2+4A}}2.
+ \label{eq:hc-critical-ends}
+\end{align}
+The roots shown are the ones in the respective egg regions for the project
+masses. The other quadratic root for $q_d^\pi$ is outside that region.
+For $M=2.420$, $m=1.867$, $p=0.13957039$ in GeV, the resulting locations
+are
+\begin{center}
+\begin{tabular}{lrrrr}
+\hline
+Projection/source & $q_c$ & $a_q$ & $q_d$ & $b_q$\\
+\hline
+$s\leftarrow D\pi$ &0.164899&0.305809&1.328399&18.378369\\
+$t,u\leftarrow\pi\pi$&4.651565&5.200359&5.634435&6.551401\\
+$t,u\leftarrow D\pi$ &5.189825&5.200359&5.210973&6.551401\\
+\hline
+\end{tabular}
+\end{center}
+All entries have units GeV$^2$; $s_\pi=0.0779196$ and
+$s_D=4.0263247$ GeV$^2$. The deformation windows are $q_c<q\leq q_d$,
+with limiting prescriptions at $q_c$ and $a_q$. In particular the two
+crossed sources in a $D\pi$ hat have substantially different windows.
+
+\subsection{Contours that avoid the cut}
+Write $G_n(x)=[z_\eta(x)]^nH(x)$. The following prescription implements the
+homotopy selected by \eqref{eq:hc-parent}.
+\begin{enumerate}
+\item For $q_{\rm th}<q<q_c$, join $x_-+i0$ to $x_++i0$ on the upper rim.
+With finite $\epsilon$ this is a path above the cut. In the boundary-value
+limit use the analytic upper-rim evaluator.
+\item For $q_c<q<a_q$, use a path from the lower-rim endpoint to the upper-rim
+endpoint around the \emph{left} side of $x_{\rm th}$. Its collapsed form is
+\begin{equation}
+ \int_{\mathcal C_x}G_n(x)\,dx
+ =\int_{x_-}^{x_{\rm th}}G_n(x-i0)\,dx
+  +\int_{x_{\rm th}}^{x_+}G_n(x+i0)\,dx.
+ \label{eq:hc-two-rims}
+\end{equation}
+The apparent threshold contact is only an improper-limit representation.
+Equivalently this is the ordinary upper-rim segment plus
+$\int_{x_{\rm th}}^{x_-}[G_n(x+i0)-G_n(x-i0)]dx$.
+That extra discontinuity contribution cannot be dropped.
+\item For $a_q<q\leq q_d$, the straight vertical segment is forbidden.
+Choose a real point $x_0<x_{\rm th}$ in an analytic neighborhood below
+threshold and use
+\begin{equation}
+ \mathcal C_x:\quad x_-\longrightarrow x_0\longrightarrow x_+.
+ \label{eq:hc-clearance-path}
+\end{equation}
+Both open segments remain in their respective half-planes and their join
+lies below the cut. The same path, with finite-$\epsilon$ endpoints, also
+implements item 2 without ever touching the threshold.
+\item For $q_d<q<b_q$, the straight segment crosses the real axis below
+threshold and is permitted. For $q>b_q$ the endpoints are real below the
+crossed cut; their reversed algebraic order is already handled by the
+negative $K_q$. Retain the analytic-continuation definition at all
+boundaries.
+\end{enumerate}
+These rules assume the SVFs have the stated right-hand cuts and no
+additional first-sheet singularity in the deformation domain. Any explicit
+pole or additional cut included in a future model must also be avoided.
+For the path \eqref{eq:hc-clearance-path}, an immediately usable quadrature is
+\begin{align}
+ \langle z^nH\rangle_q^x
+ =\frac1{K_q}\Bigg[&(x_0-x_-)
+   \int_0^1dr\,G_n\bigl(x_-+r(x_0-x_-)\bigr)\notag\\
+ &+(x_+-x_0)
+   \int_0^1dr\,G_n\bigl(x_0+r(x_+-x_0)\bigr)\Bigg].
+ \label{eq:hc-piecewise-quadrature}
+\end{align}
+Moving $x_0$ within the same below-threshold analytic region changes no
+exact result. It is therefore a useful numerical accuracy check, not a fit
+parameter. One may round the corner at $x_0$ without changing the integral.
+
+\begin{figure}[htbp]
+ \centering
+ \includegraphics[width=0.98\linewidth]{hat_contour_rims.pdf}
+ \caption{Two complementary pictures of the required deformation.
+ Left: after $q_c$ and below $a_q$, the endpoints lie on opposite rims.
+ The arrows follow the canonical orientation $x_-\to x_+$; imaginary
+ offsets are enlarged for visibility. Right: in the egg region before
+ $q_d$, the straight path crosses the cut (dashed), whereas a path through
+ $x_0<x_{\rm th}$ stays on the correct first sheet. The dotted route
+ denotes an equivalent deformation.}
+ \label{fig:hc-rims}
+\end{figure}
+
+\subsection{A reusable one-dimensional egg-border representation}
+The reference's idea of caching SVFs along an egg boundary can still be
+used, provided the chosen border route avoids the cut. For
+$a_q<q<b_q$, define
+\begin{equation}
+ x_\pm(\xi)=\frac{C_x(\xi)\pm K_q(\xi)}2,
+ \qquad q\leq\xi\leq b_q.
+\end{equation}
+For the present masses, the two border curves join at
+$x_b=C_x(b_q)/2<x_{\rm th}$. Thus the route
+$x_-(q)\to x_b\to x_+(q)$ is legal and gives
+\begin{align}
+ \langle z^nH\rangle_q^x(q)=\frac1{K_q(q)}\int_q^{b_q}d\xi\,
+ \Bigl\{&x_-'(\xi)[z_\eta(x_-(\xi))]^nH(x_-(\xi))\notag\\
+ &-x_+'(\xi)[z_\eta(x_+(\xi))]^nH(x_+(\xi))\Bigr\}.
+ \label{eq:hc-egg-integral}
+\end{align}
+The $z_\eta$ in this integrand is always the inverse map at the fixed
+external $q$, not at $\xi$. In particular
+\begin{equation}
+ z_\eta(x_\pm(\xi))
+ =\eta_x\frac{C_x(\xi)-C_x(q)\pm K_q(\xi)}{K_q(q)},\qquad
+ x_\pm'(\xi)=\tfrac12[C_x'(\xi)\pm K_q'(\xi)].
+ \label{eq:hc-egg-kernels}
+\end{equation}
+For implementation, $C'= -1$ for an $s$ projection and
+$C'=-1\pm A/\xi^2$ for the $\pi\pi$/$D\pi$ source in a $D\pi$
+projection, respectively. Useful derivative forms are
+\begin{align}
+ \frac{K_s'}{K_s}
+ &=\frac{\xi-M^2-m^2}{\lambda(\xi,M^2,m^2)}
+   +\frac{2p^2}{\xi(\xi-4p^2)},\notag\\
+ \frac{K_D'}{K_D}
+ &=\frac{\xi-M^2-p^2}{\lambda(\xi,M^2,p^2)}
+   +\frac{\xi-m^2-p^2}{\lambda(\xi,m^2,p^2)}-\frac1\xi.
+\end{align}
+The square-root endpoint behavior of these derivatives is removed by
+\begin{equation}
+ \xi=a_q+(b_q-a_q)\sin^2\theta,\quad
+ \theta_q=\arcsin\sqrt{\frac{q-a_q}{b_q-a_q}},\quad
+ \theta_q\leq\theta\leq\frac\pi2.
+ \label{eq:hc-egg-parameter}
+\end{equation}
+Use $dx_\pm/d\theta$ in \eqref{eq:hc-egg-integral} after this substitution.
+One-dimensional interpolation can then be performed separately on the
+upper and lower border curves. No two-dimensional spline is required.
+
+The alternative route through $a_q$ joins at
+$x_a=C_x(a_q)/2>x_{\rm th}$ for all three source types. It crosses the cut
+and cannot replace \eqref{eq:hc-egg-integral} without adding the missing
+cut-wrapping contribution. This is the central difference from the supplied
+Stoffer example. Near $a_q$, the route via $b_q$ is long and the moment
+kernels contain large inverse powers of $K_q$; the shorter finite-clearance
+route is a useful initial numerical choice and an independent check.
+Neither route removes a genuine pseudothreshold singularity.
+
+\begin{figure}[htbp]
+ \centering
+ \includegraphics[width=0.98\linewidth]{hat_contour_eggs.pdf}
+ \caption{Actual endpoint loci for the project masses, in the crossed
+ invariant plane (GeV$^2$). The orange ray is the crossed unitarity cut.
+ The two endpoint branches join on the cut at $x_a$ and below the cut at
+ $x_b$. A representative value $q=(a_q+q_d)/2$ is used in each panel:
+ the dashed straight segment intersects the cut; the green path through
+ $x_0<x_{\rm th}$ avoids it. Following the blue border towards $x_b$
+ gives an equivalent integration path. In the last
+ panel only a short part of the egg overlaps the cut, corresponding to the
+ narrow $D\pi\leftarrow D\pi$ deformation window.}
+ \label{fig:hc-eggs}
+\end{figure}
+
+\subsection{Numerical evaluation and checks}
+The following sequence defines a calculation of the angular part before
+solving or fitting the dispersive system.
+\begin{enumerate}
+\item Split each hat into individual crossed-source moments before selecting
+a path. In a $D\pi$ hat, the $\pi\pi$ and $D\pi$ terms have different
+cuts and different $q_c,q_d$; imposing one arbitrary shifted $z$ contour on
+their unsplit sum does not implement the rule above.
+\item Evaluate each SVF at complex arguments and on both rims from the same
+analytic dispersion relation. The lower rim is obtained by the negative
+imaginary limit of that representation. Do not infer it by complex
+conjugating upper-rim samples: at fixed physical parent continuation the
+SVFs and subtraction constants need not obey Schwarz reflection.
+For the same reason the two egg-border integrals in
+\eqref{eq:hc-egg-integral} must be kept separately.
+For complex evaluation, use the Omn\`es representations with the Cauchy
+kernel $(y-z)^{-1}$ and the same parent-mass continuation. In the ordinary
+dispersion relations, the continued spectral density is
+\begin{equation}
+ \rho_H(y)=\frac{H(y+i0)-H(y-i0)}{2i},
+\end{equation}
+in place of a literal numerical $\mathrm{Im}\,H(y)$ unless Schwarz
+reflection has been established. It may be complex at fixed physical
+$M^2+i0$. The spectral integrations, including their pseudothreshold
+singularities, inherit the same continuation prescription.
+\item Use Gauss--Legendre or adaptive quadrature on each smooth segment,
+including its complex Jacobian. Store the moments needed by the explicit
+hat expressions once per crossed SVF and direct grid point. For all moments
+of degree at most $n_{\max}$, the equivalent expression
+\begin{equation}
+ \langle z^nH\rangle_q^x
+ =\frac{\eta_x^n}{K_q^{n+1}}
+   \sum_{k=0}^n \binom{n}{k}2^k(-C_x)^{n-k}
+   \int_{\mathcal C_x}dx\,x^kH(x)
+ \label{eq:hc-raw-moments}
+\end{equation}
+allows common quadrature nodes for all weights. Away from small $K_q$ it
+is convenient; near small $K_q$ the expanded sum may lose precision, so
+use the unexpanded weight or a controlled local singular-part treatment.
+\item Separate the direct grid at $q_c,a_q,q_d,b_q$ and the two-body
+threshold. Compare the finite-clearance and egg-border contours where
+both apply; vary $x_0$ and the quadrature order. Compare both algebraic
+forms of the moments and check Bose-related $t/u$ projections.
+\item At $K_q=0$, do not assume that the hat has a finite limit. In the
+presence of a crossed cut, the contour can retain a nonzero cut-wrapping
+integral while its endpoint separation vanishes, yielding inverse powers
+of $K_q$. The outer dispersion integral must be defined with the same
+$M^2+i\epsilon$ prescription, with $\epsilon\to0^+$ taken after integration,
+or by an analytically equivalent subtraction/integration of its local
+singular part. Simply omitting a grid point, replacing the singularity by
+an ordinary principal value, or extrapolating the hat to a finite value is
+insufficient. Convergence in $\epsilon$, grid spacing, and quadrature order
+must be demonstrated together.
+\end{enumerate}
+
+The contour construction changes neither the number of SVFs nor the
+$n=2$ subtraction convention of the complete form factors. Its parameters
+($\epsilon$, quadrature order, and the below-threshold waypoint) are
+numerical controls, not additional subtraction constants or fit parameters.
+A convenient analytic test function is
+$H(x)=\log(1-x/x_{\rm th})$ on its first-sheet branch. Agreement between
+legal deformations for this function tests the discontinuity and endpoint
+orientation; a polynomial test alone would not detect a cut-crossing error.

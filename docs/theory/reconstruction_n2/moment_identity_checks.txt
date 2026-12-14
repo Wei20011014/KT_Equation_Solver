@@ -1,0 +1,4 @@
+Linear prefactor integrand residual: 0
+Quadratic prefactor integrand residual: 0
+H/Omega Taylor coefficient residual: 0
+All identities checked exactly with symbolic variables.

@@ -1,0 +1,176 @@
+\section{The form-factor partial-wave expansions through the P wave}
+\label{pw:section}
+
+We use the Lorentz, isospin, kinematic, and reduced-helicity conventions
+already established in Sections 1--4 of the supplied
+\texttt{D1Dpipi.pdf}. They are not rederived here. In particular, the
+partial waves remain $f_{J,\lambda}^{(I_s)}(s)$,
+$f_{J,\lambda;t}^{(I_t)}(t)$, and $f_{J,\lambda;u}^{(I_u)}(u)$, with the
+normalizations of that document. The mass symbols are
+$M_{D_1}$, $M_D$, and $M_\pi$, with the requested capitalization for
+the pion mass.
+
+Our starting point is the form-factor expansion in Section 4.4 of the
+supplied document: Eqs.~(4.4.2)--(4.4.3) for the $s$ channel,
+Eq.~(4.4.5) for the $t$ channel, and Eq.~(4.4.6) for the $u$ channel.
+The notation $\left.\mathcal F\right|_{J\leq1}$ below means that the
+displayed partial-wave sum has been restricted to $J=0,1$. We first
+write this finite sum explicitly. In the dispersive construction,
+the restriction is subsequently applied to the channel discontinuities;
+it does not assert that the complete reconstructed amplitude has only
+S and P waves in every channel.
+
+\subsection{The elementary truncation}
+\label{pw:elementary}
+
+The longitudinal sums begin at $J=0$ and the transverse sums at $J=1$.
+For the retained terms,
+\begin{align}
+ P_0(z)&=1,& P_1(z)&=z,& P'_1(z)&=1,\notag\\
+ 2(0)+1&=1,&2(1)+1&=3,&\kappa^0&=1.
+ \label{pw:legendre-values}
+\end{align}
+Consequently the two types of sums reduce to
+\begin{align}
+ \sum_{J=0}^{1}(2J+1)\kappa^J f_{J,0}P_J(z)
+ &=1\cdot1\cdot f_{0,0}\cdot1
+   +3\cdot\kappa\cdot f_{1,0}\cdot z\notag\\
+ &=f_{0,0}+3\kappa z f_{1,0},\label{pw:longitudinal-sum}\\
+ \sum_{J=1}^{1}(2J+1)\kappa^{J-1}f_{J,\perp}P'_J(z)
+ &=3\cdot1\cdot f_{1,\perp}\cdot1
+ =3f_{1,\perp}.
+ \label{pw:transverse-sum}
+\end{align}
+Here the channel and isospin labels have been suppressed only for these
+two elementary identities. They are restored in every expansion below.
+
+\subsection{The $s$ channel}
+\label{pw:s}
+
+Insert \eqref{pw:longitudinal-sum} and
+\eqref{pw:transverse-sum} into Eqs.~(4.4.2)--(4.4.3) of the supplied
+document. Before applying the dipion isospin selection rule, the result is
+\begin{align}
+ \left.\mathcal F_A^{(I_s)}(s,t,u)\right|_{J\leq1}
+ &=\frac{M_{D_1}^2}{\sqrt{s}}
+   \left[f_{0,0}^{(I_s)}(s)
+         +3\kappa(s)z_s f_{1,0}^{(I_s)}(s)\right]\notag\\
+ &\quad+\frac{3M_{D_1}E_{D_1}(s)z_s}{\sqrt{s}X(s)}
+     f_{1,\perp}^{(I_s)}(s)\notag\\
+ &=\frac{M_{D_1}^2}{\sqrt{s}}f_{0,0}^{(I_s)}(s)
+   +\frac{3M_{D_1}^2}{\sqrt{s}}\kappa(s)z_s f_{1,0}^{(I_s)}(s)
+   \notag\\
+ &\quad+\frac{3M_{D_1}E_{D_1}(s)z_s}{\sqrt{s}X(s)}
+     f_{1,\perp}^{(I_s)}(s),
+ \label{pw:FA-s-generic}\\[1mm]
+ \left.\mathcal F_B^{(I_s)}(s,t,u)\right|_{J\leq1}
+ &=\frac{3M_{D_1}}{\sqrt{s}\sigma_\pi(s)}
+     f_{1,\perp}^{(I_s)}(s).
+ \label{pw:FB-s-generic}
+\end{align}
+
+The Bose selection rule in the supplied document, Eq.~(4.1.33), requires
+$I_s+J$ to be even. For $I_s=0$, the retained $J=1$ waves vanish:
+$f_{1,0}^{(0)}=f_{1,\perp}^{(0)}=0$. For $I_s=1$, the retained $J=0$
+wave vanishes: $f_{0,0}^{(1)}=0$. There is no transverse $J=0$ term
+because its sum starts at $J=1$. Thus the four allowed form-factor
+components are
+\begin{align}
+ \left.\mathcal F_A^{(0)}(s,t,u)\right|_{J\leq1}
+ &=\frac{M_{D_1}^2}{\sqrt{s}}f_{0,0}^{(0)}(s),
+ \label{pw:FA-s-zero}\\[1mm]
+ \left.\mathcal F_A^{(1)}(s,t,u)\right|_{J\leq1}
+ &=\frac{3M_{D_1}^2}{\sqrt{s}}\kappa(s)z_s f_{1,0}^{(1)}(s)
+    \notag\\
+ &\quad+\frac{3M_{D_1}E_{D_1}(s)z_s}{\sqrt{s}X(s)}
+     f_{1,\perp}^{(1)}(s),
+ \label{pw:FA-s-one}\\[1mm]
+ \left.\mathcal F_B^{(0)}(s,t,u)\right|_{J\leq1}&=0,
+ \label{pw:FB-s-zero}\\[1mm]
+ \left.\mathcal F_B^{(1)}(s,t,u)\right|_{J\leq1}
+ &=\frac{3M_{D_1}}{\sqrt{s}\sigma_\pi(s)}
+     f_{1,\perp}^{(1)}(s).
+ \label{pw:FB-s-one}
+\end{align}
+
+\subsection{The $t$ channel}
+\label{pw:t}
+
+For either $I_t=1/2$ or $I_t=3/2$, retain the longitudinal S wave,
+the longitudinal P wave, and the transverse P wave in the supplied
+Eq.~(4.4.5). In this channel, the identities
+\eqref{pw:longitudinal-sum}--\eqref{pw:transverse-sum} give
+\begin{align}
+ \sum_{J=0}^{1}(2J+1)\kappa_t(t)^J
+     f_{J,0;t}^{(I_t)}(t)P_J(z_t)
+ &=f_{0,0;t}^{(I_t)}(t)
+   +3\kappa_t(t)z_t f_{1,0;t}^{(I_t)}(t),\notag\\
+ \sum_{J=1}^{1}(2J+1)\kappa_t(t)^{J-1}
+     f_{J,\perp;t}^{(I_t)}(t)P'_J(z_t)
+ &=3f_{1,\perp;t}^{(I_t)}(t).
+ \label{pw:t-sums}
+\end{align}
+Substitution, with the kinematic ratios kept exactly as in Section 4.4,
+produces
+\begin{align}
+ \left.\mathcal F_A^{(I_t)}(s,t,u)\right|_{J\leq1}
+ &=-\frac{M_{D_1}^2}{2\sqrt t}f_{0,0;t}^{(I_t)}(t)\notag\\
+ &\quad-\frac{3M_{D_1}^2}{2\sqrt t}
+         \kappa_t(t)z_t f_{1,0;t}^{(I_t)}(t)\notag\\
+ &\quad+\frac{3M_{D_1}}{2q_t}
+   \left[1+\frac{p_tE_\pi^{(t)}+E_{D_1}^{(t)}q_tz_t}{p_t\sqrt t}\right]
+    f_{1,\perp;t}^{(I_t)}(t),
+ \label{pw:FA-t}\\[2mm]
+ \left.\mathcal F_B^{(I_t)}(s,t,u)\right|_{J\leq1}
+ &=+\frac{M_{D_1}^2}{2\sqrt t}f_{0,0;t}^{(I_t)}(t)\notag\\
+ &\quad+\frac{3M_{D_1}^2}{2\sqrt t}
+         \kappa_t(t)z_t f_{1,0;t}^{(I_t)}(t)\notag\\
+ &\quad+\frac{3M_{D_1}}{2q_t}
+   \left[1-\frac{p_tE_\pi^{(t)}+E_{D_1}^{(t)}q_tz_t}{p_t\sqrt t}\right]
+    f_{1,\perp;t}^{(I_t)}(t).
+ \label{pw:FB-t}
+\end{align}
+The opposite signs of the two longitudinal contributions in
+$\mathcal F_A^{(I_t)}$ and $\mathcal F_B^{(I_t)}$ are inherited directly
+from Eq.~(4.4.5). Both crossed isospins retain all three partial waves.
+
+\subsection{The $u$ channel}
+\label{pw:u}
+
+For either $I_u=1/2$ or $I_u=3/2$, the two truncated sums in the supplied
+Eq.~(4.4.6) are explicitly
+\begin{align}
+ \sum_{J=0}^{1}(2J+1)\kappa_u(u)^J
+     f_{J,0;u}^{(I_u)}(u)P_J(z_u)
+ &=f_{0,0;u}^{(I_u)}(u)
+   +3\kappa_u(u)z_u f_{1,0;u}^{(I_u)}(u),\notag\\
+ \sum_{J=1}^{1}(2J+1)\kappa_u(u)^{J-1}
+     f_{J,\perp;u}^{(I_u)}(u)P'_J(z_u)
+ &=3f_{1,\perp;u}^{(I_u)}(u).
+ \label{pw:u-sums}
+\end{align}
+Inserting them term by term gives
+\begin{align}
+ \left.\mathcal F_A^{(I_u)}(s,t,u)\right|_{J\leq1}
+ &=-\frac{M_{D_1}^2}{2\sqrt u}f_{0,0;u}^{(I_u)}(u)\notag\\
+ &\quad-\frac{3M_{D_1}^2}{2\sqrt u}
+         \kappa_u(u)z_u f_{1,0;u}^{(I_u)}(u)\notag\\
+ &\quad+\frac{3M_{D_1}}{2q_u}
+   \left[1+\frac{p_uE_\pi^{(u)}+E_{D_1}^{(u)}q_uz_u}{p_u\sqrt u}\right]
+    f_{1,\perp;u}^{(I_u)}(u),
+ \label{pw:FA-u}\\[2mm]
+ \left.\mathcal F_B^{(I_u)}(s,t,u)\right|_{J\leq1}
+ &=-\frac{M_{D_1}^2}{2\sqrt u}f_{0,0;u}^{(I_u)}(u)\notag\\
+ &\quad-\frac{3M_{D_1}^2}{2\sqrt u}
+         \kappa_u(u)z_u f_{1,0;u}^{(I_u)}(u)\notag\\
+ &\quad+\frac{3M_{D_1}}{2q_u}
+   \left[\frac{p_uE_\pi^{(u)}+E_{D_1}^{(u)}q_uz_u}{p_u\sqrt u}-1\right]
+    f_{1,\perp;u}^{(I_u)}(u).
+ \label{pw:FB-u}
+\end{align}
+In particular, the $u$-channel $\mathcal F_B$ has negative longitudinal
+terms and the transverse ratio minus one. This is the sign pattern
+in Eq.~(4.4.6), and is essential when the isospin crossing coefficients
+are applied to the $u$-channel cut. The next step is to take the retained
+channel imaginary parts of these explicit expansions and insert them
+into the fixed-variable dispersion relations.

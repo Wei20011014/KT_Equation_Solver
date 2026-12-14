@@ -1,0 +1,552 @@
+\section{Matching the three subtraction polynomials}
+\label{poly:matching}
+
+After extracting the kinematic factors from the integrals, the fixed-$u$
+representation contains the explicit $s$- and $t$-channel contributions.
+The $u$-channel contribution, when $u$ is held fixed, is at most linear in
+$s$: its only nonconstant angular factor is
+$u[s-t(s)]+\Delta_{D_1\pi}\Delta_{D\pi}$, where
+$t(s)=\Sigma_0-u-s$. It can therefore be separated from the subtraction
+polynomial of that representation. The same reasoning applies to the
+missing $t$ contribution at fixed $t$, and to the missing $s$ contribution
+at fixed $s$. Once these contributions have been separated, all three
+representations contain exactly the same dispersive integrals.
+
+Consequently, their remaining subtraction polynomials must agree.
+For each of $F^{(0)},G^{(0)},F^{(1)},G^{(1)}$, denote this common
+remainder by $\mathcal P(s,t,u)$. For two subtractions it is linear in
+the active variable on every one of the three kinds of line:
+\begin{align}
+ \left.\frac{\partial^2\mathcal P}{\partial s^2}\right|_t&=0,
+ &\left.\frac{\partial^2\mathcal P}{\partial t^2}\right|_s&=0,
+ &\left.\frac{\partial^2\mathcal P}{\partial s^2}\right|_u&=0.
+ \label{poly:three-conditions}
+\end{align}
+These are three conditions on the \emph{same} function, after
+$u=\Sigma_0-s-t$ has been imposed.
+
+The first condition gives
+\begin{equation}
+ \mathcal P(s,t,\Sigma_0-s-t)=a(t)+s\,b(t).
+ \label{poly:first-condition}
+\end{equation}
+The second condition then reads
+$a''(t)+s\,b''(t)=0$ for all $s$. Thus $a''=b''=0$, and
+\begin{equation}
+ \mathcal P=a+bs+ct+dst.
+ \label{poly:bilinear}
+\end{equation}
+At fixed $u$, substitute $t=\Sigma_0-u-s$:
+\begin{align}
+ \mathcal P
+ &=a+bs+c(\Sigma_0-u-s)+ds(\Sigma_0-u-s)\notag\\
+ &=a+c(\Sigma_0-u)
+   +[b-c+d(\Sigma_0-u)]s-ds^2.
+ \label{poly:fixed-u-expansion}
+\end{align}
+Its second derivative is $-2d$. The third condition therefore sets
+$d=0$. We have proved
+\begin{equation}
+ \boxed{\mathcal P=a+bs+ct.}
+ \label{poly:affine-result}
+\end{equation}
+Matching only the fixed-$s$ and fixed-$t$ representations would have left
+the unwanted term $dst$. This is why the third dispersion relation is
+needed in the reconstruction proof.
+
+\subsection{Bose symmetry and the six independent coefficients}
+
+Under pion interchange, $t\leftrightarrow u$, the residual polynomials
+have the same parities as the complete form factors:
+\begin{align}
+ \mathcal P_F^{(I_s)}(s,t,u)
+ &=(-1)^{I_s}\mathcal P_F^{(I_s)}(s,u,t),\notag\\
+ \mathcal P_G^{(I_s)}(s,t,u)
+ &=(-1)^{I_s+1}\mathcal P_G^{(I_s)}(s,u,t).
+ \label{poly:bose}
+\end{align}
+To impose these conditions explicitly, rewrite the general affine result
+using $t=[\Sigma_0-s-(u-t)]/2$:
+\begin{equation}
+ a+bs+ct
+ =\left(a+\frac{c\Sigma_0}{2}\right)
+  +\left(b-\frac c2\right)s-\frac c2(u-t).
+ \label{poly:even-odd-separation}
+\end{equation}
+For an even polynomial, the coefficient of $u-t$ vanishes. For an odd
+polynomial, the constant and $s$ coefficients vanish. With powers of
+$M$ inserted only to keep the subtraction coefficients in the same
+units, the four results are
+\begin{align}
+ \mathcal P_F^{(0)}(s,t,u)
+ &=p_{F,0}^{(0)}+p_{F,1}^{(0)}\frac{s}{M^2},
+ \label{poly:F0}\\
+ \mathcal P_G^{(0)}(s,t,u)
+ &=q_G^{(0)}\frac{u-t}{M^2},
+ \label{poly:G0}\\
+ \mathcal P_F^{(1)}(s,t,u)
+ &=q_F^{(1)}\frac{u-t}{M^2},
+ \label{poly:F1}\\
+ \mathcal P_G^{(1)}(s,t,u)
+ &=p_{G,0}^{(1)}+p_{G,1}^{(1)}\frac{s}{M^2}.
+ \label{poly:G1}
+\end{align}
+There are therefore $2+1+1+2=6$ independent subtraction coefficients.
+They describe the remainder \emph{after} the dispersive integrals have
+been removed; they are not, in general, Taylor coefficients of the
+complete physical form factors. The crossed isospin representations
+contain the same six coefficients, expressed by the crossing relations.
+
+\section{The nine single-variable functions}
+\label{svf:definitions}
+
+We now combine the extracted integrals and the residual polynomials into
+nine functions. The names $M_0,M_1,\widetilde M_1$ refer to the $\pi\pi$
+channel, $N_0,N_1,\widetilde N_1$ to $D\pi$ isospin $1/2$, and
+$R_0,R_1,\widetilde R_1$ to $D\pi$ isospin $3/2$. The same $N$ and $R$
+functions are evaluated at $t$ and at $u$. Their relative signs belong in
+the reconstruction, not in separate definitions of new functions.
+
+The spectral waves $f_0,f_1,g_1$ and $f_0^{(I)},f_1^{(I)},g_1^{(I)}$
+are the rescaled helicity partial waves defined above. In particular,
+they are not themselves being identified with the reconstructed
+single-variable functions. The latter have the following ordinary
+dispersion relations, with the imaginary parts taken on the upper rim
+and with $\operatorname{disc}=2i\operatorname{Im}$ as assumed throughout.
+The integrals and the moments used to obtain them are assumed to
+converge in the adopted subtraction class.
+
+\subsection{The three $\pi\pi$ functions}
+
+\begin{align}
+ M_0(s)
+ &=m_0^0+m_0^1\frac{s}{M^2}
+ +\frac{s^2}{\pi}\int_{4m_\pi^2}^{\infty}
+ \frac{\operatorname{Im}f_0(s')}{s'^2(s'-s-i0)}\,ds',
+ \label{svf:M0}\\[2mm]
+ M_1(s)
+ &=m_1^0+\frac{s}{\pi}\int_{4m_\pi^2}^{\infty}
+ \frac{ds'}{s'(s'-s-i0)}\notag\\[-1mm]
+ &\hspace{13mm}\times\operatorname{Im}\!\left[
+ f_1(s')+
+ \frac{M^2(s'+M^2-m^2)}{\lambda(s',M^2,m^2)}g_1(s')
+ \right],
+ \label{svf:M1}\\[2mm]
+ \widetilde M_1(s)
+ &=\widetilde m_1^0+\widetilde m_1^1\frac{s}{M^2}
+ +\frac{s^2}{\pi}\int_{4m_\pi^2}^{\infty}
+ \frac{\operatorname{Im}g_1(s')}{s'^2(s'-s-i0)}\,ds'.
+ \label{svf:Mt1}
+\end{align}
+The orders are respectively two, one, and two. In the $F^{(1)}$
+reconstruction the function $M_1$ is multiplied by $(u-t)/M^2$, which
+has already removed one subtraction from its integral. The transverse
+function $\widetilde M_1$ enters $G^{(1)}$ without that factor and retains
+two subtractions.
+
+\subsection{The three $D\pi$ functions with isospin $1/2$}
+
+Writing $x=t$ or $u$, and
+$\Delta_{D_1\pi}=M^2-m_\pi^2$, the definitions are
+\begin{align}
+ N_0(x)
+ &=n_0^1\frac{x}{M^2}
+ +\frac{x^2}{\pi}\int_{(m+m_\pi)^2}^{\infty}
+ \frac{\operatorname{Im}f_0^{(1/2)}(x')}{x'^2(x'-x-i0)}\,dx',
+ \label{svf:N0}\\[2mm]
+ N_1(x)
+ &=\frac1\pi\int_{(m+m_\pi)^2}^{\infty}
+ \frac{dx'}{x'-x-i0}\notag\\[-1mm]
+ &\hspace{13mm}\times\operatorname{Im}\!\left[
+ f_1^{(1/2)}(x')+
+ \frac{M^2(x'+\Delta_{D_1\pi})}
+ {2\lambda(x',M^2,m_\pi^2)}g_1^{(1/2)}(x')
+ \right],
+ \label{svf:N1}\\[2mm]
+ \widetilde N_1(x)
+ &=\frac{x}{\pi}\int_{(m+m_\pi)^2}^{\infty}
+ \frac{\operatorname{Im}g_1^{(1/2)}(x')}{x'(x'-x-i0)}\,dx'.
+ \label{svf:Nt1}
+\end{align}
+Thus $N_0$ is twice subtracted, $N_1$ is unsubtracted, and
+$\widetilde N_1$ is once subtracted. The quadratic coefficient
+$x(y-z)+\Delta_{D_1\pi}\Delta_{D\pi}$ in front of $N_1$ is the reason
+that its integral has two fewer subtractions than the complete form
+factor.
+
+\subsection{The three $D\pi$ functions with isospin $3/2$}
+
+\begin{align}
+ R_0(x)
+ &=\frac{x^2}{\pi}\int_{(m+m_\pi)^2}^{\infty}
+ \frac{\operatorname{Im}f_0^{(3/2)}(x')}{x'^2(x'-x-i0)}\,dx',
+ \label{svf:R0}\\[2mm]
+ R_1(x)
+ &=\frac1\pi\int_{(m+m_\pi)^2}^{\infty}
+ \frac{dx'}{x'-x-i0}\notag\\[-1mm]
+ &\hspace{13mm}\times\operatorname{Im}\!\left[
+ f_1^{(3/2)}(x')+
+ \frac{M^2(x'+\Delta_{D_1\pi})}
+ {2\lambda(x',M^2,m_\pi^2)}g_1^{(3/2)}(x')
+ \right],
+ \label{svf:R1}\\[2mm]
+ \widetilde R_1(x)
+ &=\frac{x}{\pi}\int_{(m+m_\pi)^2}^{\infty}
+ \frac{\operatorname{Im}g_1^{(3/2)}(x')}{x'(x'-x-i0)}\,dx'.
+ \label{svf:Rt1}
+\end{align}
+The orders are again two, zero, and one. The absence of an explicit
+polynomial in $R_0$, $R_1$, or $\widetilde R_1$ does not set these
+functions to zero. They are determined by their nonzero spectral
+integrals whenever the corresponding discontinuities are nonzero.
+
+The allocation of polynomial pieces has left the six coefficients
+\begin{equation}
+ m_0^0,\quad m_0^1,\quad m_1^0,\quad
+ \widetilde m_1^0,\quad\widetilde m_1^1,\quad n_0^1.
+ \label{svf:six-constants}
+\end{equation}
+We prove below that they reproduce every polynomial in
+\eqref{poly:F0}--\eqref{poly:G1} exactly once. Thus the asymmetric
+allocation between $N_0$ and $R_0$ is a convention for writing the
+amplitude; it is not an assumption that the isospin-$3/2$ interaction
+vanishes.
+
+\section{The complete reconstructed form factors}
+\label{final:reconstruction}
+
+Set $\Delta_{D\pi}=m^2-m_\pi^2$. Substituting the nine definitions into
+the common three-channel dispersive expression gives the following four
+form factors. All crossing coefficients and both crossed-channel
+contributions are written explicitly.
+
+\begin{align}
+ F^{(0)}(s,t,u)
+ ={}&M_0(s)
+ +\frac{\sqrt6}{3}N_0(t)+\frac{\sqrt6}{3}N_0(u)\notag\\
+ &+\frac{\sqrt6}{3}
+ \frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M^4}N_1(t)\notag\\
+ &+\frac{\sqrt6}{3}
+ \frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M^4}N_1(u)\notag\\
+ &-\frac{\sqrt6}{3}\frac{\Delta_{D\pi}-3t}{2M^2}\widetilde N_1(t)
+  -\frac{\sqrt6}{3}\frac{\Delta_{D\pi}-3u}{2M^2}\widetilde N_1(u)\notag\\
+ &+\frac{2\sqrt6}{3}R_0(t)+\frac{2\sqrt6}{3}R_0(u)\notag\\
+ &+\frac{2\sqrt6}{3}
+ \frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M^4}R_1(t)\notag\\
+ &+\frac{2\sqrt6}{3}
+ \frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M^4}R_1(u)\notag\\
+ &-\frac{2\sqrt6}{3}\frac{\Delta_{D\pi}-3t}{2M^2}\widetilde R_1(t)
+  -\frac{2\sqrt6}{3}\frac{\Delta_{D\pi}-3u}{2M^2}\widetilde R_1(u).
+ \label{final:F0}
+\end{align}
+
+\begin{align}
+ G^{(0)}(s,t,u)
+ ={}&-\frac{\sqrt6}{3}N_0(t)+\frac{\sqrt6}{3}N_0(u)\notag\\
+ &-\frac{\sqrt6}{3}
+ \frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M^4}N_1(t)\notag\\
+ &+\frac{\sqrt6}{3}
+ \frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M^4}N_1(u)\notag\\
+ &+\frac{\sqrt6}{3}\frac{\Delta_{D\pi}+t}{2M^2}\widetilde N_1(t)
+  -\frac{\sqrt6}{3}\frac{\Delta_{D\pi}+u}{2M^2}\widetilde N_1(u)\notag\\
+ &-\frac{2\sqrt6}{3}R_0(t)+\frac{2\sqrt6}{3}R_0(u)\notag\\
+ &-\frac{2\sqrt6}{3}
+ \frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M^4}R_1(t)\notag\\
+ &+\frac{2\sqrt6}{3}
+ \frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M^4}R_1(u)\notag\\
+ &+\frac{2\sqrt6}{3}\frac{\Delta_{D\pi}+t}{2M^2}\widetilde R_1(t)
+  -\frac{2\sqrt6}{3}\frac{\Delta_{D\pi}+u}{2M^2}\widetilde R_1(u).
+ \label{final:G0}
+\end{align}
+
+\begin{align}
+ F^{(1)}(s,t,u)
+ ={}&\frac{u-t}{M^2}M_1(s)
+ -\frac23N_0(t)+\frac23N_0(u)\notag\\
+ &-\frac23
+ \frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M^4}N_1(t)\notag\\
+ &+\frac23
+ \frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M^4}N_1(u)\notag\\
+ &+\frac23\frac{\Delta_{D\pi}-3t}{2M^2}\widetilde N_1(t)
+  -\frac23\frac{\Delta_{D\pi}-3u}{2M^2}\widetilde N_1(u)\notag\\
+ &+\frac23R_0(t)-\frac23R_0(u)\notag\\
+ &+\frac23
+ \frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M^4}R_1(t)\notag\\
+ &-\frac23
+ \frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M^4}R_1(u)\notag\\
+ &-\frac23\frac{\Delta_{D\pi}-3t}{2M^2}\widetilde R_1(t)
+  +\frac23\frac{\Delta_{D\pi}-3u}{2M^2}\widetilde R_1(u).
+ \label{final:F1}
+\end{align}
+
+\begin{align}
+ G^{(1)}(s,t,u)
+ ={}&\widetilde M_1(s)
+ +\frac23N_0(t)+\frac23N_0(u)\notag\\
+ &+\frac23
+ \frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M^4}N_1(t)\notag\\
+ &+\frac23
+ \frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M^4}N_1(u)\notag\\
+ &-\frac23\frac{\Delta_{D\pi}+t}{2M^2}\widetilde N_1(t)
+  -\frac23\frac{\Delta_{D\pi}+u}{2M^2}\widetilde N_1(u)\notag\\
+ &-\frac23R_0(t)-\frac23R_0(u)\notag\\
+ &-\frac23
+ \frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M^4}R_1(t)\notag\\
+ &-\frac23
+ \frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M^4}R_1(u)\notag\\
+ &+\frac23\frac{\Delta_{D\pi}+t}{2M^2}\widetilde R_1(t)
+  +\frac23\frac{\Delta_{D\pi}+u}{2M^2}\widetilde R_1(u).
+ \label{final:G1}
+\end{align}
+Equations~\eqref{final:F0}--\eqref{final:G1} are the reconstructed
+form factors in the approximation that retains the stated $S$- and
+$P$-wave channel discontinuities. Their crossed terms can still
+generate higher partial waves when the \emph{complete} amplitude is
+projected in one channel. The derivation has truncated discontinuities,
+not set all higher partial waves of the complete amplitude to zero.
+
+\subsection{Explicit absorption of every residual polynomial}
+
+To check the polynomial allocation, retain only the explicit polynomial
+pieces in the nine definitions:
+\begin{align}
+ M_0(s)&\longmapsto m_0^0+m_0^1s/M^2,
+ &M_1(s)&\longmapsto m_1^0,\notag\\
+ \widetilde M_1(s)&\longmapsto\widetilde m_1^0+\widetilde m_1^1s/M^2,
+ &N_0(x)&\longmapsto n_0^1x/M^2,\notag\\
+ N_1(x),\ \widetilde N_1(x),\ R_0(x),\ R_1(x),\ \widetilde R_1(x)
+ &\longmapsto0.
+ \label{poly:allocation}
+\end{align}
+Substitution into the four full expressions gives, before using
+$t+u=\Sigma_0-s$,
+\begin{align}
+ \mathcal P_F^{(0)}
+ &=m_0^0+m_0^1\frac{s}{M^2}
+   +\frac{\sqrt6}{3}n_0^1\frac{t+u}{M^2},\notag\\
+ \mathcal P_G^{(0)}
+ &=-\frac{\sqrt6}{3}n_0^1\frac t{M^2}
+   +\frac{\sqrt6}{3}n_0^1\frac u{M^2},\notag\\
+ \mathcal P_F^{(1)}
+ &=m_1^0\frac{u-t}{M^2}
+   -\frac23n_0^1\frac t{M^2}+\frac23n_0^1\frac u{M^2},\notag\\
+ \mathcal P_G^{(1)}
+ &=\widetilde m_1^0+\widetilde m_1^1\frac{s}{M^2}
+   +\frac23n_0^1\frac{t+u}{M^2}.
+ \label{poly:substitution}
+\end{align}
+Combining the terms produces
+\begin{align}
+ \mathcal P_F^{(0)}
+ &=\left(m_0^0+\frac{\sqrt6\Sigma_0}{3M^2}n_0^1\right)
+  +\left(m_0^1-\frac{\sqrt6}{3}n_0^1\right)\frac{s}{M^2},
+ \notag\\
+ \mathcal P_G^{(0)}
+ &=\frac{\sqrt6}{3}n_0^1\frac{u-t}{M^2},\notag\\
+ \mathcal P_F^{(1)}
+ &=\left(m_1^0+\frac23n_0^1\right)\frac{u-t}{M^2},\notag\\
+ \mathcal P_G^{(1)}
+ &=\left(\widetilde m_1^0+\frac{2\Sigma_0}{3M^2}n_0^1\right)
+  +\left(\widetilde m_1^1-\frac23n_0^1\right)\frac{s}{M^2}.
+ \label{poly:forward}
+\end{align}
+Comparison with \eqref{poly:F0}--\eqref{poly:G1} first fixes the crossed
+coefficient from the odd $G^{(0)}$ polynomial:
+\begin{equation}
+ q_G^{(0)}=\frac{\sqrt6}{3}n_0^1
+ \quad\Longrightarrow\quad
+ n_0^1=\frac3{\sqrt6}q_G^{(0)}.
+ \label{poly:inverse-first}
+\end{equation}
+The other five equations can now be solved individually:
+\begin{align}
+ m_0^0
+ &=p_{F,0}^{(0)}-\frac{\Sigma_0}{M^2}q_G^{(0)},
+ &m_0^1&=p_{F,1}^{(0)}+q_G^{(0)},\notag\\
+ m_1^0
+ &=q_F^{(1)}-\frac2{\sqrt6}q_G^{(0)},\notag\\
+ \widetilde m_1^0
+ &=p_{G,0}^{(1)}-\frac{2\Sigma_0}{\sqrt6M^2}q_G^{(0)},
+ &\widetilde m_1^1&=p_{G,1}^{(1)}+\frac2{\sqrt6}q_G^{(0)}.
+ \label{poly:inverse-rest}
+\end{align}
+Thus every Bose-compatible residual polynomial has an allocation of the
+form \eqref{poly:allocation}. It is unique within this choice of
+polynomial slots: if all four residual polynomials vanish,
+\eqref{poly:inverse-first} gives $n_0^1=0$, after which
+\eqref{poly:forward} forces
+$m_0^0=m_0^1=m_1^0=\widetilde m_1^0=\widetilde m_1^1=0$.
+No nonzero change of these six coefficients can leave the reconstructed
+form factors unchanged at fixed spectral integrals. This proves both
+completeness and absence of a remaining polynomial ambiguity in the
+chosen allocation. Other allocations redistribute polynomial pieces
+among the nine functions and need not use these same slots.
+
+\section{Checks of the ordinary reconstruction}
+\label{final:checks}
+
+\subsection{The retained channel discontinuities}
+
+The upper- and lower-rim kernels obey
+\begin{equation}
+ \frac1{x'-x-i0}-\frac1{x'-x+i0}
+ =2\pi i\,\delta(x'-x).
+ \label{final:kernel-disc}
+\end{equation}
+At $x'=x$, the factors $x^2/x'^2$ or $x/x'$ in a subtracted
+integral equal one. Polynomial terms have zero discontinuity.
+Applying \eqref{final:kernel-disc} to the nine definitions gives
+\begin{align}
+ \operatorname{disc}M_0(s)&=2i\operatorname{Im}f_0(s),\notag\\
+ \operatorname{disc}M_1(s)
+ &=2i\operatorname{Im}\!\left[
+ f_1(s)+\frac{M^2(s+M^2-m^2)}{\lambda(s,M^2,m^2)}g_1(s)
+ \right],\notag\\
+ \operatorname{disc}\widetilde M_1(s)&=2i\operatorname{Im}g_1(s),
+ \label{final:M-discs}\\[1mm]
+ \operatorname{disc}N_0(x)&=2i\operatorname{Im}f_0^{(1/2)}(x),\notag\\
+ \operatorname{disc}N_1(x)
+ &=2i\operatorname{Im}\!\left[
+ f_1^{(1/2)}(x)+\frac{M^2(x+\Delta_{D_1\pi})}
+ {2\lambda(x,M^2,m_\pi^2)}g_1^{(1/2)}(x)
+ \right],\notag\\
+ \operatorname{disc}\widetilde N_1(x)&=2i\operatorname{Im}g_1^{(1/2)}(x),
+ \label{final:N-discs}\\[1mm]
+ \operatorname{disc}R_0(x)&=2i\operatorname{Im}f_0^{(3/2)}(x),\notag\\
+ \operatorname{disc}R_1(x)
+ &=2i\operatorname{Im}\!\left[
+ f_1^{(3/2)}(x)+\frac{M^2(x+\Delta_{D_1\pi})}
+ {2\lambda(x,M^2,m_\pi^2)}g_1^{(3/2)}(x)
+ \right],\notag\\
+ \operatorname{disc}\widetilde R_1(x)&=2i\operatorname{Im}g_1^{(3/2)}(x).
+ \label{final:R-discs}
+\end{align}
+Inserting these equalities into \eqref{final:F0}--\eqref{final:G1}
+reproduces the retained direct-channel discontinuities with exactly the
+kinematic factors and crossing coefficients derived earlier. These are
+channel discontinuities with the inherited continuation prescription;
+the check is made on the sheet used to derive the corresponding
+dispersion relation.
+
+\subsection{Taylor coefficients at the subtraction point}
+
+For $|x|<|x'|$, expand the ordinary kernel as
+\begin{equation}
+ \frac1{x'-x}=\frac1{x'}+\frac{x}{x'^2}
+ +\frac{x^2}{x'^3}+\cdots.
+ \label{final:kernel-taylor}
+\end{equation}
+The twice-subtracted integral consequently starts at order $x^2$;
+the once-subtracted integral starts at order $x$. Provided the required
+moments converge, the definitions therefore imply
+\begin{align}
+ M_0(0)&=m_0^0,
+ &M^2M_0'(0)&=m_0^1,
+ &M_1(0)&=m_1^0,\notag\\
+ \widetilde M_1(0)&=\widetilde m_1^0,
+ &M^2\widetilde M_1'(0)&=\widetilde m_1^1,
+ &M^2N_0'(0)&=n_0^1.
+ \label{final:six-taylor-data}
+\end{align}
+The chosen allocation also gives the five conditions
+\begin{equation}
+ N_0(0)=R_0(0)=R_0'(0)=\widetilde N_1(0)=\widetilde R_1(0)=0.
+ \label{final:five-zero-conditions}
+\end{equation}
+There is no analogous zero condition on the two unsubtracted functions.
+For example, setting $x=0$ in \eqref{svf:N1} gives
+\begin{equation}
+ \begin{aligned}
+ N_1(0)&=\frac1\pi\int_{(m+m_\pi)^2}^{\infty}\frac{dx'}{x'}\\
+ &\hspace{10mm}\times\operatorname{Im}\!\left[
+ f_1^{(1/2)}(x')+
+ \frac{M^2(x'+\Delta_{D_1\pi})}
+ {2\lambda(x',M^2,m_\pi^2)}g_1^{(1/2)}(x')
+ \right].
+ \end{aligned}
+ \label{final:N1-at-zero}
+\end{equation}
+The corresponding expression for $R_1(0)$ has isospin $3/2$ in place of
+$1/2$. These values are spectral integrals and need not vanish.
+
+The paired $t$ and $u$ terms in the four final expressions also directly
+verify Bose symmetry: $F^{(0)}$ and $G^{(1)}$ are even, while $G^{(0)}$
+and $F^{(1)}$ are odd. Together with the discontinuity and polynomial
+checks, this completes the ordinary twice-subtracted reconstruction.
+Solving for the spectral waves using unitarity and Omn\`es equations is a
+separate dynamical step; the six ordinary subtraction coefficients alone
+do not determine the number of homogeneous solutions of that problem.
+
+\section{What changes for three subtractions?}
+\label{poly:n3}
+
+For completeness, the matching argument has a subtle difference when
+each fixed-variable representation is three times subtracted.
+Quadratic dependence at fixed $s$ and at fixed $t$ first permits
+\begin{align}
+ \mathcal P={}&a_{00}+a_{10}s+a_{01}t
+ +a_{20}s^2+a_{11}st+a_{02}t^2\notag\\
+ &+a_{21}s^2t+a_{12}st^2+a_{22}s^2t^2.
+ \label{poly:n3-biquadratic}
+\end{align}
+At fixed $u$, use $t=\Sigma_0-u-s$. The potentially forbidden powers
+are seen by expanding the last three terms:
+\begin{align}
+ s^2t&=(\Sigma_0-u)s^2-s^3,\notag\\
+ st^2&=(\Sigma_0-u)^2s-2(\Sigma_0-u)s^2+s^3,\notag\\
+ s^2t^2&=(\Sigma_0-u)^2s^2-2(\Sigma_0-u)s^3+s^4.
+ \label{poly:n3-high-powers}
+\end{align}
+The coefficient of $s^4$ requires $a_{22}=0$. After that,
+the coefficient of $s^3$ requires $a_{12}=a_{21}$. Seven coefficients,
+not six, remain:
+\begin{equation}
+ \mathcal P=a_{00}+a_{10}s+a_{01}t+a_{20}s^2+a_{11}st+a_{02}t^2
+ +c(s^2t+st^2).
+ \label{poly:n3-seven}
+\end{equation}
+The last structure is quadratic on every fixed-$s$, fixed-$t$, and
+fixed-$u$ line. It cannot be removed by those three conditions alone.
+
+An additional bound in other directions can remove it. For example,
+hold $v=t-u$ fixed, so that $t=(\Sigma_0-s+v)/2$. Then
+\begin{equation}
+ s^2t+st^2=st(s+t)
+ =\frac{s}{4}\bigl[(\Sigma_0+v)^2-s^2\bigr].
+ \label{poly:n3-extra-direction}
+\end{equation}
+If the common remainder is required to grow slower than $s^3$ along
+this direction, the coefficient $c$ must vanish. With this additional
+condition, the residual polynomial has total degree at most two.
+Imposing Bose symmetry then gives
+\begin{align}
+ \mathcal P_F^{(0)}
+ &=p_{F,0}^{(0)}+p_{F,1}^{(0)}\frac{s}{M^2}
+ +p_{F,2}^{(0)}\frac{s^2}{M^4}
+ +r_F^{(0)}\frac{(u-t)^2}{M^4},\notag\\
+ \mathcal P_G^{(0)}
+ &=q_{G,0}^{(0)}\frac{u-t}{M^2}
+ +q_{G,1}^{(0)}\frac{s(u-t)}{M^4},\notag\\
+ \mathcal P_F^{(1)}
+ &=q_{F,0}^{(1)}\frac{u-t}{M^2}
+ +q_{F,1}^{(1)}\frac{s(u-t)}{M^4},\notag\\
+ \mathcal P_G^{(1)}
+ &=p_{G,0}^{(1)}+p_{G,1}^{(1)}\frac{s}{M^2}
+ +p_{G,2}^{(1)}\frac{s^2}{M^4}
+ +r_G^{(1)}\frac{(u-t)^2}{M^4}.
+ \label{poly:n3-bose-twelve}
+\end{align}
+There are $4+2+2+4=12$ coefficients. This count depends on the extra
+directional restriction just stated. Without it, one can equivalently
+write the extra structure using $stu$, since
+$s^2t+st^2=\Sigma_0st-stu$. The term $stu$ is even under
+$t\leftrightarrow u$ and supplies one further allowed coefficient to
+each of $F^{(0)}$ and $G^{(1)}$.
+
+Repeating the kinematic extraction with three starting subtractions
+raises the nine ordinary integral orders to
+$(3,2,3;\,3,1,2;\,3,1,2)$, subject to the corresponding convergence
+conditions. An explicit allocation of the twelve residual coefficients
+would require a new choice of polynomial slots. It is not needed for
+the complete $n=2$ reconstruction established above and should not be
+inferred by silently adding free terms to the $n=2$ formulas.

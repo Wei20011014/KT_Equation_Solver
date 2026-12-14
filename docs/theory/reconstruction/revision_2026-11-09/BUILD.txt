@@ -1,0 +1,7 @@
+The standalone source dpipi_appendix_c_derivation.tex contains the complete note.
+Compile with a standard LaTeX engine (pdflatex, xelatex, or tectonic).
+Required packages: amsmath, amssymb, geometry.
+
+The numbered section files and two Python scripts are the editable authoring sources.
+Run generate_dispersive_steps.py, then assemble_note.py to rebuild the standalone source.
+The generated PDF is ../dpipi_appendix_c_derivation.pdf.

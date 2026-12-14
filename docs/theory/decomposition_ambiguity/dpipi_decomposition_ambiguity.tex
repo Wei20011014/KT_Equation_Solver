@@ -1,0 +1,1707 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{amsmath,amssymb,geometry}
+\geometry{left=22mm,right=22mm,top=22mm,bottom=23mm}
+\numberwithin{equation}{section}
+\allowdisplaybreaks[2]
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{2em}
+\setlength{\jot}{5pt}
+\renewcommand{\emph}[1]{\textbf{#1}}
+\renewenvironment{abstract}{\begin{center}\bfseries Abstract\end{center}\normalsize}{\par}
+\title{Ambiguity of the decomposition for\\[3pt] $D_1\to D\pi\pi$\\[7pt]
+\large A detailed analysis following Stoffer, Section 2.5.2}
+\author{Derivation note}
+\date{10 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We derive all redefinitions of the nine single-variable functions that
+leave the four reconstructed form factors
+$\mathcal F_A^{(0)},\mathcal F_B^{(0)},\mathcal F_A^{(1)},\mathcal F_B^{(1)}$
+unchanged. Starting with the explicit crossing-weighted invariance
+equations, differentiation gives five independent even-sector
+parameters and eight odd-sector parameters. No polynomial ansatz is
+used to establish completeness. The general solution permits correlated
+simple poles in the individual functions. Regularity, asymptotic bounds,
+and Taylor conditions reduce this thirteen-parameter family to the
+chosen two- or three-subtraction convention. We give all nine shifts
+in the remaining three-parameter family, the full five-parameter
+regular two-subtraction ambiguity, and the spectral moment relations
+needed to pass between subtraction representations.
+\end{abstract}
+
+The notation and normalization are those of the supplied theoretical
+note and the completed reconstruction derivation. The masses remain
+$M_{D_1},M_D,M_\pi$ throughout. The original notes are used as references;
+this is a separate analysis of their decomposition convention.
+
+\clearpage
+\begingroup
+\small
+\setlength{\parskip}{0pt}
+\setcounter{tocdepth}{1}
+\tableofcontents
+\endgroup
+\clearpage
+\section{What is held fixed in the ambiguity analysis}
+\label{amb:scope}
+
+The reconstruction of $D_1\to D\pi\pi$ has already been derived by
+inserting the original partial waves and the isospin crossing relations
+into fixed-variable dispersion relations. This note starts \emph{after}
+that derivation. We now ask which changes of its nine single-variable
+functions leave all four reconstructed form factors unchanged.
+This follows the method of Stoffer, Sec.~2.5.2, Eqs.~(2.92)--(2.96).
+
+The full form factors are $\mathcal F_A^{(0)},\mathcal F_B^{(0)},
+\mathcal F_A^{(1)},\mathcal F_B^{(1)}$. Their decomposition uses
+\begin{equation}
+\mathcal M_0,\quad\mathcal M_1,\quad\widetilde{\mathcal M}_1,\quad
+\mathcal D_0^{1/2},\quad\mathcal D_1^{1/2},\quad
+\widetilde{\mathcal D}_1^{1/2},\quad
+\mathcal D_0^{3/2},\quad\mathcal D_1^{3/2},\quad
+\widetilde{\mathcal D}_1^{3/2}.
+\end{equation}
+The same crossed function is evaluated at $t$ and $u$. A redefinition
+must preserve this Bose identification; the two evaluations cannot be
+shifted independently.
+
+The notation is that of the supplied theoretical note, with masses
+$M_{D_1},M_D,M_\pi$. We use its existing $\Sigma_0$,
+$\Delta_{D_1\pi}$ and $\Delta_{D\pi}$, and the constraint
+\begin{equation}
+s+t+u=\Sigma_0.
+\label{amb:sum}
+\end{equation}
+The kinematics and isospin construction are not rederived. No normalized
+Mandelstam variables or shortened mass symbols are introduced.
+
+We write, for example,
+\begin{align}
+\mathcal M_0(s)&\longmapsto\mathcal M_0(s)+\delta\mathcal M_0(s),\notag\\*
+\mathcal D_0^{I}(x)&\longmapsto\mathcal D_0^{I}(x)
+ +\delta\mathcal D_0^{I}(x),\qquad I=\tfrac12,\tfrac32.
+\end{align}
+The other seven functions are shifted in the same way. Stoffer calls
+such a redefinition a ``gauge transformation''. Here this term means
+only a redundancy of the decomposition. The condition is
+\begin{equation}
+\boxed{\delta\mathcal F_A^{(0)}=\delta\mathcal F_B^{(0)}
+=\delta\mathcal F_A^{(1)}=\delta\mathcal F_B^{(1)}=0.}
+\label{amb:four-zero}
+\end{equation}
+It must hold as a functional identity, not only at a fitted set of
+kinematic points.
+
+\textbf{Domain and analyticity.} The differentiations are performed on
+an open reference domain where the functions are analytic and the
+variables that are temporarily divided out are nonzero. Identities at
+coincident variables follow by continuation. We initially allow
+individual shifts to be meromorphic at the subtraction point $x=0$.
+This permits us to determine whether correlated pole terms can cancel
+from the complete form factors. Regularity of every individual
+single-variable function will be imposed explicitly later.
+
+The final ambiguity functions will be shown to be polynomials or
+polynomials plus simple poles. They carry no ordinary right-hand-cut
+discontinuity. In the real-analytic convention their free coefficients
+are real, consistently with the assumption
+$\operatorname{disc}=2i\operatorname{Im}$ used in the reconstruction.
+This is a redistribution of analytic pieces, not a change of the
+physical channel discontinuities.
+
+\section{The four invariance equations, with crossing coefficients}
+\label{amb:invariance}
+
+Setting all four form-factor shifts to zero gives the following equations.
+Every crossing coefficient and relative $t/u$ sign is kept explicit.
+\pagebreak[4]
+\begin{align}
+ 0={}&\delta\mathcal M_0(s)
+ +\frac{\sqrt6}{3}\delta\mathcal D_0^{1/2}(t)+\frac{\sqrt6}{3}\delta\mathcal D_0^{1/2}(u)\notag\\*
+ &+\frac{\sqrt6}{3}
+ \frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{1/2}(t)\notag\\
+ &+\frac{\sqrt6}{3}
+ \frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{1/2}(u)\notag\\
+ &-\frac{\sqrt6}{3}\frac{\Delta_{D\pi}-3t}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{1/2}(t)\notag\\
+ &-\frac{\sqrt6}{3}\frac{\Delta_{D\pi}-3u}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{1/2}(u)\notag\\
+ &+\frac{2\sqrt6}{3}\delta\mathcal D_0^{3/2}(t)+\frac{2\sqrt6}{3}\delta\mathcal D_0^{3/2}(u)\notag\\
+ &+\frac{2\sqrt6}{3}
+ \frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{3/2}(t)\notag\\
+ &+\frac{2\sqrt6}{3}
+ \frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{3/2}(u)\notag\\
+ &-\frac{2\sqrt6}{3}\frac{\Delta_{D\pi}-3t}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{3/2}(t)\notag\\
+ &-\frac{2\sqrt6}{3}\frac{\Delta_{D\pi}-3u}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{3/2}(u).
+ \label{amb:invariance-A0}
+\end{align}
+
+\begin{align}
+ 0={}&-\frac{\sqrt6}{3}\delta\mathcal D_0^{1/2}(t)+\frac{\sqrt6}{3}\delta\mathcal D_0^{1/2}(u)\notag\\
+ &-\frac{\sqrt6}{3}
+ \frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{1/2}(t)\notag\\
+ &+\frac{\sqrt6}{3}
+ \frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{1/2}(u)\notag\\
+ &+\frac{\sqrt6}{3}\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{1/2}(t)\notag\\
+ &-\frac{\sqrt6}{3}\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{1/2}(u)\notag\\
+ &-\frac{2\sqrt6}{3}\delta\mathcal D_0^{3/2}(t)+\frac{2\sqrt6}{3}\delta\mathcal D_0^{3/2}(u)\notag\\
+ &-\frac{2\sqrt6}{3}
+ \frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{3/2}(t)\notag\\
+ &+\frac{2\sqrt6}{3}
+ \frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{3/2}(u)\notag\\
+ &+\frac{2\sqrt6}{3}\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{3/2}(t)\notag\\
+ &-\frac{2\sqrt6}{3}\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{3/2}(u).
+ \label{amb:invariance-B0}
+\end{align}
+
+\begin{align}
+ 0={}&\frac{u-t}{M_{D_1}^2}\delta\mathcal M_1(s)
+ -\frac23\delta\mathcal D_0^{1/2}(t)+\frac23\delta\mathcal D_0^{1/2}(u)\notag\\*
+ &-\frac23
+ \frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{1/2}(t)\notag\\
+ &+\frac23
+ \frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{1/2}(u)\notag\\
+ &+\frac23\frac{\Delta_{D\pi}-3t}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{1/2}(t)\notag\\
+ &-\frac23\frac{\Delta_{D\pi}-3u}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{1/2}(u)\notag\\
+ &+\frac23\delta\mathcal D_0^{3/2}(t)-\frac23\delta\mathcal D_0^{3/2}(u)\notag\\
+ &+\frac23
+ \frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{3/2}(t)\notag\\
+ &-\frac23
+ \frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{3/2}(u)\notag\\
+ &-\frac23\frac{\Delta_{D\pi}-3t}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{3/2}(t)\notag\\
+ &+\frac23\frac{\Delta_{D\pi}-3u}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{3/2}(u).
+ \label{amb:invariance-A1}
+\end{align}
+
+\begin{align}
+ 0={}&\delta\widetilde{\mathcal M}_1(s)
+ +\frac23\delta\mathcal D_0^{1/2}(t)+\frac23\delta\mathcal D_0^{1/2}(u)\notag\\*
+ &+\frac23
+ \frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{1/2}(t)\notag\\
+ &+\frac23
+ \frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{1/2}(u)\notag\\
+ &-\frac23\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{1/2}(t)\notag\\
+ &-\frac23\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{1/2}(u)\notag\\
+ &-\frac23\delta\mathcal D_0^{3/2}(t)-\frac23\delta\mathcal D_0^{3/2}(u)\notag\\
+ &-\frac23
+ \frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{3/2}(t)\notag\\
+ &-\frac23
+ \frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{3/2}(u)\notag\\
+ &+\frac23\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{3/2}(t)\notag\\
+ &+\frac23\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{3/2}(u).
+ \label{amb:invariance-B1}
+\end{align}
+
+\section{Separating the two crossing combinations}
+\label{amb:crossing-combinations}
+
+Only two temporary linear combinations are useful for solving the
+four identities. For each of the three crossed functions define
+\begin{align}
+ E_0(x)&=\frac{\sqrt6}{3}
+ [\delta\mathcal D_0^{1/2}(x)+2\delta\mathcal D_0^{3/2}(x)],\notag\\*
+ E_1(x)&=\frac{\sqrt6}{3}
+ [\delta\mathcal D_1^{1/2}(x)+2\delta\mathcal D_1^{3/2}(x)],\notag\\*
+ \widetilde E_1(x)&=\frac{\sqrt6}{3}
+ [\delta\widetilde{\mathcal D}_1^{1/2}(x)
+       +2\delta\widetilde{\mathcal D}_1^{3/2}(x)],
+ \label{amb:E-definition}\\[1mm]
+ O_0(x)&=\frac23
+ [\delta\mathcal D_0^{3/2}(x)-\delta\mathcal D_0^{1/2}(x)],\notag\\*
+ O_1(x)&=\frac23
+ [\delta\mathcal D_1^{3/2}(x)-\delta\mathcal D_1^{1/2}(x)],\notag\\*
+ \widetilde O_1(x)&=\frac23
+ [\delta\widetilde{\mathcal D}_1^{3/2}(x)
+       -\delta\widetilde{\mathcal D}_1^{1/2}(x)].
+ \label{amb:O-definition}
+\end{align}
+These are the crossing combinations already visible in
+\eqref{amb:invariance-A0}--\eqref{amb:invariance-B1}; they are not new
+single-variable functions of the physical reconstruction.
+The letters $E$ and $O$ merely distinguish the two independent sets of
+shift equations. We return explicitly to the original
+$\delta\mathcal D^I$ at the end of the calculation.
+
+For any one of the three types, multiplying the first relation by
+$\sqrt6$ gives
+$\sqrt6 E=2\delta\mathcal D^{1/2}+4\delta\mathcal D^{3/2}$,
+whereas $3O/2=\delta\mathcal D^{3/2}-\delta\mathcal D^{1/2}$.
+Solving these two equations gives
+\begin{align}
+\delta\mathcal D_j^{1/2}(x)&=\frac{E_j(x)}{\sqrt6}-O_j(x),&
+\delta\mathcal D_j^{3/2}(x)&=\frac{E_j(x)}{\sqrt6}+\frac{O_j(x)}2,
+\quad j=0,1,\notag\\*
+\delta\widetilde{\mathcal D}_1^{1/2}(x)
+ &=\frac{\widetilde E_1(x)}{\sqrt6}-\widetilde O_1(x),&
+\delta\widetilde{\mathcal D}_1^{3/2}(x)
+ &=\frac{\widetilde E_1(x)}{\sqrt6}+\frac{\widetilde O_1(x)}2.
+\label{amb:inverse-crossing}
+\end{align}
+Thus no information has been lost.
+
+The two isospin-zero equations now read
+\begin{align}
+0={}&\delta\mathcal M_0(s)+E_0(t)+E_0(u)\notag\\*
+&+\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}E_1(t)
++\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}E_1(u)\notag\\*
+&-\frac{\Delta_{D\pi}-3t}{2M_{D_1}^2}\widetilde E_1(t)
+ -\frac{\Delta_{D\pi}-3u}{2M_{D_1}^2}\widetilde E_1(u),
+\label{amb:even-A}\\[2mm]
+0={}&-E_0(t)+E_0(u)\notag\\*
+&-\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}E_1(t)
++\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}E_1(u)\notag\\*
+&+\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}\widetilde E_1(t)
+ -\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}\widetilde E_1(u).
+\label{amb:even-B}
+\end{align}
+The two isospin-one equations are
+\begin{align}
+0={}&\frac{u-t}{M_{D_1}^2}\delta\mathcal M_1(s)+O_0(t)-O_0(u)\notag\\*
+&+\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}O_1(t)
+ -\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}O_1(u)\notag\\*
+&-\frac{\Delta_{D\pi}-3t}{2M_{D_1}^2}\widetilde O_1(t)
+ +\frac{\Delta_{D\pi}-3u}{2M_{D_1}^2}\widetilde O_1(u),
+\label{amb:odd-A}\\[2mm]
+0={}&\delta\widetilde{\mathcal M}_1(s)-O_0(t)-O_0(u)\notag\\*
+&-\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}O_1(t)
+ -\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}O_1(u)\notag\\*
+&+\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}\widetilde O_1(t)
+ +\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}\widetilde O_1(u).
+\label{amb:odd-B}
+\end{align}
+Equations~\eqref{amb:even-A}--\eqref{amb:even-B} involve only $E$ and
+$\delta\mathcal M_0$; Eqs.~\eqref{amb:odd-A}--\eqref{amb:odd-B}
+involve only $O$, $\delta\mathcal M_1$, and
+$\delta\widetilde{\mathcal M}_1$. This separates the differentiation
+problem into two independent parts without changing the isospin
+normalization.
+
+
+\section{The even sector: derivation of the five-parameter freedom}
+\label{amb:even-sector}
+
+The two equations containing $E_0$, $E_1$, and $\widetilde E_1$
+must hold for all $s,t,u$ satisfying $s+t+u=\Sigma_0$. We first use
+the equation for $\delta\mathcal F_B^{(0)}$, because it contains no
+$s$-channel function. The argument below derives the possible functional
+forms by differentiation; no polynomial ansatz is imposed. Derivatives
+are taken on a connected open domain where the functions are smooth.
+The point $x=0$ need not belong to that domain, so possible poles at
+zero remain included at this stage.
+
+\subsection{The crossed longitudinal P wave}
+
+Eliminating $s=\Sigma_0-t-u$ in the equation for
+$\delta\mathcal F_B^{(0)}=0$ gives
+\begin{align}
+ 0={}&-\Biggl[
+ E_0(t)+\frac{\Sigma_0t-t^2+\Delta_{D_1\pi}\Delta_{D\pi}}
+ {M_{D_1}^4}E_1(t)
+ -\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}\widetilde E_1(t)
+ \Biggr]\notag\\*
+ &+\Biggl[
+ E_0(u)+\frac{\Sigma_0u-u^2+\Delta_{D_1\pi}\Delta_{D\pi}}
+ {M_{D_1}^4}E_1(u)
+ -\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}\widetilde E_1(u)
+ \Biggr]\notag\\*
+ &+\frac{2tu}{M_{D_1}^4}\bigl[E_1(t)-E_1(u)\bigr].
+ \label{amb:even-B-eliminated}
+\end{align}
+The first bracket depends only on $t$, and the second only on $u$.
+Their mixed derivatives vanish. For the remaining term,
+\begin{align}
+ \frac{\partial}{\partial u}
+ \bigl\{tu[E_1(t)-E_1(u)]\bigr\}
+ &=tE_1(t)-t\bigl[E_1(u)+uE_1'(u)\bigr],\notag\\*
+ \frac{\partial^2}{\partial t\,\partial u}
+ \bigl\{tu[E_1(t)-E_1(u)]\bigr\}
+ &=E_1(t)+tE_1'(t)-E_1(u)-uE_1'(u).
+ \label{amb:even-mixed-derivative-detail}
+\end{align}
+Thus the mixed derivative of \eqref{amb:even-B-eliminated} is
+\begin{equation}
+ 0=\frac{2}{M_{D_1}^4}
+ \left[
+ \frac{d}{dt}\bigl(tE_1(t)\bigr)
+ -\frac{d}{du}\bigl(uE_1(u)\bigr)
+ \right].
+ \label{amb:even-E1-derivative}
+\end{equation}
+Since $t$ and $u$ are independent after $s$ has been eliminated, the
+two derivatives must equal one constant, denoted $c_1$. Integrating
+once gives a second constant $c_0$:
+\begin{align}
+ \frac{d}{dx}\bigl(xE_1(x)\bigr)&=c_1,\notag\\*
+ xE_1(x)&=c_0+c_1x,\notag\\*
+ E_1(x)&=\frac{c_0}{x}+c_1.
+ \label{amb:even-E1-solution}
+\end{align}
+In particular, a simple pole has emerged from the differential
+equation. It has not been assumed or discarded.
+
+\subsection{The first integration constant from the S-wave equation}
+
+Substitute \eqref{amb:even-E1-solution} into
+\eqref{amb:even-B-eliminated}. The term mixing the two variables becomes
+\begin{equation}
+ \frac{2tu}{M_{D_1}^4}
+ \left[\frac{c_0}{t}+c_1-\frac{c_0}{u}-c_1\right]
+ =\frac{2c_0(u-t)}{M_{D_1}^4}.
+ \label{amb:even-mixed-term}
+\end{equation}
+The single-variable coefficient in the first bracket expands as
+\begin{align}
+ &\frac{\Sigma_0t-t^2+\Delta_{D_1\pi}\Delta_{D\pi}}
+ {M_{D_1}^4}\left(\frac{c_0}{t}+c_1\right)\notag\\*
+ &\qquad=
+ \frac{c_0}{M_{D_1}^4}
+ \left(\Sigma_0-t+\frac{\Delta_{D_1\pi}\Delta_{D\pi}}{t}\right)
+ +\frac{c_1}{M_{D_1}^4}
+ \left(\Sigma_0t-t^2+\Delta_{D_1\pi}\Delta_{D\pi}\right).
+ \label{amb:even-bracket-expansion}
+\end{align}
+The $u$ bracket has the identical expansion with $t$ replaced by $u$.
+The constants $c_0\Sigma_0/M_{D_1}^4$ and
+$c_1\Delta_{D_1\pi}\Delta_{D\pi}/M_{D_1}^4$ cancel between the
+brackets. Combining the remaining linear terms with
+\eqref{amb:even-mixed-term} leaves
+\begin{align}
+ 0={}&-\Biggl[
+ E_0(t)+\frac{c_0}{M_{D_1}^4}
+ \left(t+\frac{\Delta_{D_1\pi}\Delta_{D\pi}}{t}\right)
+ +\frac{c_1}{M_{D_1}^4}(\Sigma_0t-t^2)\notag\\*
+ &\hspace{22mm}
+ -\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}\widetilde E_1(t)
+ \Biggr]\notag\\*
+ &+\Biggl[
+ E_0(u)+\frac{c_0}{M_{D_1}^4}
+ \left(u+\frac{\Delta_{D_1\pi}\Delta_{D\pi}}{u}\right)
+ +\frac{c_1}{M_{D_1}^4}(\Sigma_0u-u^2)\notag\\*
+ &\hspace{22mm}
+ -\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}\widetilde E_1(u)
+ \Biggr].
+ \label{amb:even-B-separated}
+\end{align}
+Each bracket must therefore equal a constant $b_0$:
+\begin{align}
+ E_0(x)
+ &+\frac{c_0}{M_{D_1}^4}
+ \left(x+\frac{\Delta_{D_1\pi}\Delta_{D\pi}}{x}\right)
+ +\frac{c_1}{M_{D_1}^4}(\Sigma_0x-x^2)\notag\\*
+ &-\frac{\Delta_{D\pi}+x}{2M_{D_1}^2}\widetilde E_1(x)
+ =b_0.
+ \label{amb:even-b0}
+\end{align}
+Solving this equation for $E_0$ gives
+\begin{align}
+ E_0(x)={}&b_0
+ -\frac{c_0}{M_{D_1}^4}
+ \left(x+\frac{\Delta_{D_1\pi}\Delta_{D\pi}}{x}\right)
+ -\frac{c_1}{M_{D_1}^4}(\Sigma_0x-x^2)\notag\\*
+ &+\frac{\Delta_{D\pi}+x}{2M_{D_1}^2}\widetilde E_1(x).
+ \label{amb:even-E0-before-transverse}
+\end{align}
+
+\subsection{Determining the transverse P wave}
+
+Next insert \eqref{amb:even-E1-solution} and
+\eqref{amb:even-E0-before-transverse} into
+$\delta\mathcal F_A^{(0)}=0$. For its $t$ contribution, the terms
+proportional to $c_0$ and $c_1$ reduce separately to
+\begin{align}
+ &-\frac{c_0}{M_{D_1}^4}
+ \left(t+\frac{\Delta_{D_1\pi}\Delta_{D\pi}}{t}\right)
+ +\frac{c_0}{M_{D_1}^4}
+ \left(s-u+\frac{\Delta_{D_1\pi}\Delta_{D\pi}}{t}\right)\notag\\*
+ &\qquad=\frac{c_0}{M_{D_1}^4}(2s-\Sigma_0),\notag\\*
+ &-\frac{c_1}{M_{D_1}^4}(\Sigma_0t-t^2)
+ +\frac{c_1}{M_{D_1}^4}
+ \bigl[t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}\bigr]\notag\\*
+ &\qquad=\frac{c_1}{M_{D_1}^4}
+ \bigl[\Delta_{D_1\pi}\Delta_{D\pi}-2tu\bigr].
+ \label{amb:even-A-coefficient-reduction}
+\end{align}
+Here $s-t-u=2s-\Sigma_0$ and
+$t(s-u)-\Sigma_0t+t^2=-2tu$ have been used. The transverse
+coefficient is
+\begin{equation}
+ \frac{\Delta_{D\pi}+t}{2M_{D_1}^2}
+ -\frac{\Delta_{D\pi}-3t}{2M_{D_1}^2}
+ =\frac{2t}{M_{D_1}^2}.
+ \label{amb:even-A-transverse-coefficient}
+\end{equation}
+The $u$ contribution gives the same two scalar terms and
+$2u\widetilde E_1(u)/M_{D_1}^2$. Consequently the complete equation is
+\begin{align}
+ 0={}&\delta\mathcal M_0(s)+2b_0
+ +\frac{2c_0}{M_{D_1}^4}(2s-\Sigma_0)\notag\\*
+ &+\frac{2c_1}{M_{D_1}^4}
+   \bigl[\Delta_{D_1\pi}\Delta_{D\pi}-2tu\bigr]
+ +\frac{2}{M_{D_1}^2}
+   \bigl[t\widetilde E_1(t)+u\widetilde E_1(u)\bigr].
+ \label{amb:even-A-reduced}
+\end{align}
+
+Hold $s$ fixed and write $u=\Sigma_0-s-t$, so that $du/dt=-1$.
+Differentiating \eqref{amb:even-A-reduced} along this line removes
+$\delta\mathcal M_0(s)$ and all other terms depending only on $s$:
+\begin{align}
+ 0={}&-\frac{4c_1}{M_{D_1}^4}(u-t)
+ +\frac{2}{M_{D_1}^2}
+ \left[
+ \frac{d}{dt}\bigl(t\widetilde E_1(t)\bigr)
+ -\frac{d}{du}\bigl(u\widetilde E_1(u)\bigr)
+ \right],\notag\\*
+ \frac{d}{dt}\bigl(t\widetilde E_1(t)\bigr)
+ +\frac{2c_1t}{M_{D_1}^2}
+ &\ =\frac{d}{du}\bigl(u\widetilde E_1(u)\bigr)
+ +\frac{2c_1u}{M_{D_1}^2}.
+ \label{amb:even-transverse-derivative}
+\end{align}
+The identity holds on every fixed-$s$ line. Allowing $s$ to vary
+therefore gives independent $t$ and $u$, so the two sides equal a
+constant $e_1$. One further integration introduces $e_0$:
+\begin{align}
+ \frac{d}{dx}\bigl(x\widetilde E_1(x)\bigr)
+ &=e_1-\frac{2c_1x}{M_{D_1}^2},\notag\\*
+ x\widetilde E_1(x)
+ &=e_0+e_1x-\frac{c_1x^2}{M_{D_1}^2},\notag\\*
+ \widetilde E_1(x)
+ &=\frac{e_0}{x}+e_1-\frac{c_1x}{M_{D_1}^2}.
+ \label{amb:even-transverse-solution}
+\end{align}
+
+\subsection{Explicit S-wave and direct-channel shifts}
+
+Substitution of \eqref{amb:even-transverse-solution} into
+\eqref{amb:even-E0-before-transverse} gives the fully expanded result
+\begin{align}
+ E_0(x)={}&
+ \left[
+ \frac{\Delta_{D\pi}e_0}{2M_{D_1}^2}
+ -\frac{c_0\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}
+ \right]\frac1x\notag\\*
+ &+b_0+\frac{e_0+\Delta_{D\pi}e_1}{2M_{D_1}^2}\notag\\*
+ &+\left[
+ \frac{e_1}{2M_{D_1}^2}
+ -\frac{c_0+c_1\Sigma_0+c_1\Delta_{D\pi}/2}{M_{D_1}^4}
+ \right]x
+ +\frac{c_1x^2}{2M_{D_1}^4}.
+ \label{amb:even-E0-solution}
+\end{align}
+The possible residues in $E_0$, $E_1$, and $\widetilde E_1$ are thus
+correlated. They cannot be chosen independently.
+
+To determine $\delta\mathcal M_0$, first evaluate the transverse sum:
+\begin{align}
+ t\widetilde E_1(t)+u\widetilde E_1(u)
+ &=2e_0+e_1(t+u)-\frac{c_1}{M_{D_1}^2}(t^2+u^2)\notag\\*
+ &=2e_0+e_1(\Sigma_0-s)
+ -\frac{c_1}{M_{D_1}^2}\bigl[(\Sigma_0-s)^2-2tu\bigr].
+ \label{amb:even-transverse-sum}
+\end{align}
+The terms involving $tu$ in \eqref{amb:even-A-reduced} now cancel
+explicitly:
+\begin{align}
+ &\frac{2c_1}{M_{D_1}^4}
+ \bigl[\Delta_{D_1\pi}\Delta_{D\pi}-2tu\bigr]
+ -\frac{2c_1}{M_{D_1}^4}
+ \bigl[(\Sigma_0-s)^2-2tu\bigr]\notag\\*
+ &\qquad=
+ \frac{2c_1\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}
+ -\frac{2c_1(\Sigma_0-s)^2}{M_{D_1}^4}.
+ \label{amb:even-tu-cancellation}
+\end{align}
+What remains depends only on $s$, as required. Solving for the direct
+shift yields
+\begin{align}
+ \delta\mathcal M_0(s)={}&-2b_0
+ -\frac{2c_0}{M_{D_1}^4}(2s-\Sigma_0)
+ -\frac{2c_1\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\notag\\*
+ &-\frac{4e_0}{M_{D_1}^2}
+ -\frac{2e_1}{M_{D_1}^2}(\Sigma_0-s)
+ +\frac{2c_1}{M_{D_1}^4}(\Sigma_0-s)^2.
+ \label{amb:even-M0-solution}
+\end{align}
+In powers of the original variable $s$, the same expression is
+\begin{align}
+ \delta\mathcal M_0(s)={}&
+ -2b_0+\frac{2c_0\Sigma_0}{M_{D_1}^4}
+ -\frac{2c_1\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\notag\\*
+ &-\frac{4e_0}{M_{D_1}^2}
+ -\frac{2e_1\Sigma_0}{M_{D_1}^2}
+ +\frac{2c_1\Sigma_0^2}{M_{D_1}^4}\notag\\*
+ &+\left[
+ \frac{2e_1}{M_{D_1}^2}
+ -\frac{4c_0+4c_1\Sigma_0}{M_{D_1}^4}
+ \right]s
+ +\frac{2c_1}{M_{D_1}^4}s^2.
+ \label{amb:even-M0-expanded}
+\end{align}
+
+\subsection{Completeness and independence}
+
+Equations~\eqref{amb:even-E1-solution},
+\eqref{amb:even-transverse-solution},
+\eqref{amb:even-E0-solution}, and
+\eqref{amb:even-M0-solution} contain precisely the five constants
+\begin{equation}
+ c_0,\qquad c_1,\qquad b_0,\qquad e_0,\qquad e_1.
+ \label{amb:even-five-constants}
+\end{equation}
+Every solution of the two even-sector invariance equations was forced
+into these forms by the preceding differentiations and integrations.
+Conversely, substituting these expressions into
+\eqref{amb:even-B-separated} makes both brackets equal to $b_0$,
+and substitution into \eqref{amb:even-A-reduced} vanishes by
+\eqref{amb:even-tu-cancellation} and
+\eqref{amb:even-M0-solution}. Thus every choice of the five constants
+does give an allowed shift; no additional constraint remains.
+
+The five directions are independent. If all four shifts vanish
+identically, $E_1=0$ first implies $c_0=c_1=0$.
+Then $\widetilde E_1=0$ implies $e_0=e_1=0$, and $E_0=0$ implies
+$b_0=0$. The even-sector ambiguity therefore has dimension five.
+Requiring each individual function to be regular at zero would impose
+further conditions on this family; that restriction has not yet been
+made.
+
+
+\section{The odd crossed-isospin combination: eight parameters}
+\label{amb:odd-sector}
+
+We now impose the two isovector conditions
+$\delta\mathcal F_A^{(1)}=\delta\mathcal F_B^{(1)}=0$.
+Throughout this section $s,t,u$ are the original dimensional invariants,
+with $s+t+u=\Sigma_0$. After eliminating $s$, the second condition is
+\begin{align}
+0={}&\delta\widetilde{\mathcal M}_1(\Sigma_0-t-u)\notag\\*
+&+\left[-O_0(t)
+ -\frac{t(\Sigma_0-t)+\Delta_{D_1\pi}\Delta_{D\pi}}
+ {M_{D_1}^4}O_1(t)
+ +\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}\widetilde O_1(t)\right]\notag\\
+&+\left[-O_0(u)
+ -\frac{u(\Sigma_0-u)+\Delta_{D_1\pi}\Delta_{D\pi}}
+ {M_{D_1}^4}O_1(u)
+ +\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}\widetilde O_1(u)\right]\notag\\
+&+\frac{2tu}{M_{D_1}^4}\bigl[O_1(t)+O_1(u)\bigr].
+\label{amb:odd-B-start}
+\end{align}
+The separate brackets contain functions of $t$ and $u$, respectively.
+We keep them explicit rather than introduce additional one-variable
+functions. The variables $t$ and $u$ can be varied independently on an
+open set; the differentiation argument does not require that this set
+include either origin.
+
+\subsection{Determining the allowed form of $O_1$}
+
+Apply $\partial_t-\partial_u$ to \eqref{amb:odd-B-start}.
+The term depending only on $t+u$ disappears. The result is
+\begin{align}
+0={}&\frac{d}{dt}\left[-O_0(t)
+ -\frac{t(\Sigma_0-t)+\Delta_{D_1\pi}\Delta_{D\pi}}
+ {M_{D_1}^4}O_1(t)
+ +\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}\widetilde O_1(t)\right]\notag\\*
+&-\frac{d}{du}\left[-O_0(u)
+ -\frac{u(\Sigma_0-u)+\Delta_{D_1\pi}\Delta_{D\pi}}
+ {M_{D_1}^4}O_1(u)
+ +\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}\widetilde O_1(u)\right]\notag\\
+&+\frac{2}{M_{D_1}^4}
+ \left\{u\frac{d}{dt}[tO_1(t)]
+       -t\frac{d}{du}[uO_1(u)]+uO_1(u)-tO_1(t)\right\}.
+\label{amb:odd-first-derivative}
+\end{align}
+The mixed derivative $\partial_t\partial_u$ annihilates both
+single-argument brackets. In the last line, its action on the four
+terms is, in order,
+\begin{equation}
+ \frac{d^2}{dt^2}[tO_1(t)],\qquad
+ -\frac{d^2}{du^2}[uO_1(u)],\qquad 0,\qquad 0.
+\label{amb:odd-product-derivatives}
+\end{equation}
+Consequently,
+\begin{equation}
+ \frac{d^2}{dt^2}[tO_1(t)]
+ =\frac{d^2}{du^2}[uO_1(u)].
+\label{amb:odd-O1-second-derivative}
+\end{equation}
+Since $t$ and $u$ are independent, both sides are a constant. Denote it
+by $2d_2$ and integrate twice:
+\begin{equation}
+ xO_1(x)=d_0+d_1x+d_2x^2,
+ \qquad
+ \boxed{O_1(x)=\frac{d_0}{x}+d_1+d_2x.}
+\label{amb:odd-O1}
+\end{equation}
+The simple pole is part of the general solution. Excluding it at this
+stage would remove an allowed ambiguity before any regularity condition
+has been imposed.
+
+\subsection{The combination fixed by $\delta\mathcal F_B^{(1)}=0$}
+
+Insertion of \eqref{amb:odd-O1} into the final term of
+\eqref{amb:odd-B-start} gives
+\begin{align}
+ \frac{2tu}{M_{D_1}^4}[O_1(t)+O_1(u)]
+ &=\frac{2tu}{M_{D_1}^4}
+ \left[d_0\left(\frac1t+\frac1u\right)+2d_1+d_2(t+u)\right]\notag\\*
+ &=\frac{2d_0(t+u)+4d_1tu+2d_2tu(t+u)}{M_{D_1}^4}.
+\label{amb:odd-product-expanded}
+\end{align}
+At fixed $s$, the sum $t+u$ is fixed and the derivative is
+$\partial_t-\partial_u$. Applying it now yields
+\begin{align}
+&\frac{d}{dt}\left[-O_0(t)
+ -\frac{t(\Sigma_0-t)+\Delta_{D_1\pi}\Delta_{D\pi}}
+ {M_{D_1}^4}O_1(t)
+ +\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}\widetilde O_1(t)\right]\notag\\*
+&\quad-\frac{d}{du}\left[-O_0(u)
+ -\frac{u(\Sigma_0-u)+\Delta_{D_1\pi}\Delta_{D\pi}}
+ {M_{D_1}^4}O_1(u)
+ +\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}\widetilde O_1(u)\right]\notag\\
+&\hspace{20mm}=\frac{4d_1(t-u)+2d_2(t^2-u^2)}{M_{D_1}^4}.
+\label{amb:odd-bracket-derivative}
+\end{align}
+Move $4d_1t/M_{D_1}^4+2d_2t^2/M_{D_1}^4$ to the first
+derivative and its $u$ counterpart to the second. The remaining
+single-argument expressions must be the same constant, $w_1$.
+Integration introduces one further constant, $w_0$, and gives
+\begin{align}
+&-O_0(x)
+ -\frac{x(\Sigma_0-x)+\Delta_{D_1\pi}\Delta_{D\pi}}
+ {M_{D_1}^4}O_1(x)
+ +\frac{\Delta_{D\pi}+x}{2M_{D_1}^2}\widetilde O_1(x)\notag\\*
+&\hspace{16mm}=w_0+w_1x
+ +\frac{2d_1x^2}{M_{D_1}^4}
+ +\frac{2d_2x^3}{3M_{D_1}^4}.
+\label{amb:odd-bracket-integrated}
+\end{align}
+
+To recover the direct-channel shift, substitute this result into
+\eqref{amb:odd-B-start}. The elementary identities
+\begin{align}
+ t^2+u^2+2tu&=(t+u)^2,\\
+ t^3+u^3+3tu(t+u)&=(t+u)^3
+\label{amb:odd-symmetric-powers}
+\end{align}
+combine all mixed products. Using $t+u=\Sigma_0-s$, one obtains
+\begin{align}
+ \boxed{\begin{aligned}
+ \delta\widetilde{\mathcal M}_1(s)
+ ={}&-2w_0-\left(w_1+\frac{2d_0}{M_{D_1}^4}\right)(\Sigma_0-s)\\
+ &-\frac{2d_1}{M_{D_1}^4}(\Sigma_0-s)^2
+  -\frac{2d_2}{3M_{D_1}^4}(\Sigma_0-s)^3.
+ \end{aligned}}
+\label{amb:odd-Mtilde}
+\end{align}
+In particular, the $d_0/x$ term in $O_1$ contributes a linear term to
+this shift; it has not disappeared from the cancellation.
+
+\subsection{Using $\delta\mathcal F_A^{(1)}=0$}
+
+First solve \eqref{amb:odd-bracket-integrated} for $O_0$:
+\begin{align}
+ O_0(x)={}&-w_0-w_1x
+ -\frac{2d_1x^2}{M_{D_1}^4}-\frac{2d_2x^3}{3M_{D_1}^4}\notag\\*
+ &-\frac{x(\Sigma_0-x)+\Delta_{D_1\pi}\Delta_{D\pi}}
+ {M_{D_1}^4}\left(\frac{d_0}{x}+d_1+d_2x\right)
+ +\frac{\Delta_{D\pi}+x}{2M_{D_1}^2}\widetilde O_1(x).
+\label{amb:odd-O0-before-tilde}
+\end{align}
+The first isovector condition, before this substitution, is
+\begin{align}
+0={}&\frac{u-t}{M_{D_1}^2}\delta\mathcal M_1(s)+O_0(t)-O_0(u)\notag\\*
+ &+\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}O_1(t)
+ -\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}O_1(u)\notag\\
+ &-\frac{\Delta_{D\pi}-3t}{2M_{D_1}^2}\widetilde O_1(t)
+ +\frac{\Delta_{D\pi}-3u}{2M_{D_1}^2}\widetilde O_1(u).
+\label{amb:odd-A-start}
+\end{align}
+After using \eqref{amb:odd-O0-before-tilde}, the terms proportional to
+$\Delta_{D_1\pi}\Delta_{D\pi}$ cancel. The surviving difference of
+$O_1$ is
+\begin{equation}
+ O_1(t)-O_1(u)
+ =(u-t)\left(\frac{d_0}{tu}-d_2\right).
+\label{amb:odd-O1-difference}
+\end{equation}
+Multiplying the remaining equation by $M_{D_1}^2/2$ gives
+\begin{align}
+ u\widetilde O_1(u)-t\widetilde O_1(t)
+ ={}&(u-t)\left[\frac{\delta\mathcal M_1(s)}2
+ +\frac{M_{D_1}^2w_1}2-\frac{d_0}{M_{D_1}^2}
+ +\frac{d_1(t+u)}{M_{D_1}^2}\right]\notag\\*
+ &+\frac{d_2(u-t)}{3M_{D_1}^2}(t^2+u^2+4tu).
+\label{amb:odd-tilde-difference-intermediate}
+\end{align}
+The $-d_0/M_{D_1}^2$ term is required by
+\eqref{amb:odd-O1-difference}. Adding
+$2d_2(u^3-t^3)/(3M_{D_1}^2)$ to both sides and using
+$u^3-t^3=(u-t)(u^2+ut+t^2)$ produces
+\begin{align}
+&\left[u\widetilde O_1(u)+\frac{2d_2u^3}{3M_{D_1}^2}\right]
+ -\left[t\widetilde O_1(t)+\frac{2d_2t^3}{3M_{D_1}^2}\right]\notag\\*
+&\quad=(u-t)\left[\frac{\delta\mathcal M_1(s)}2
+ +\frac{M_{D_1}^2w_1}2-\frac{d_0}{M_{D_1}^2}
+ +\frac{d_1(t+u)}{M_{D_1}^2}
+ +\frac{d_2(t+u)^2}{M_{D_1}^2}\right].
+\label{amb:odd-tilde-difference}
+\end{align}
+
+The mixed derivative of the left-hand side is zero. To display the
+right-hand derivative without introducing another function, temporarily
+write its argument as $r=t+u$:
+\begin{align}
+0=(u-t)\frac{d^2}{dr^2}\Biggl[
+ \frac{\delta\mathcal M_1(\Sigma_0-r)}2
+ +\frac{M_{D_1}^2w_1}2-\frac{d_0}{M_{D_1}^2}\notag\\*
+ \hspace{29mm}+\frac{d_1r}{M_{D_1}^2}
+ +\frac{d_2r^2}{M_{D_1}^2}\Biggr]_{r=t+u}.
+\label{amb:odd-linear-bracket-proof}
+\end{align}
+For $t\ne u$ the second derivative vanishes. The identity then extends
+to $t=u$ by continuity. The bracket must therefore be affine:
+\begin{align}
+ \frac{\delta\mathcal M_1(s)}2
+ +\frac{M_{D_1}^2w_1}2-\frac{d_0}{M_{D_1}^2}
+ ={}&v_1+v_2(\Sigma_0-s)\notag\\*
+ &-\frac{d_1(\Sigma_0-s)}{M_{D_1}^2}
+ -\frac{d_2(\Sigma_0-s)^2}{M_{D_1}^2}.
+\label{amb:odd-affine-bracket}
+\end{align}
+Equation~\eqref{amb:odd-tilde-difference} now has the right-hand side
+$v_1(u-t)+v_2(u^2-t^2)$. Hence
+\begin{equation}
+ x\widetilde O_1(x)+\frac{2d_2x^3}{3M_{D_1}^2}
+ -v_1x-v_2x^2=v_0,
+\label{amb:odd-tilde-integrated}
+\end{equation}
+where $v_0$ is another integration constant. The two resulting shifts are
+\begin{align}
+ \boxed{\widetilde O_1(x)
+ =\frac{v_0}{x}+v_1+v_2x-\frac{2d_2x^2}{3M_{D_1}^2},}
+\label{amb:odd-Otilde}\\[1mm]
+ \boxed{\begin{aligned}
+ \delta\mathcal M_1(s)
+ ={}&2v_1-M_{D_1}^2w_1+\frac{2d_0}{M_{D_1}^2}\\
+ &+\left(2v_2-\frac{2d_1}{M_{D_1}^2}\right)(\Sigma_0-s)
+ -\frac{2d_2}{M_{D_1}^2}(\Sigma_0-s)^2.
+ \end{aligned}}
+\label{amb:odd-M1}
+\end{align}
+
+\subsection{Expanding $O_0$ and checking the cancellation}
+
+Substitute \eqref{amb:odd-Otilde} into
+\eqref{amb:odd-O0-before-tilde}. The cubic contributions are
+\begin{equation}
+ -\frac{2d_2x^3}{3M_{D_1}^4}
+ +\frac{d_2x^3}{M_{D_1}^4}
+ -\frac{d_2x^3}{3M_{D_1}^4}=0.
+\label{amb:odd-cubic-cancellation}
+\end{equation}
+The first term comes from the integrated bracket, the second from the
+product containing $O_1$, and the third from the product containing
+$\widetilde O_1$. Collecting the remaining powers gives
+\begin{align}
+ O_0(x)={}&\frac1x\left[
+ \frac{\Delta_{D\pi}v_0}{2M_{D_1}^2}
+ -\frac{\Delta_{D_1\pi}\Delta_{D\pi}d_0}{M_{D_1}^4}\right]\notag\\*
+ &-w_0-\frac{\Sigma_0d_0+\Delta_{D_1\pi}\Delta_{D\pi}d_1}
+ {M_{D_1}^4}
+ +\frac{v_0+\Delta_{D\pi}v_1}{2M_{D_1}^2}\notag\\
+ &+\left[-w_1
+ +\frac{d_0-\Sigma_0d_1-\Delta_{D_1\pi}\Delta_{D\pi}d_2}
+ {M_{D_1}^4}
+ +\frac{v_1+\Delta_{D\pi}v_2}{2M_{D_1}^2}\right]x\notag\\
+ &+\left[\frac{v_2}{2M_{D_1}^2}
+ -\frac{d_1+(\Sigma_0+\Delta_{D\pi}/3)d_2}{M_{D_1}^4}\right]x^2.
+\label{amb:odd-O0}
+\end{align}
+
+For a direct verification, substitution into the original two
+isovector conditions reduces them to
+\begin{align}
+ \delta\mathcal F_A^{(1)}
+ ={}&\frac{u-t}{M_{D_1}^2}
+ \Bigg\{\delta\mathcal M_1(s)-2v_1+M_{D_1}^2w_1
+ -\frac{2d_0}{M_{D_1}^2}\notag\\*
+ &\hspace{17mm}
+ -\left(2v_2-\frac{2d_1}{M_{D_1}^2}\right)(\Sigma_0-s)
+ +\frac{2d_2}{M_{D_1}^2}(\Sigma_0-s)^2\Bigg\}=0,
+\label{amb:odd-check-A}\\[1mm]
+ \delta\mathcal F_B^{(1)}
+ ={}&\delta\widetilde{\mathcal M}_1(s)+2w_0
+ +\left(w_1+\frac{2d_0}{M_{D_1}^4}\right)(\Sigma_0-s)\notag\\*
+ &+\frac{2d_1}{M_{D_1}^4}(\Sigma_0-s)^2
+ +\frac{2d_2}{3M_{D_1}^4}(\Sigma_0-s)^3=0.
+\label{amb:odd-check-B}
+\end{align}
+The vanishing follows exactly from \eqref{amb:odd-M1} and
+\eqref{amb:odd-Mtilde}, including the $d_0$ terms.
+
+There are eight independent constants,
+\begin{equation}
+ d_0,\quad d_1,\quad d_2,\quad w_0,\quad w_1,\quad
+ v_0,\quad v_1,\quad v_2.
+\label{amb:odd-eight-constants}
+\end{equation}
+Their independence can be read directly from the functions:
+$O_1$ determines the three $d$ coefficients;
+$\widetilde O_1$ then determines the three $v$ coefficients;
+and the constant and linear coefficients of $O_0$ determine $w_0,w_1$.
+Conversely, every choice of these eight constants satisfies the two
+null conditions. Because the allowed forms were forced by differentiation
+before any degree ansatz was imposed, no additional higher-degree
+polynomial or higher-order Laurent-pole solution is omitted.
+
+
+\section{The complete general ambiguity and its thirteen parameters}
+\label{amb:general-family}
+
+The even and odd equations were obtained by an invertible crossing
+transformation. The five even constants and eight odd constants are
+independent of each other. The full list is
+\begin{equation}
+\underbrace{c_0,c_1,b_0,e_0,e_1}_{5\ {
+m even}}
+\ ;\quad
+\underbrace{d_0,d_1,d_2,w_0,w_1,v_0,v_1,v_2}_{8\ {
+m odd}}.
+\label{amb:thirteen-constants}
+\end{equation}
+Here $c_0,c_1$ are the coefficients of $xE_1(x)$, and
+$d_0,d_1,d_2$ those of $xO_1(x)$. These integration constants should
+not be confused with the gauge-fixed subtraction coefficients of the
+reconstruction note.
+
+The six crossed shifts in the original notation are, individually,
+\begin{align}
+\delta\mathcal D_0^{1/2}(x)&=\frac{E_0(x)}{\sqrt6}-O_0(x),
+&\delta\mathcal D_0^{3/2}(x)&=\frac{E_0(x)}{\sqrt6}+\frac{O_0(x)}2,
+\notag\\*
+\delta\mathcal D_1^{1/2}(x)&=\frac{E_1(x)}{\sqrt6}-O_1(x),
+&\delta\mathcal D_1^{3/2}(x)&=\frac{E_1(x)}{\sqrt6}+\frac{O_1(x)}2,
+\notag\\*
+\delta\widetilde{\mathcal D}_1^{1/2}(x)
+&=\frac{\widetilde E_1(x)}{\sqrt6}-\widetilde O_1(x),
+&\delta\widetilde{\mathcal D}_1^{3/2}(x)
+&=\frac{\widetilde E_1(x)}{\sqrt6}+\frac{\widetilde O_1(x)}2.
+\label{amb:all-six-crossed}
+\end{align}
+Every function on these right-hand sides has been determined explicitly
+by the preceding differentiation and integrations. Together with the
+three direct-channel shifts obtained there, these equations give all
+nine shifts for arbitrary values of the thirteen constants.
+Substitution into the four original invariance equations is therefore
+a check of the complete solution, including its pole terms.
+
+\subsection{Comparison with the form of Stoffer's general solution}
+
+The functional forms that have been derived can be collected in the
+same way as Stoffer's Eq.~(2.95):
+\begin{align}
+\delta\mathcal M_0(s)&=c_0^{\mathcal M_0}
+ +c_1^{\mathcal M_0}s+c_2^{\mathcal M_0}s^2,\notag\\*
+\delta\mathcal M_1(s)&=c_0^{\mathcal M_1}
+ +c_1^{\mathcal M_1}s+c_2^{\mathcal M_1}s^2,\notag\\*
+\delta\widetilde{\mathcal M}_1(s)&=c_0^{\widetilde{\mathcal M}_1}
+ +c_1^{\widetilde{\mathcal M}_1}s
+ +c_2^{\widetilde{\mathcal M}_1}s^2
+ +c_3^{\widetilde{\mathcal M}_1}s^3,
+\label{amb:general-s-powers}\\[2mm]
+\delta\mathcal D_0^I(x)&=\frac{c_{-1}^{0,I}}x+c_0^{0,I}
+ +c_1^{0,I}x+c_2^{0,I}x^2,\notag\\*
+\delta\mathcal D_1^I(x)&=\frac{c_{-1}^{1,I}}x+c_0^{1,I}
+ +c_1^{1,I}x,\notag\\*
+\delta\widetilde{\mathcal D}_1^I(x)&=
+ \frac{\widetilde c_{-1}^{1,I}}x+\widetilde c_0^{1,I}
+ +\widetilde c_1^{1,I}x+\widetilde c_2^{1,I}x^2,
+\qquad I=\tfrac12,\tfrac32.
+\label{amb:general-crossed-powers}
+\end{align}
+The $c$ symbols carrying superscripts in these two equations are only
+coefficient labels for comparison; they are \emph{not} thirty-two
+independent parameters. The previously derived formulas express them
+in terms of \eqref{amb:thirteen-constants}. Before imposing the
+invariance equations, the displayed powers would give
+\begin{equation}
+(3+3+4)+2(4+3+4)=32
+\end{equation}
+coefficients. The invariance relations have rank nineteen, leaving
+\begin{equation}
+32-19=13=5+8.
+\end{equation}
+The differentiation proof is stronger than this count: it establishes
+that no additional higher powers or higher-order poles are missing
+from the finite list. The algebraic rank is an independent check of
+the explicit solution, not an assumption used to obtain it.
+
+\subsection{A pole can cancel from the complete form factors}
+
+Set all constants to zero except $c_0$. The even-sector solution reduces
+to
+\begin{align}
+E_1(x)&=\frac{c_0}{x},&\widetilde E_1(x)&=0,\notag\\*
+E_0(x)&=-\frac{c_0}{M_{D_1}^4}
+ \left(x+\frac{\Delta_{D_1\pi}\Delta_{D\pi}}x\right),&
+\delta\mathcal M_0(s)&=-\frac{2c_0}{M_{D_1}^4}(2s-\Sigma_0).
+\label{amb:pole-example}
+\end{align}
+All odd-sector functions and both other direct-channel shifts vanish.
+In the even $\mathcal F_A$ equation the crossed S-wave terms sum to
+\begin{equation}
+E_0(t)+E_0(u)=-\frac{c_0}{M_{D_1}^4}
+ \left[t+u+\Delta_{D_1\pi}\Delta_{D\pi}
+ \left(\frac1t+\frac1u\right)\right].
+\end{equation}
+The crossed longitudinal P-wave terms sum to
+\begin{align}
+&\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}
+ \frac{c_0}{t}
++\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}
+ \frac{c_0}{u}\notag\\*
+&\qquad=\frac{c_0}{M_{D_1}^4}
+ \left[2s-t-u+\Delta_{D_1\pi}\Delta_{D\pi}
+ \left(\frac1t+\frac1u\right)\right].
+\end{align}
+The poles cancel between these two lines. Their sum is
+$2c_0(2s-\Sigma_0)/M_{D_1}^4$, which cancels
+$\delta\mathcal M_0(s)$. For the even $\mathcal F_B$ equation, the
+remaining two contributions are
+\begin{align}
+E_0(u)-E_0(t)
+ &=-\frac{c_0}{M_{D_1}^4}
+ \left[u-t+\Delta_{D_1\pi}\Delta_{D\pi}
+ \left(\frac1u-\frac1t\right)\right].
+\end{align}
+\begin{align}
+&-\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}E_1(t)
++\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}E_1(u)
+ \notag\\*
+ &\qquad=\frac{c_0}{M_{D_1}^4}
+ \left[u-t+\Delta_{D_1\pi}\Delta_{D\pi}
+ \left(\frac1u-\frac1t\right)\right].
+\end{align}
+They cancel identically as well. Thus regularity of the complete
+form factors alone would not remove this transformation. Requiring
+regular individual SVFs is a further condition, imposed next.
+
+
+\section{Regularity, growth restrictions, and gauge choices}
+\label{gauge:restrictions}
+
+The thirteen parameters found above describe changes of the nine
+single-variable functions that leave all four form factors unchanged.
+We now restrict these changes in successive steps. Throughout this
+section, $E_0,E_1,\widetilde E_1$ and
+$O_0,O_1,\widetilde O_1$ denote the combinations of \emph{shifts}
+defined earlier. Thus a condition such as $E_0(0)=0$ is a condition on
+the difference between two decompositions, not an assertion that an
+individual physical function vanishes.
+
+\subsection{Removing the poles: thirteen parameters become nine}
+
+For reference, the even combinations of shifts have the form
+\begin{align}
+ E_1(x)&=\frac{c_0}{x}+c_1,\notag\\*
+ \widetilde E_1(x)&=\frac{e_0}{x}+e_1
+                  -c_1\frac{x}{M_{D_1}^2},\notag\\*
+ E_0(x)&=b_0-\frac{c_0}{M_{D_1}^4}
+                \left(x+\frac{\Delta_{D_1\pi}\Delta_{D\pi}}{x}\right)
+          -\frac{c_1}{M_{D_1}^4}(\Sigma_0x-x^2)\notag\\*
+ &\hspace{8mm}+\frac{\Delta_{D\pi}+x}{2M_{D_1}^2}
+                  \widetilde E_1(x).
+ \label{gauge:even-general-recalled}
+\end{align}
+The odd combinations are
+\begin{align}
+ O_1(x)&=\frac{d_0}{x}+d_1+d_2x,\notag\\*
+ \widetilde O_1(x)&=\frac{v_0}{x}+v_1+v_2x
+                    -\frac{2d_2x^2}{3M_{D_1}^2},\notag\\*
+ O_0(x)&=-w_0-w_1x-\frac{2d_1x^2}{M_{D_1}^4}
+                    -\frac{2d_2x^3}{3M_{D_1}^4}\notag\\*
+ &\hspace{8mm}-\frac{x(\Sigma_0-x)+\Delta_{D_1\pi}\Delta_{D\pi}}
+                       {M_{D_1}^4}O_1(x)
+       +\frac{\Delta_{D\pi}+x}{2M_{D_1}^2}\widetilde O_1(x).
+ \label{gauge:odd-general-recalled}
+\end{align}
+The five even parameters and eight odd parameters give thirteen in
+total. Regularity of $E_1$ and $\widetilde E_1$ at $x=0$ requires
+$c_0=e_0=0$. Regularity of $O_1$ and $\widetilde O_1$ requires
+$d_0=v_0=0$. After these four conditions, $E_0$ and $O_0$ also have no
+poles, so no additional condition is needed at this step:
+\begin{equation}
+ c_0=e_0=d_0=v_0=0,
+ \qquad 13-4=9.
+ \label{gauge:no-poles}
+\end{equation}
+The remaining parameters are
+\begin{equation}
+ b_0,c_1,e_1;\qquad d_1,d_2,w_0,w_1,v_1,v_2.
+ \label{gauge:nine-parameters}
+\end{equation}
+
+\subsection{The polynomial class appropriate to three subtractions}
+
+Consider the class in which the allowed changes of
+$\mathcal M_0,\mathcal M_1,\widetilde{\mathcal M}_1$ have degrees at
+most two, one, and two, respectively. For each crossed-channel
+isospin, the degrees of the changes of
+$\mathcal D_0,\mathcal D_1,\widetilde{\mathcal D}_1$ are at most two,
+zero, and one. These are the polynomial slots of ordinary dispersion
+relations with subtraction orders
+$(3,2,3;\,3,1,2;\,3,1,2)$.
+
+In particular, $O_1$ must be constant. Equation~\eqref{gauge:odd-general-recalled}
+therefore gives
+\begin{equation}
+ d_2=0,
+ \qquad 9-1=8.
+ \label{gauge:n3-growth}
+\end{equation}
+This also removes the quadratic term in $\widetilde O_1$. The same
+parameter generates the forbidden quadratic term in
+$\delta\mathcal M_1$ and cubic term in
+$\delta\widetilde{\mathcal M}_1$ in the general solution. The apparent
+cubic terms in $O_0$ already cancel each other before imposing
+$d_2=0$. The resulting crossed combinations are explicitly
+\begin{align}
+ E_1(x)&=c_1,\notag\\*
+ \widetilde E_1(x)&=e_1-c_1\frac{x}{M_{D_1}^2},\notag\\*
+ E_0(x)&=b_0+\frac{\Delta_{D\pi}e_1}{2M_{D_1}^2}\notag\\*
+ &\quad+\left[\frac{e_1}{2M_{D_1}^2}
+       -\frac{c_1(\Sigma_0+\Delta_{D\pi}/2)}{M_{D_1}^4}\right]x
+       +\frac{c_1x^2}{2M_{D_1}^4},\notag\\*
+ O_1(x)&=d_1,\notag\\*
+ \widetilde O_1(x)&=v_1+v_2x,\notag\\*
+ O_0(x)&=-w_0-\frac{\Delta_{D_1\pi}\Delta_{D\pi}d_1}{M_{D_1}^4}
+              +\frac{\Delta_{D\pi}v_1}{2M_{D_1}^2}\notag\\*
+ &\quad+\left[-w_1-\frac{\Sigma_0d_1}{M_{D_1}^4}
+              +\frac{v_1+\Delta_{D\pi}v_2}{2M_{D_1}^2}\right]x\notag\\*
+ &\quad+\left[-\frac{d_1}{M_{D_1}^4}
+              +\frac{v_2}{2M_{D_1}^2}\right]x^2.
+ \label{gauge:n3-expanded}
+\end{align}
+There is no further restriction in this class before fixing Taylor
+coefficients. In particular, eight independent ambiguity parameters
+remain.
+
+\subsection{Imposing the five Taylor conditions used in the reconstruction}
+
+The inverse isospin combinations, for each of the three types of
+crossed function, are
+\begin{align}
+ \delta\mathcal D^{1/2}(x)&=\frac{E(x)}{\sqrt6}-O(x),\notag\\*
+ \delta\mathcal D^{3/2}(x)&=\frac{E(x)}{\sqrt6}+\frac{O(x)}2.
+ \label{gauge:inverse-combinations}
+\end{align}
+We compare two decompositions satisfying the same five conditions
+\begin{align}
+ \mathcal D_0^{1/2}(0)&=\mathcal D_0^{3/2}(0)=0,\notag\\*
+ \bigl(\mathcal D_0^{3/2}\bigr)'(0)&=0,\notag\\*
+ \widetilde{\mathcal D}_1^{1/2}(0)&=
+ \widetilde{\mathcal D}_1^{3/2}(0)=0.
+ \label{gauge:five-full-function-conditions}
+\end{align}
+Their shifts satisfy the corresponding homogeneous conditions.
+Because the two-by-two transformation in
+\eqref{gauge:inverse-combinations} is invertible, the two conditions
+on the constants of $\widetilde{\mathcal D}_1$ are equivalent to
+\begin{equation}
+ \widetilde E_1(0)=e_1=0,
+ \qquad \widetilde O_1(0)=v_1=0.
+ \label{gauge:e1-v1}
+\end{equation}
+The two conditions on the constants of $\mathcal D_0$ then become
+\begin{align}
+ E_0(0)&=b_0=0,\notag\\*
+ O_0(0)&=-w_0-
+       \frac{\Delta_{D_1\pi}\Delta_{D\pi}d_1}{M_{D_1}^4}=0,\notag\\*
+ w_0&=-\frac{\Delta_{D_1\pi}\Delta_{D\pi}d_1}{M_{D_1}^4}.
+ \label{gauge:b0-w0}
+\end{align}
+It remains to impose the derivative condition. The derivatives of the
+two combinations are
+\begin{align}
+ E_0'(0)&=-\frac{c_1(\Sigma_0+\Delta_{D\pi}/2)}{M_{D_1}^4},\notag\\*
+ O_0'(0)&=-w_1-\frac{\Sigma_0d_1}{M_{D_1}^4}
+                     +\frac{\Delta_{D\pi}v_2}{2M_{D_1}^2}.
+ \label{gauge:two-derivatives}
+\end{align}
+Consequently
+\begin{align}
+ 0=\delta\bigl(\mathcal D_0^{3/2}\bigr)'(0)
+ &=\frac{E_0'(0)}{\sqrt6}+\frac{O_0'(0)}2\notag\\*
+ &=-\frac{c_1(\Sigma_0+\Delta_{D\pi}/2)}{\sqrt6M_{D_1}^4}
+   -\frac{w_1}{2}-\frac{\Sigma_0d_1}{2M_{D_1}^4}
+   +\frac{\Delta_{D\pi}v_2}{4M_{D_1}^2},\notag\\*
+ w_1&=-\frac{2c_1(\Sigma_0+\Delta_{D\pi}/2)}{\sqrt6M_{D_1}^4}
+       -\frac{\Sigma_0d_1}{M_{D_1}^4}
+       +\frac{\Delta_{D\pi}v_2}{2M_{D_1}^2}.
+ \label{gauge:w1}
+\end{align}
+Thus the five Taylor conditions determine
+$e_1,v_1,b_0,w_0,w_1$ in terms of $c_1,d_1,v_2$. The count is
+\begin{equation}
+ 13\ \longrightarrow\ 9\ \longrightarrow\ 8\ \longrightarrow\ 3.
+ \label{gauge:successive-counts}
+\end{equation}
+The first arrow imposes regularity, the second imposes the stated
+three-subtraction polynomial degrees, and the third fixes five Taylor
+coefficients. These are distinct restrictions.
+
+\section{The three remaining transformations in the original functions}
+\label{gauge:three-parameter-family}
+
+It is convenient to use the three remaining changes in the
+isospin-$3/2$ functions themselves as parameters:
+\begin{align}
+ \delta\mathcal D_1^{3/2}(x)&=A,\notag\\*
+ \delta\widetilde{\mathcal D}_1^{3/2}(x)&=B\frac{x}{M_{D_1}^2},\notag\\*
+ \delta\mathcal D_0^{3/2}(x)&=C\frac{x^2}{M_{D_1}^4}.
+ \label{gauge:ABC-definitions}
+\end{align}
+Using \eqref{gauge:n3-expanded} and
+\eqref{gauge:inverse-combinations} gives
+\begin{align}
+ A&=\frac{c_1}{\sqrt6}+\frac{d_1}{2},\notag\\*
+ B&=-\frac{c_1}{\sqrt6}+\frac{M_{D_1}^2v_2}{2},\notag\\*
+ C&=\frac{c_1}{2\sqrt6}-\frac{d_1}{2}
+                           +\frac{M_{D_1}^2v_2}{4}.
+ \label{gauge:ABC-forward}
+\end{align}
+The first two equations give
+$d_1=2A-2c_1/\sqrt6$ and
+$M_{D_1}^2v_2=2B+2c_1/\sqrt6$.
+Substitution into the third gives
+$C=2c_1/\sqrt6-A+B/2$. Therefore
+\begin{align}
+ c_1&=\frac{\sqrt6}{4}(2A-B+2C),\notag\\*
+ d_1&=\frac12(2A+B-2C),\notag\\*
+ v_2&=\frac{2A+3B+2C}{2M_{D_1}^2}.
+ \label{gauge:ABC-inverse}
+\end{align}
+Substituting these relations, together with
+\eqref{gauge:e1-v1}--\eqref{gauge:w1}, into the general solution gives
+the following nine shifts. Every function here has the same
+normalization as in the reconstruction of $D_1\to D\pi\pi$:
+\begin{align}
+ \delta\mathcal M_0(s)
+ &=\frac{\sqrt6(2A-B+2C)}{2M_{D_1}^4}
+       \left[(\Sigma_0-s)^2-\Delta_{D_1\pi}\Delta_{D\pi}\right],
+ \label{gauge:ABC-M0}
+\end{align}
+\begin{align}
+ \delta\mathcal M_1(s)
+ &=\frac{2(A+B+2C)\Sigma_0-B\Delta_{D\pi}}{M_{D_1}^2}
+       -2(B+2C)\frac{s}{M_{D_1}^2},
+ \label{gauge:ABC-M1}
+\end{align}
+\begin{align}
+ \delta\widetilde{\mathcal M}_1(s)
+ &=\frac{(2C-B)\Sigma_0^2
+           +(2A+B-2C)\Delta_{D_1\pi}\Delta_{D\pi}
+           -B\Sigma_0\Delta_{D\pi}}{M_{D_1}^4}\notag\\*
+ &\quad+\left[B\Delta_{D\pi}
+                  +2(A+B-2C)\Sigma_0\right]\frac{s}{M_{D_1}^4}
+       -(2A+B-2C)\frac{s^2}{M_{D_1}^4},
+ \label{gauge:ABC-Mt1}
+\end{align}
+\begin{align}
+ \delta\mathcal D_0^{1/2}(x)
+ &=-\frac{3(2A-B+2C)(\Delta_{D\pi}+2\Sigma_0)x}{8M_{D_1}^4}
+       +\frac{(6A-3B-10C)x^2}{8M_{D_1}^4},\notag\\*
+ \delta\mathcal D_1^{1/2}(x)
+ &=-\frac14(2A+3B-6C),\notag\\*
+ \delta\widetilde{\mathcal D}_1^{1/2}(x)
+ &=-\frac{(6A+5B+6C)x}{4M_{D_1}^2},\notag\\*
+ \delta\mathcal D_0^{3/2}(x)&=C\frac{x^2}{M_{D_1}^4},\notag\\*
+ \delta\mathcal D_1^{3/2}(x)&=A,\notag\\*
+ \delta\widetilde{\mathcal D}_1^{3/2}(x)&=B\frac{x}{M_{D_1}^2}.
+ \label{gauge:ABC-crossed}
+\end{align}
+Direct substitution leaves each of
+$\mathcal F_A^{(0)},\mathcal F_B^{(0)},\mathcal F_A^{(1)},
+\mathcal F_B^{(1)}$ unchanged. The five Taylor conditions are preserved
+for every $A,B,C$: the two $\mathcal D_0$ shifts vanish at the origin,
+the derivative of $\delta\mathcal D_0^{3/2}$ vanishes there, and the two
+$\delta\widetilde{\mathcal D}_1$ shifts have no constant term.
+
+These formulas provide a direct comparison with Eq.~(2.96) of the
+reference. Make the replacements
+$M_K\to M_{D_1}$,
+$\Delta_{K\pi}\to\Delta_{D\pi}$, and
+$\Delta_{K\pi}\Delta_{\ell\pi}\to
+ \Delta_{D_1\pi}\Delta_{D\pi}$.
+The six crossed-function transformations then have exactly the same
+coefficients. In the present form-factor normalization,
+$\delta\mathcal M_0$ is $\sqrt6$ times the reference's $\delta M_0$,
+while $\delta\mathcal M_1$ and
+$\delta\widetilde{\mathcal M}_1$ are $-2$ times the corresponding
+reference transformations. These factors follow from the different
+normalizations of the reconstructed form factors; they cannot be
+dropped when importing the reference's formulas.
+
+\subsection{How the two-subtraction class removes the last three parameters}
+
+For two starting subtractions, the allowed polynomial degrees of
+$\delta\mathcal M_0,\delta\mathcal M_1,
+\delta\widetilde{\mathcal M}_1$ are one, zero, and one. In particular,
+the coefficients of $s^2,s,s^2$, respectively, in
+\eqref{gauge:ABC-M0}--\eqref{gauge:ABC-Mt1} must vanish:
+\begin{align}
+ 2A-B+2C&=0,\notag\\*
+ B+2C&=0,\notag\\*
+ 2A+B-2C&=0.
+ \label{gauge:n2-three-equations}
+\end{align}
+Adding the first and third equations gives $4A=0$. With $A=0$,
+the first equation gives $B=2C$, while the second gives $B=-2C$.
+Thus
+\begin{equation}
+ A=B=C=0.
+ \label{gauge:n2-ABC-zero}
+\end{equation}
+All nine shifts in \eqref{gauge:ABC-M0}--\eqref{gauge:ABC-crossed}
+then vanish. In particular, the other two-subtraction requirements
+(linear $\mathcal D_0$ shifts, no polynomial shifts in
+$\mathcal D_1$, and constant $\widetilde{\mathcal D}_1$ shifts) are
+also satisfied. The five Taylor conditions therefore fix the gauge
+completely in the two-subtraction class.
+
+\subsection{Three additional Taylor choices for the three-subtraction class}
+
+In the larger class the parameters $A,B,C$ are allowed. Their changes
+of three Taylor coefficients are
+\begin{align}
+ \delta\mathcal D_1^{3/2}(0)&=A,\notag\\*
+ M_{D_1}^2\,\delta\bigl(\widetilde{\mathcal D}_1^{3/2}\bigr)'(0)&=B,\notag\\*
+ \frac{M_{D_1}^4}{2}\,
+       \delta\bigl(\mathcal D_0^{3/2}\bigr)''(0)&=C.
+ \label{gauge:n3-three-taylor-changes}
+\end{align}
+One may fix the three full-function Taylor coefficients on the left
+to prescribed values, for example zero. Two decompositions obeying
+the same choices have $A=B=C=0$ and are identical within this class.
+Together with the original five conditions, these are eight
+independent gauge conditions. They do not set an entire
+single-variable function to zero: its dispersive contribution remains.
+
+\section{The five-parameter freedom for two subtractions}
+\label{gauge:n2-five-family}
+
+The previous argument starts from the thirteen-parameter solution and
+then restricts it. It is also useful to obtain the minimal
+two-subtraction ambiguity directly from the four reconstructed form
+factors. This makes clear why exactly five Taylor choices were needed.
+
+Write the crossed polynomial shifts in their most general allowed
+form:
+\begin{align}
+ \delta\mathcal D_0^{1/2}(x)&=\alpha+b\frac{x}{M_{D_1}^2},\notag\\*
+ \delta\mathcal D_0^{3/2}(x)&=\beta+\gamma\frac{x}{M_{D_1}^2},\notag\\*
+ \delta\widetilde{\mathcal D}_1^{1/2}(x)&=\eta,\notag\\*
+ \delta\widetilde{\mathcal D}_1^{3/2}(x)&=\zeta,\notag\\*
+ \delta\mathcal D_1^{1/2}(x)&=\delta\mathcal D_1^{3/2}(x)=0.
+ \label{gauge:n2-crossed-ansatz}
+\end{align}
+The last line means that no \emph{polynomial change} is permitted for
+the two unsubtracted functions in this class. It does not require the
+functions themselves to vanish.
+
+There is no direct $\mathcal M$ term in $\mathcal F_B^{(0)}$.
+Its shift therefore first imposes a relation among the crossed
+coefficients:
+\begin{align}
+ \delta\mathcal F_B^{(0)}
+ &=\frac{\sqrt6}{3}\left[
+ (b+2\gamma)\frac{u-t}{M_{D_1}^2}
+ +(\eta+2\zeta)\frac{t-u}{2M_{D_1}^2}\right]\notag\\*
+ &=\frac{\sqrt6}{3}\frac{u-t}{M_{D_1}^2}
+                 \left(b+2\gamma-\frac\eta2-\zeta\right)=0,\notag\\*
+ b&=-2\gamma+\frac\eta2+\zeta.
+ \label{gauge:n2-slope-relation}
+\end{align}
+The remaining three form factors determine the compensating
+$\mathcal M$ shifts. First,
+\begin{align}
+ \delta\mathcal F_A^{(0)}
+ &=\delta\mathcal M_0(s)+\frac{\sqrt6}{3}(2\alpha+4\beta)\notag\\*
+ &\quad+\frac{\sqrt6}{3}(b+2\gamma)\frac{t+u}{M_{D_1}^2}
+       -\frac{\sqrt6}{3}(\eta+2\zeta)
+                 \frac{2\Delta_{D\pi}-3(t+u)}{2M_{D_1}^2}\notag\\*
+ &=\delta\mathcal M_0(s)+\frac{\sqrt6}{3}(2\alpha+4\beta)\notag\\*
+ &\quad+\frac{\sqrt6}{3}(\eta+2\zeta)
+                 \frac{2(\Sigma_0-s)-\Delta_{D\pi}}{M_{D_1}^2}=0.
+ \label{gauge:n2-M0-equation}
+\end{align}
+Here $b+2\gamma=(\eta+2\zeta)/2$ and
+$t+u=\Sigma_0-s$ were used in the last equality. Next,
+\begin{align}
+ \delta\mathcal F_A^{(1)}
+ &=\frac{u-t}{M_{D_1}^2}
+       \left[\delta\mathcal M_1(s)+\frac23(b-\gamma)+\eta-\zeta\right]
+       \notag\\*
+ &=\frac{u-t}{M_{D_1}^2}
+       \left[\delta\mathcal M_1(s)-2\gamma
+                              +\frac43\eta-\frac13\zeta\right]=0.
+ \label{gauge:n2-M1-equation}
+\end{align}
+Finally,
+\begin{align}
+ \delta\mathcal F_B^{(1)}
+ &=\delta\widetilde{\mathcal M}_1(s)+\frac43(\alpha-\beta)\notag\\*
+ &\quad+\frac23(b-\gamma)\frac{\Sigma_0-s}{M_{D_1}^2}
+       -\frac23(\eta-\zeta)
+                 \frac{2\Delta_{D\pi}+\Sigma_0-s}{2M_{D_1}^2}\notag\\*
+ &=\delta\widetilde{\mathcal M}_1(s)
+       +\frac43(\alpha-\beta)
+       +(-2\gamma+\zeta)\frac{\Sigma_0-s}{M_{D_1}^2}
+       -\frac23(\eta-\zeta)\frac{\Delta_{D\pi}}{M_{D_1}^2}=0.
+ \label{gauge:n2-Mt1-equation}
+\end{align}
+For this last simplification, the coefficient of
+$(\Sigma_0-s)/M_{D_1}^2$, before multiplying by $2/3$, is
+\begin{equation}
+ b-\gamma-\frac{\eta-\zeta}{2}
+ =-3\gamma+\frac32\zeta.
+ \label{gauge:n2-last-coefficient}
+\end{equation}
+Solving the three equations gives
+\begin{align}
+ \delta\mathcal M_0(s)
+ &=-\frac{\sqrt6}{3}\left[2\alpha+4\beta
+       +(\eta+2\zeta)\frac{2(\Sigma_0-s)-\Delta_{D\pi}}{M_{D_1}^2}\right],
+       \notag\\*
+ \delta\mathcal M_1(s)&=2\gamma-\frac43\eta+\frac13\zeta,\notag\\*
+ \delta\widetilde{\mathcal M}_1(s)
+ &=-\frac43(\alpha-\beta)
+       +(2\gamma-\zeta)\frac{\Sigma_0-s}{M_{D_1}^2}
+       +\frac23(\eta-\zeta)\frac{\Delta_{D\pi}}{M_{D_1}^2}.
+ \label{gauge:n2-five-M-shifts}
+\end{align}
+Together with
+\begin{align}
+ \delta\mathcal D_0^{1/2}(x)
+ &=\alpha+\left(-2\gamma+\frac\eta2+\zeta\right)
+                           \frac{x}{M_{D_1}^2},\notag\\*
+ \delta\mathcal D_0^{3/2}(x)&=\beta+\gamma\frac{x}{M_{D_1}^2},\notag\\*
+ \delta\widetilde{\mathcal D}_1^{1/2}(x)&=\eta,\notag\\*
+ \delta\widetilde{\mathcal D}_1^{3/2}(x)&=\zeta,\notag\\*
+ \delta\mathcal D_1^{1/2}(x)&=\delta\mathcal D_1^{3/2}(x)=0,
+ \label{gauge:n2-five-crossed-shifts}
+\end{align}
+this is the complete five-parameter family. No free coefficient is
+left unaccounted for: $\mathcal F_B^{(0)}$ fixed $b$, and each of the
+other three form factors fixed its direct-channel polynomial shift.
+The five selected Taylor changes are individually
+\begin{align}
+ \delta\mathcal D_0^{1/2}(0)&=\alpha,\notag\\*
+ \delta\mathcal D_0^{3/2}(0)&=\beta,\notag\\*
+ M_{D_1}^2\,\delta\bigl(\mathcal D_0^{3/2}\bigr)'(0)&=\gamma,\notag\\*
+ \delta\widetilde{\mathcal D}_1^{1/2}(0)&=\eta,\notag\\*
+ \delta\widetilde{\mathcal D}_1^{3/2}(0)&=\zeta.
+ \label{gauge:n2-five-taylor-changes}
+\end{align}
+They can be set to any prescribed values by a unique choice of the
+five parameters. In particular, preserving all five zero conditions
+forces $\alpha=\beta=\gamma=\eta=\zeta=0$.
+
+\section{Polynomial counts and Taylor conditions}
+\label{gauge:counts-and-meaning}
+
+In the two-subtraction class the numbers of polynomial coefficients
+in $\mathcal M_0,\mathcal M_1,\widetilde{\mathcal M}_1$ are $2,1,2$.
+For each crossed isospin the corresponding counts are $2,0,1$.
+Before fixing the gauge there are therefore
+\begin{equation}
+ (2+1+2)+2(2+0+1)=11
+ \label{gauge:n2-raw-count}
+\end{equation}
+coefficients. The five-parameter kernel just derived leaves
+$11-5=6$ independent polynomial contributions to the four form
+factors. The chosen gauge allocates them to the two coefficients of
+$\mathcal M_0$, the constant of $\mathcal M_1$, the two coefficients
+of $\widetilde{\mathcal M}_1$, and the linear coefficient of
+$\mathcal D_0^{1/2}$.
+
+In the stated three-subtraction class the count is instead
+\begin{equation}
+ (3+2+3)+2(3+1+2)=20,
+ \qquad 20-8=12.
+ \label{gauge:n3-raw-count}
+\end{equation}
+The five original Taylor choices leave the three-parameter family
+\eqref{gauge:ABC-M0}--\eqref{gauge:ABC-crossed}; the three additional
+choices remove it. With their values chosen to be zero, the twelve
+remaining polynomial slots can be placed in
+$\mathcal M_0$ (three), $\mathcal M_1$ (two),
+$\widetilde{\mathcal M}_1$ (three),
+$\mathcal D_0^{1/2}$ (linear and quadratic),
+$\mathcal D_1^{1/2}$ (constant), and
+$\widetilde{\mathcal D}_1^{1/2}$ (linear).
+
+This twelve-dimensional result concerns the specified polynomial
+class. The kinematic factors in the reconstruction give total degree
+at most two when the single-variable polynomial degrees are those
+used here. Bose symmetry then allows four coefficients in
+$\mathcal F_A^{(0)}$, two in $\mathcal F_B^{(0)}$, two in
+$\mathcal F_A^{(1)}$, and four in $\mathcal F_B^{(1)}$.
+Requiring degree at most two on only the three fixed-$s$, fixed-$t$,
+and fixed-$u$ lines also permits a term proportional to $stu$.
+It is even under $t\leftrightarrow u$ and would add one coefficient
+to each even form factor. Such terms are outside the present
+single-variable polynomial class. Thus the count twelve must not be
+used as a proof that the three fixed-variable bounds alone exclude
+the two additional $stu$ coefficients.
+
+Finally, a Taylor condition is a statement about a full analytic
+function, whereas a polynomial slot is a term in a particular
+dispersion representation. Their identification requires examining
+the integral at the subtraction point. For any one function $X$, an
+ordinary $r$-times subtracted integral with threshold $x_{\rm th}$ obeys
+\begin{align}
+ \frac{x^r}{\pi}\int_{x_{\rm th}}^\infty
+       \frac{\operatorname{Im}X(x')}{x'^r(x'-x)}\,dx'
+ &=\frac{x^r}{\pi}\int_{x_{\rm th}}^\infty
+       \frac{\operatorname{Im}X(x')}{x'^{r+1}}\,dx'
+       +O(x^{r+1}),
+ \label{gauge:subtracted-taylor}
+\end{align}
+provided the moments required for this expansion converge. It starts
+at order $x^r$. For two starting subtractions, the integrals in
+$\mathcal D_0$ start at $x^2$ and those in
+$\widetilde{\mathcal D}_1$ start at $x$.
+The five Taylor conditions consequently fix exactly the five
+polynomial slots described above. For three starting subtractions,
+the corresponding orders are $x^3$ and $x^2$, while the integral in
+$\mathcal D_1$ starts at $x$. The three further Taylor conditions
+then select its constant, the linear coefficient of
+$\widetilde{\mathcal D}_1^{3/2}$, and the quadratic coefficient of
+$\mathcal D_0^{3/2}$.
+
+In contrast, the two $\mathcal D_1$ functions of the minimal
+two-subtraction reconstruction have \emph{unsubtracted} dispersion
+relations. Although they have no freely adjustable polynomial slot
+in that class, their values at the origin are
+\begin{align}
+ \mathcal D_1^{1/2}(0)
+ &=\frac1\pi\int_{t_{\rm th}}^\infty
+       \frac{\operatorname{Im}\mathcal D_1^{1/2}(x')}{x'}\,dx',\notag\\*
+ \mathcal D_1^{3/2}(0)
+ &=\frac1\pi\int_{t_{\rm th}}^\infty
+       \frac{\operatorname{Im}\mathcal D_1^{3/2}(x')}{x'}\,dx'.
+ \label{gauge:n2-D1-at-zero}
+\end{align}
+They need not vanish. Setting either one to zero in this minimal
+class would impose a condition on its spectral integral, not merely
+fix an available polynomial ambiguity. All counts in this section
+refer to ordinary dispersive polynomial freedom; solving subsequent
+unitarity or Omn\`es equations is a separate question.
+
+
+\section{Changing subtraction representations and sum rules}
+\label{amb:sum-rules}
+
+Stoffer ends his ambiguity discussion by noting that the less-subtracted
+representation can be written in the more-subtracted convention. Two
+operations are involved: first rewrite the dispersive kernels for the
+same functions; then, if necessary, apply the derived ambiguity
+transformation to reach the desired Taylor convention. The first
+operation supplies spectral moments. The second redistributes their
+polynomial contributions among the functions while leaving the full
+form factors unchanged.
+
+\subsection{The elementary kernel identity}
+
+For an integer $n\geq0$, away from the integration contour,
+\begin{align}
+\frac{z^n}{x'^n(x'-z)}
+-\frac{z^{n+1}}{x'^{n+1}(x'-z)}
+&=\frac{z^n(x'-z)}{x'^{n+1}(x'-z)}\notag\\*
+&=\frac{z^n}{x'^{n+1}}.
+\label{amb:oversubtraction-identity}
+\end{align}
+Thus one extra subtraction replaces an $n$-subtracted kernel by an
+$(n+1)$-subtracted kernel plus a monomial in the external variable.
+We use the same cut prescription and convergence assumptions as the
+reconstruction. If a common regulator is needed, the identity is used
+before removing that regulator; an individual moment is assigned a
+finite value only when this is justified by the adopted prescription.
+
+For example, the twice-subtracted $\mathcal M_0$ of our present
+representation is
+\begin{equation}
+\mathcal M_0(s)=m_0^0+m_0^1\frac{s}{M_{D_1}^2}
+ +\frac{s^2}{\pi}\int_{s_{\rm th}}^\infty
+ \frac{\operatorname{Im}\mathcal M_0(s')}{s'^2(s'-s-i0)}\,ds'.
+\end{equation}
+Applying \eqref{amb:oversubtraction-identity} with $n=2$ gives
+\begin{align}
+\mathcal M_0(s)={}&m_0^0+m_0^1\frac{s}{M_{D_1}^2}
+ +\frac{s^2}{\pi}\int_{s_{\rm th}}^\infty
+ \frac{\operatorname{Im}\mathcal M_0(s')}{s'^3}\,ds'\notag\\*
+&+\frac{s^3}{\pi}\int_{s_{\rm th}}^\infty
+ \frac{\operatorname{Im}\mathcal M_0(s')}{s'^3(s'-s-i0)}\,ds'.
+\label{amb:M0-extra-subtraction}
+\end{align}
+If the new quadratic term is written $m_0^2s^2/M_{D_1}^4$, its
+coefficient for this same function is fixed:
+\begin{equation}
+m_0^2=\frac{M_{D_1}^4}{\pi}\int_{s_{\rm th}}^\infty
+\frac{\operatorname{Im}\mathcal M_0(s')}{s'^3}\,ds'.
+\label{amb:M0-moment}
+\end{equation}
+It is not a new independent fit parameter when merely rewriting the
+existing two-subtraction solution.
+
+The unsubtracted crossed longitudinal function provides another useful
+case. With $n=0$ the same identity is
+\begin{equation}
+\frac1{x'-x-i0}=\frac1{x'}+
+\frac{x}{x'(x'-x-i0)}.
+\end{equation}
+Consequently,
+\begin{align}
+\mathcal D_1^I(x)
+&=\frac1\pi\int_{t_{\rm th}}^\infty
+ \frac{\operatorname{Im}\mathcal D_1^I(x')}{x'-x-i0}\,dx'\notag\\*
+&=\frac1\pi\int_{t_{\rm th}}^\infty
+ \frac{\operatorname{Im}\mathcal D_1^I(x')}{x'}\,dx'
+ +\frac{x}{\pi}\int_{t_{\rm th}}^\infty
+ \frac{\operatorname{Im}\mathcal D_1^I(x')}{x'(x'-x-i0)}\,dx'.
+\label{amb:D1-extra-subtraction}
+\end{align}
+The first term is its original value at $x=0$. It need not vanish.
+The additional constant slot in the once-subtracted representation
+first reproduces that value; a subsequent ambiguity transformation may
+set the chosen isospin-$3/2$ value to zero by compensating elsewhere.
+
+\subsection{Every additional polynomial contribution}
+
+For the three direct-channel functions, the polynomial pieces supplied
+by one additional subtraction are respectively
+\begin{align}
+\mathcal M_0:\quad&
+ \frac{s^2}{\pi}\int_{s_{\rm th}}^\infty
+ \frac{\operatorname{Im}\mathcal M_0(s')}{s'^3}\,ds',\notag\\*
+\mathcal M_1:\quad&
+ \frac{s}{\pi}\int_{s_{\rm th}}^\infty
+ \frac{\operatorname{Im}\mathcal M_1(s')}{s'^2}\,ds',\notag\\*
+\widetilde{\mathcal M}_1:\quad&
+ \frac{s^2}{\pi}\int_{s_{\rm th}}^\infty
+ \frac{\operatorname{Im}\widetilde{\mathcal M}_1(s')}{s'^3}\,ds'.
+\label{amb:three-M-moments}
+\end{align}
+For each of the two crossed isospins $I=1/2,3/2$, the three pieces are
+\begin{align}
+\mathcal D_0^I:\quad&
+ \frac{x^2}{\pi}\int_{t_{\rm th}}^\infty
+ \frac{\operatorname{Im}\mathcal D_0^I(x')}{x'^3}\,dx',\notag\\*
+\mathcal D_1^I:\quad&
+ \frac1\pi\int_{t_{\rm th}}^\infty
+ \frac{\operatorname{Im}\mathcal D_1^I(x')}{x'}\,dx',\notag\\*
+\widetilde{\mathcal D}_1^I:\quad&
+ \frac{x}{\pi}\int_{t_{\rm th}}^\infty
+ \frac{\operatorname{Im}\widetilde{\mathcal D}_1^I(x')}{x'^2}\,dx'.
+\label{amb:six-D-moments}
+\end{align}
+These are nine explicitly specified contributions: three direct-channel
+ones and three for each crossed isospin. They follow by applying the
+same displayed identity separately to every integral. The subtraction
+orders change from $(2,1,2;2,0,1;2,0,1)$ to
+$(3,2,3;3,1,2;3,1,2)$, where each entry gives the number of subtractions
+in the corresponding ordinary integral.
+
+\subsection{Reaching the three-subtraction Taylor convention}
+
+Begin with a solution in the present $n=2$ convention and rewrite all
+its integrals as above, leaving the functions themselves unchanged.
+The original five Taylor conditions are still satisfied. Its newly
+available isospin-$3/2$ quadratic, constant, and linear slots can now be
+removed with the three-parameter transformation derived in this note.
+The required parameters are
+\begin{align}
+ A&=-\frac1\pi\int_{t_{\rm th}}^\infty
+       \frac{\operatorname{Im}\mathcal D_1^{3/2}(x')}{x'}\,dx',
+ \notag\\*
+ B&=-\frac{M_{D_1}^2}{\pi}\int_{t_{\rm th}}^\infty
+       \frac{\operatorname{Im}\widetilde{\mathcal D}_1^{3/2}(x')}{x'^2}\,dx',
+ \notag\\*
+ C&=-\frac{M_{D_1}^4}{\pi}\int_{t_{\rm th}}^\infty
+       \frac{\operatorname{Im}\mathcal D_0^{3/2}(x')}{x'^3}\,dx'.
+\label{amb:ABC-moments}
+\end{align}
+Indeed, $\delta\mathcal D_1^{3/2}=A$ cancels the first value,
+$\delta\widetilde{\mathcal D}_1^{3/2}=Bx/M_{D_1}^2$ cancels the
+second linear term, and
+$\delta\mathcal D_0^{3/2}=Cx^2/M_{D_1}^4$ cancels the third quadratic
+term. The other six function shifts must be included at the same time;
+those are precisely the compensations required by the four invariance
+equations. The full form factors remain unchanged.
+
+A genuinely broader $n=3$ solution class may permit additional
+independent amplitude coefficients. In contrast, when an already fixed
+$n=2$ solution is only being rewritten, its additional coefficients
+are constrained by these moments and by the compensating shifts.
+This is the sense in which the less-subtracted representation is
+embedded in the more-subtracted one.
+
+\section{Meaning for the reconstruction and its use}
+\label{amb:consequences}
+
+The ambiguity analysis is logically subsequent to the dispersive
+reconstruction. The reconstruction establishes which original
+partial-wave combinations occur under the integrals and identifies
+the nine functions. At that point one may retain their general allowed
+polynomial pieces, solve the homogeneous invariance equations, and
+then impose the selected Taylor and asymptotic conditions.
+
+The six-coefficient allocation in the reconstruction note is a
+particular fully fixed $n=2$ convention. Its earlier coefficient map
+proved uniqueness within the selected slots. The present functional
+analysis supplies the additional statement that all allowed
+redefinitions have been classified and that the five conditions remove
+the entire regular $n=2$ polynomial freedom.
+
+Since the four complete form factors are unchanged, every partial-wave
+projection of them is unchanged as well. A polynomial shift of one
+single-variable function is accompanied by changes in the crossed
+contributions. In a dispersive numerical implementation, their projected
+inhomogeneities must therefore be transformed together. The phase
+information and physical observables cannot determine a redundant
+allocation of polynomial pieces.
+
+The result is a convention for the functions and their subtraction
+coefficients, not a removal of any physical amplitude contribution.
+The number of ambiguity parameters must not be confused with the
+number of independent amplitude coefficients or with the number of
+solutions of a subsequently imposed unitarity problem.
+
+\section*{Sources and verification}
+\addcontentsline{toc}{section}{Sources and verification}
+\begin{enumerate}
+\item P.~Stoffer, supplied excerpt \texttt{Ambiguity\_of\_decomposition.pdf},
+Section 2.5.2, printed pp.~42--43, Eqs.~(2.92)--(2.96).
+The functional-invariance, differentiation, and gauge-fixing strategy is
+followed here with the crossing coefficients of $D_1\to D\pi\pi$.
+\item Supplied theoretical note \texttt{D1Dpipi.pdf}, dated
+8 November 2026. Section 7.1 fixes the single-variable-function notation
+and the reconstructed form factors; the earlier sections fix the
+kinematics and isospin conventions.
+\item \emph{Reconstruction theorem for $D_1\to D\pi\pi$:
+A complete fixed-variable derivation following Appendix C}, revised
+10 November 2026, 65 pages. The present note analyzes the ambiguity
+only after that reconstruction and its partial-wave origin have been
+established.
+\end{enumerate}
+
+The thirteen-parameter family was substituted into all four original
+form factors and checked symbolically. The independent coefficient
+counts, pole and Taylor constraints, the three-parameter transformation,
+and the five-parameter two-subtraction family were also checked.
+Supplementary calculations allowing extra positive powers and higher
+poles recovered the same thirteen-dimensional family. These checks
+support the explicit differentiation proof rather than replace it.
+\end{document}

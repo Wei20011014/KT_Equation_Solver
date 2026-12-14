@@ -1,0 +1,201 @@
+\subsection{Explicit $D\pi$ hat functions}
+\label{app:explicit-dpi-hats}
+For the target channel $x=t$, put $z=z_t$ and define
+\begin{align}
+ a&=\frac{\Sigma_0-x-A/x}{2},&
+ c&=\frac{\Sigma_0-x+A/x}{2},&
+ b&=\frac{\lambda^{1/2}(x,\mu,m_\pi^2)
+              \lambda^{1/2}(x,M_D^2,m_\pi^2)}{2x},\\
+ s(x,z)&=a+bz,&u(x,z)&=c-bz,
+ &L_p(x)&=\lambda(x,\mu,m_\pi^2),\\
+ e&=\frac{x-\Delta}{2x},&
+ f&=\frac{(x+\mu-m_\pi^2)b}{L_p(x)},&
+ h&=\frac{3\mu}{4x},\qquad k=\frac{3\mu^2}{4xb}.
+\label{eq:hat-dpi-kinematics}
+\end{align}
+Here $\mu=M_{D_1}^2$, $\Delta=M_D^2-m_\pi^2$ and
+$A=(\mu-m_\pi^2)\Delta$. All square roots and integration paths use
+Sec.~\ref{sec:explicit-hat-contours}'s continuation. In particular,
+$b=2p_xq_x$, and the helicity coefficient in the main text is
+$\alpha_x=e+fz$. The following abbreviations are purely kinematic:
+\begin{align}
+ \ell_0&=\frac{c-x}{\mu},& \ell_1&=-\frac b\mu,\\
+ q_0&=\frac{c(a-x)+A}{\mu^2},&
+ q_1&=\frac{b(c-a+x)}{\mu^2},&q_2&=-\frac{b^2}{\mu^2},\\
+ r_0&=\frac{c-\Delta}{\mu},&r_1&=-\frac b\mu,&
+ v_0&=\frac{2c}{\mu},\qquad v_1=-\frac{2b}{\mu}.
+\label{eq:hat-dpi-coefficients}
+\end{align}
+Thus $(u-x)/\mu=\ell_0+\ell_1z$,
+$[u(s-x)+A]/\mu^2=q_0+q_1z+q_2z^2$,
+$(u-\Delta)/\mu=r_0+r_1z$, and $2u/\mu=v_0+v_1z$.
+To avoid confusing these coefficients with subtraction constants, none of
+$e,f,h,k,\ell_i,q_i,r_i,v_i$ is an additional fit parameter.
+
+Write the two types of angular moments as
+\begin{equation}
+ \mathsf S_n[X](x)=\frac12\int_{\mathcal C_{x\leftarrow s}}
+ dz\,z^nX(a+bz),\qquad
+ \mathsf U_n[X](x)=\frac12\int_{\mathcal C_{x\leftarrow u}}
+ dz\,z^nX(c-bz).
+\label{eq:hat-dpi-moments}
+\end{equation}
+Both oriented paths start at $z=-1$ and end at $z=1$; they are continued
+and deformed separately for the indicated source. The moments are not
+required to use a common geometric path.
+
+\paragraph{Projection before expanding the sources.}
+For the crossed target form factors set $F_\pm=F_A\pm F_B$. Applying
+\eqref{eq:poly-basis-dpi} to the helicity projections gives
+\begin{align}
+ \widehat{\mathcal D}_0^I(x)
+ &=\frac12\left\langle F_--(e+fz)F_+\right\rangle,\\
+ \widehat{\widetilde{\mathcal D}}_1^I(x)
+ &=h\left\langle(1-z^2)F_+\right\rangle,\\
+ \widehat{\mathcal D}_1^I(x)
+ &=k\left\langle zF_- -ezF_+
+                  +\frac f2(1-3z^2)F_+\right\rangle.
+\label{eq:hat-dpi-projectors}
+\end{align}
+The brackets mean $\tfrac12\int dz$, applied source by source. For example,
+\begin{equation}
+\widehat N_{1,\perp}=\frac{q_x}{2M_{D_1}}
+\langle(1-z^2)F_+\rangle.
+\end{equation}
+The factor of $1/2$ is essential in the last two projectors.
+
+\paragraph{The $\pi\pi$ source.}
+Define $L_j$ to be the response to $\mathcal F_{A,s}^{(0)}=\mathcal M_0$
+and $P_j$ the response to
+$(\mathcal F_{A,s}^{(1)},\mathcal F_{B,s}^{(1)})
+=((u-x)\mathcal M_1/\mu,\widetilde{\mathcal M}_1)$,
+before multiplying by isospin crossing coefficients. The three $L_j$ are
+\begin{align}
+ L_0={}&\frac12\left[(1-e)\mathsf S_0[\mathcal M_0]
+                     -f\mathsf S_1[\mathcal M_0]\right],\\
+ L_1={}&k\left[\frac f2\mathsf S_0[\mathcal M_0]
+ +(1-e)\mathsf S_1[\mathcal M_0]
+ -\frac{3f}{2}\mathsf S_2[\mathcal M_0]\right],\\
+ \widetilde L_1={}&h\left[\mathsf S_0[\mathcal M_0]
+                          -\mathsf S_2[\mathcal M_0]\right].
+\label{eq:hat-dpi-L}
+\end{align}
+The three $P_j$ are
+\begin{align}
+ P_0={}&\frac12\Bigl\{
+ (1-e)\ell_0\mathsf S_0[\mathcal M_1]
+ +[(1-e)\ell_1-f\ell_0]\mathsf S_1[\mathcal M_1]
+ -f\ell_1\mathsf S_2[\mathcal M_1]\notag\\
+ &\hspace{2.2em}-(1+e)\mathsf S_0[\widetilde{\mathcal M}_1]
+ -f\mathsf S_1[\widetilde{\mathcal M}_1]\Bigr\},\\
+ P_1={}&k\Bigl\{
+ \frac{f\ell_0}{2}\mathsf S_0[\mathcal M_1]
+ +\left[(1-e)\ell_0+\frac{f\ell_1}{2}\right]
+       \mathsf S_1[\mathcal M_1]\notag\\
+ &+\left[(1-e)\ell_1-\frac{3f\ell_0}{2}\right]
+       \mathsf S_2[\mathcal M_1]
+ -\frac{3f\ell_1}{2}\mathsf S_3[\mathcal M_1]\notag\\
+ &+\frac f2\mathsf S_0[\widetilde{\mathcal M}_1]
+ -(1+e)\mathsf S_1[\widetilde{\mathcal M}_1]
+ -\frac{3f}{2}\mathsf S_2[\widetilde{\mathcal M}_1]\Bigr\},\\
+ \widetilde P_1={}&h\Bigl\{
+ \ell_0\bigl(\mathsf S_0[\mathcal M_1]-\mathsf S_2[\mathcal M_1]\bigr)
+ +\ell_1\bigl(\mathsf S_1[\mathcal M_1]-\mathsf S_3[\mathcal M_1]\bigr)\notag\\
+ &+\mathsf S_0[\widetilde{\mathcal M}_1]
+ -\mathsf S_2[\widetilde{\mathcal M}_1]\Bigr\}.
+\label{eq:hat-dpi-P}
+\end{align}
+All quantities in these equations are evaluated at the same target $x$.
+
+\paragraph{The crossed $D\pi$ source.}
+For an individual crossed isospin $J=\tfrac12,\tfrac32$, the $u$-channel
+reconstruction implies
+\begin{align}
+ F_+^{[J]}={}&2\mathcal D_0^J(u)
+ +2(q_0+q_1z+q_2z^2)\mathcal D_1^J(u)
+ +(r_0+r_1z)\widetilde{\mathcal D}_1^J(u),\\
+ F_-^{[J]}={}&(v_0+v_1z)\widetilde{\mathcal D}_1^J(u).
+\end{align}
+Denote their three projected responses by $R_0^J,R_1^J,\widetilde R_1^J$.
+Expanding every polynomial in $z$ gives
+\begin{align}
+ R_0^J={}&-e\mathsf U_0[\mathcal D_0^J]
+          -f\mathsf U_1[\mathcal D_0^J]\notag\\
+ &-eq_0\mathsf U_0[\mathcal D_1^J]
+ -(eq_1+fq_0)\mathsf U_1[\mathcal D_1^J]
+ -(eq_2+fq_1)\mathsf U_2[\mathcal D_1^J]
+ -fq_2\mathsf U_3[\mathcal D_1^J]\notag\\
+ &+\frac12\Bigl\{
+ (v_0-er_0)\mathsf U_0[\widetilde{\mathcal D}_1^J]
+ +(v_1-er_1-fr_0)\mathsf U_1[\widetilde{\mathcal D}_1^J]
+ -fr_1\mathsf U_2[\widetilde{\mathcal D}_1^J]\Bigr\},
+\label{eq:hat-dpi-R0}\\
+ R_1^J={}&k\Bigl\{
+ f\mathsf U_0[\mathcal D_0^J]
+ -2e\mathsf U_1[\mathcal D_0^J]
+ -3f\mathsf U_2[\mathcal D_0^J]\notag\\
+ &+fq_0\mathsf U_0[\mathcal D_1^J]
+ +(fq_1-2eq_0)\mathsf U_1[\mathcal D_1^J]
+ +(fq_2-2eq_1-3fq_0)\mathsf U_2[\mathcal D_1^J]\notag\\
+ &+(-2eq_2-3fq_1)\mathsf U_3[\mathcal D_1^J]
+ -3fq_2\mathsf U_4[\mathcal D_1^J]\notag\\
+ &+\frac{fr_0}{2}\mathsf U_0[\widetilde{\mathcal D}_1^J]
+ +\left(v_0-er_0+\frac{fr_1}{2}\right)
+     \mathsf U_1[\widetilde{\mathcal D}_1^J]\notag\\
+ &+\left(v_1-er_1-\frac{3fr_0}{2}\right)
+     \mathsf U_2[\widetilde{\mathcal D}_1^J]
+ -\frac{3fr_1}{2}\mathsf U_3[\widetilde{\mathcal D}_1^J]\Bigr\},
+\label{eq:hat-dpi-R1}\\
+ \widetilde R_1^J={}&h\Bigl\{
+ 2\bigl(\mathsf U_0[\mathcal D_0^J]-\mathsf U_2[\mathcal D_0^J]\bigr)\notag\\
+ &+2q_0\mathsf U_0[\mathcal D_1^J]
+ +2q_1\mathsf U_1[\mathcal D_1^J]
+ +2(q_2-q_0)\mathsf U_2[\mathcal D_1^J]
+ -2q_1\mathsf U_3[\mathcal D_1^J]
+ -2q_2\mathsf U_4[\mathcal D_1^J]\notag\\
+ &+r_0\bigl(\mathsf U_0[\widetilde{\mathcal D}_1^J]
+              -\mathsf U_2[\widetilde{\mathcal D}_1^J]\bigr)
+ +r_1\bigl(\mathsf U_1[\widetilde{\mathcal D}_1^J]
+              -\mathsf U_3[\widetilde{\mathcal D}_1^J]\bigr)\Bigr\}.
+\label{eq:hat-dpi-Rtilde}
+\end{align}
+The index $J$ in these three equations denotes crossed-channel isospin,
+not angular momentum.
+
+\paragraph{All six $D\pi$ hats.}
+With the source responses now completely explicit, the crossing matrices
+in the main text yield
+\begin{align}
+ \widehat{\mathcal D}_0^{1/2}
+ &=\frac{\sqrt6}{6}L_0-P_0-\frac13R_0^{1/2}+\frac43R_0^{3/2},\\
+ \widehat{\mathcal D}_1^{1/2}
+ &=\frac{\sqrt6}{6}L_1-P_1-\frac13R_1^{1/2}+\frac43R_1^{3/2},\\
+ \widehat{\widetilde{\mathcal D}}_1^{1/2}
+ &=\frac{\sqrt6}{6}\widetilde L_1-\widetilde P_1
+       -\frac13\widetilde R_1^{1/2}+\frac43\widetilde R_1^{3/2},\\
+ \widehat{\mathcal D}_0^{3/2}
+ &=\frac{\sqrt6}{6}L_0+\frac12P_0+\frac23R_0^{1/2}+\frac13R_0^{3/2},\\
+ \widehat{\mathcal D}_1^{3/2}
+ &=\frac{\sqrt6}{6}L_1+\frac12P_1+\frac23R_1^{1/2}+\frac13R_1^{3/2},\\
+ \widehat{\widetilde{\mathcal D}}_1^{3/2}
+ &=\frac{\sqrt6}{6}\widetilde L_1+\frac12\widetilde P_1
+       +\frac23\widetilde R_1^{1/2}+\frac13\widetilde R_1^{3/2}.
+\label{eq:hat-dpi-six}
+\end{align}
+These expressions contain only the moments in
+\eqref{eq:hat-dpi-moments} and the explicitly listed kinematic coefficients.
+There are no unevaluated projections of reconstructed form factors.
+
+\paragraph{The $u$-channel does not introduce another six functions.}
+Exchange $t\leftrightarrow u$ while holding the target value $x$ fixed.
+Then $z_u=z_t$, the crossed $s$-channel $I_s=1$ coefficient changes sign,
+and $\mathcal F_{A,s}^{(1)}\propto u-t$ changes sign as well. The total
+crossed form factors consequently obey
+$F_{A,u}^{\mathrm{cross}}=F_{A,t}^{\mathrm{cross}}$ and
+$F_{B,u}^{\mathrm{cross}}=-F_{B,t}^{\mathrm{cross}}$ after this relabelling.
+Thus $F_{-,u}=F_{+,t}$ and $F_{+,u}=F_{-,t}$, exactly compensating the
+interchange of $F_+$ and $F_-$ in the $u$-channel helicity projectors.
+For the common Bose-identified $D\pi$ SVFs and correspondingly continued
+contours, every redefined $u$-channel hat equals its $t$-channel counterpart
+in \eqref{eq:hat-dpi-six} evaluated at $x=u$. There is no extra
+$(-1)^J$ factor in this convention.

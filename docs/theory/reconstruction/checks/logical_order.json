@@ -1,0 +1,6 @@
+{
+  "logical_order": "partial waves and crossing -> explicit dispersion integrals -> kernel extraction -> three-channel matching -> subtraction polynomial matching -> spectral identification -> analytic definitions",
+  "no_named_SVF_before_matching": true,
+  "unique_labels": 192,
+  "unresolved_source_references": []
+}

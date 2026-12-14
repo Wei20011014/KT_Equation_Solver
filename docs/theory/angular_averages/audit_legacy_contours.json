@@ -1,0 +1,163 @@
+{
+  "scope": "Legacy angular_averages.hat_s/_to_new_M_basis; active BasisSystem uses its own direct polynomial projectors and bypasses these transforms.",
+  "test_svf": "D0_half(x)=log(1-x/sD), D0_threehalf=D1=Dtilde1=0; N=R",
+  "pseudothreshold": [
+    {
+      "s_minus_a_GeV2": -0.0001,
+      "lambda_GeV4": 0.0018072660000001406,
+      "raw_nonzero_lambda_projector": [
+        -2516.3317004857954,
+        1178775889.9296978
+      ],
+      "legacy_public": [
+        -2516.3317004857913,
+        1178775889.9296973
+      ],
+      "relative_difference": 4.0451892704391944e-16
+    },
+    {
+      "s_minus_a_GeV2": -4e-05,
+      "lambda_GeV4": 0.0007229039999998577,
+      "raw_nonzero_lambda_projector": [
+        -15780.252716580713,
+        11650330233.972773
+      ],
+      "legacy_public": [
+        1268590496.1180263,
+        355772638.8717506
+      ],
+      "relative_difference": 0.9755585538096458
+    },
+    {
+      "s_minus_a_GeV2": -1e-05,
+      "lambda_GeV4": 0.00018072569999816324,
+      "raw_nonzero_lambda_projector": [
+        -252622.81386186735,
+        372834955486.1819
+      ],
+      "legacy_public": [
+        690578343.1476382,
+        510863493.79986507
+      ],
+      "relative_difference": 0.9986315054859989
+    },
+    {
+      "s_minus_a_GeV2": 1e-05,
+      "lambda_GeV4": -0.0001807255000016994,
+      "raw_nonzero_lambda_projector": [
+        372850938330.8196,
+        9.597068155196259e-06
+      ],
+      "legacy_public": [
+        511100622.1731736,
+        690318698.1299844
+      ],
+      "relative_difference": 0.9986309255409609
+    },
+    {
+      "s_minus_a_GeV2": 4e-05,
+      "lambda_GeV4": -0.0007229007999995929,
+      "raw_nonzero_lambda_projector": [
+        11652343891.0588,
+        5.998152635462359e-07
+      ],
+      "legacy_public": [
+        355984234.5046597,
+        1268281739.8395958
+      ],
+      "relative_difference": 0.9755405443965937
+    },
+    {
+      "s_minus_a_GeV2": 0.0001,
+      "lambda_GeV4": -0.0018072460000055912,
+      "raw_nonzero_lambda_projector": [
+        1179286785.5105956,
+        2.9986075472145914e-08
+      ],
+      "legacy_public": [
+        1179286785.5105956,
+        2.998607547214592e-08
+      ],
+      "relative_difference": 5.611395787462392e-33
+    }
+  ],
+  "critical_rim": [
+    {
+      "direct": "s",
+      "source": "N",
+      "q_c": 0.16489880469495516,
+      "returned_sides": [
+        0
+      ],
+      "zero_moment_returned_side": [
+        -2.2413233945955437,
+        0.0
+      ],
+      "zero_moment_correct_upper_rim": [
+        -2.2413233945955437,
+        -3.141592653589793
+      ],
+      "absolute_difference": 3.141592653589793
+    },
+    {
+      "direct": "t",
+      "source": "M",
+      "q_c": 4.651564606235247,
+      "returned_sides": [
+        0
+      ],
+      "zero_moment_returned_side": [
+        0.05670838143900653,
+        0.0
+      ],
+      "zero_moment_correct_upper_rim": [
+        0.05670838143900653,
+        -3.141592653589793
+      ],
+      "absolute_difference": 3.141592653589793
+    },
+    {
+      "direct": "t",
+      "source": "R",
+      "q_c": 5.189825252809797,
+      "returned_sides": [
+        0
+      ],
+      "zero_moment_returned_side": [
+        -5.690446719336991,
+        0.0
+      ],
+      "zero_moment_correct_upper_rim": [
+        -5.690446719336991,
+        -3.141592653589793
+      ],
+      "absolute_difference": 3.141592653589793
+    }
+  ],
+  "critical_end": [
+    {
+      "direct": "s",
+      "source": "N",
+      "q_d": 1.3283993274800014,
+      "min_distance_to_branch_point": 0.0,
+      "nonfinite_log_nodes": 1,
+      "moment_is_finite": false
+    },
+    {
+      "direct": "t",
+      "source": "M",
+      "q_d": 5.634435327619638,
+      "min_distance_to_branch_point": 3.469446951953614e-16,
+      "nonfinite_log_nodes": 0,
+      "moment_is_finite": true
+    },
+    {
+      "direct": "t",
+      "source": "R",
+      "q_d": 5.210972895155061,
+      "min_distance_to_branch_point": 8.881784197001252e-16,
+      "nonfinite_log_nodes": 0,
+      "moment_is_finite": true
+    }
+  ]
+}

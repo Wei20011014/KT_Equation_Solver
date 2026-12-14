@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "method": "Actual delivered LaTeX RHS parsed; all coefficients of all independent angular moments agree exactly with prior independently validated kernels.",
+  "checks": {
+    "D0": {
+      "all_moment_coefficients_identical": true,
+      "residuals": []
+    },
+    "D1": {
+      "all_moment_coefficients_identical": true,
+      "residuals": []
+    },
+    "Dtilde": {
+      "all_moment_coefficients_identical": true,
+      "residuals": []
+    },
+    "no_auxiliary_notation": true
+  }
+}

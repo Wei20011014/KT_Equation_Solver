@@ -1,0 +1,16 @@
+Exact n=2 polynomial reconstruction audit
+SymPy version: 1.13.3
+Symbols: mu != 0; Delta, Sigma, s, v arbitrary; v=u-t; s+t+u=Sigma.
+Raw coefficient order: (a, b, m, e, f, ah, bh, gh, aq, bq, gq)
+Physical coefficient order: (A0,A1,B0,C0,E0,E1).
+Raw-to-physical coefficient matrix (6 x 11):
+Matrix([[1, 0, 0, 0, 0, 2*sqrt(6)/3, sqrt(6)*Sigma/(3*mu), sqrt(6)*(-Delta/3 + Sigma/2)/mu, 4*sqrt(6)/3, 2*sqrt(6)*Sigma/(3*mu), sqrt(6)*(-2*Delta/3 + Sigma)/mu], [0, 1, 0, 0, 0, 0, -sqrt(6)/3, -sqrt(6)/2, 0, -2*sqrt(6)/3, -sqrt(6)], [0, 0, 0, 0, 0, 0, sqrt(6)/3, -sqrt(6)/6, 0, 2*sqrt(6)/3, -sqrt(6)/3], [0, 0, 1, 0, 0, 0, 2/3, 1, 0, -2/3, -1], [0, 0, 0, 1, 0, 4/3, 2*Sigma/(3*mu), (-2*Delta - Sigma)/(3*mu), -4/3, -2*Sigma/(3*mu), (2*Delta + Sigma)/(3*mu)], [0, 0, 0, 0, 1, 0, -2/3, 1/3, 0, 2/3, -1/3]])
+Exact symbolic rank = 6
+Exact nullity = 5
+Displayed five-mode matrix has rank = 5
+All four reconstructed zero-mode residuals: [0, 0, 0, 0]
+Raw-to-physical map times displayed zero-mode matrix: identically zero.
+Compact-vs-expanded zero-mode residuals: [0, 0, 0]
+Five gauge conditions on displayed modes: identity 5 x 5.
+Inverse residual-polynomial mapping residuals: [0, 0, 0, 0]
+PASS: all assertions succeeded with exact symbolic arithmetic.

@@ -1,0 +1,26 @@
+Logical-order revision completed 10 November 2026.
+Final PDF: 65 pages. Standalone LaTeX source matches this build.
+
+The entire decomposition through polynomial matching contains only original
+partial waves and explicit crossing weights. No named single-variable functions
+or named SVF imaginary parts occur before the matching proof is complete.
+Section 11 then identifies the recurring spectral combinations and defines all
+nine analytic functions explicitly in terms of original partial-wave integrals.
+Compact ImSVF dispersion formulas appear only as later consequences.
+
+Independent math checks passed:
+- Original Section 4.4 helicity expansions versus polynomial channel cuts.
+- All 40 generated channel equations: crossing signs and subtraction orders.
+- General-n kernel identities and exact signed polynomial remainders.
+- Flattened scalar coefficients and both original P-wave helicities.
+- All 102 generated slice terms at each of n=2,3,4.
+- Final reconstruction versus common representations and original wave formulas.
+- Bose parity and inverse map for the six subtraction coefficients.
+See algebra_audit.log and the rerunnable check scripts.
+
+All 65 pages visually inspected in rendered PNGs; dense pages also reviewed
+at full size. Integral kernels remain attached to their original-f brackets.
+No clipping, missing glyphs, equation-number overlap, or unresolved references.
+No overfull/underfull warnings in the final LaTeX log.
+
+The original D1Dpipi.pdf is unchanged; see layout_check.json for its SHA256.

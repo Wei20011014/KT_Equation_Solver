@@ -1,0 +1,511 @@
+\section{Regularity, growth restrictions, and gauge choices}
+\label{gauge:restrictions}
+
+The thirteen parameters found above describe changes of the nine
+single-variable functions that leave all four form factors unchanged.
+We now restrict these changes in successive steps. Throughout this
+section, $E_0,E_1,\widetilde E_1$ and
+$O_0,O_1,\widetilde O_1$ denote the combinations of \emph{shifts}
+defined earlier. Thus a condition such as $E_0(0)=0$ is a condition on
+the difference between two decompositions, not an assertion that an
+individual physical function vanishes.
+
+\subsection{Removing the poles: thirteen parameters become nine}
+
+For reference, the even combinations of shifts have the form
+\begin{align}
+ E_1(x)&=\frac{c_0}{x}+c_1,\notag\\*
+ \widetilde E_1(x)&=\frac{e_0}{x}+e_1
+                  -c_1\frac{x}{M_{D_1}^2},\notag\\*
+ E_0(x)&=b_0-\frac{c_0}{M_{D_1}^4}
+                \left(x+\frac{\Delta_{D_1\pi}\Delta_{D\pi}}{x}\right)
+          -\frac{c_1}{M_{D_1}^4}(\Sigma_0x-x^2)\notag\\*
+ &\hspace{8mm}+\frac{\Delta_{D\pi}+x}{2M_{D_1}^2}
+                  \widetilde E_1(x).
+ \label{gauge:even-general-recalled}
+\end{align}
+The odd combinations are
+\begin{align}
+ O_1(x)&=\frac{d_0}{x}+d_1+d_2x,\notag\\*
+ \widetilde O_1(x)&=\frac{v_0}{x}+v_1+v_2x
+                    -\frac{2d_2x^2}{3M_{D_1}^2},\notag\\*
+ O_0(x)&=-w_0-w_1x-\frac{2d_1x^2}{M_{D_1}^4}
+                    -\frac{2d_2x^3}{3M_{D_1}^4}\notag\\*
+ &\hspace{8mm}-\frac{x(\Sigma_0-x)+\Delta_{D_1\pi}\Delta_{D\pi}}
+                       {M_{D_1}^4}O_1(x)
+       +\frac{\Delta_{D\pi}+x}{2M_{D_1}^2}\widetilde O_1(x).
+ \label{gauge:odd-general-recalled}
+\end{align}
+The five even parameters and eight odd parameters give thirteen in
+total. Regularity of $E_1$ and $\widetilde E_1$ at $x=0$ requires
+$c_0=e_0=0$. Regularity of $O_1$ and $\widetilde O_1$ requires
+$d_0=v_0=0$. After these four conditions, $E_0$ and $O_0$ also have no
+poles, so no additional condition is needed at this step:
+\begin{equation}
+ c_0=e_0=d_0=v_0=0,
+ \qquad 13-4=9.
+ \label{gauge:no-poles}
+\end{equation}
+The remaining parameters are
+\begin{equation}
+ b_0,c_1,e_1;\qquad d_1,d_2,w_0,w_1,v_1,v_2.
+ \label{gauge:nine-parameters}
+\end{equation}
+
+\subsection{The polynomial class appropriate to three subtractions}
+
+Consider the class in which the allowed changes of
+$\mathcal M_0,\mathcal M_1,\widetilde{\mathcal M}_1$ have degrees at
+most two, one, and two, respectively. For each crossed-channel
+isospin, the degrees of the changes of
+$\mathcal D_0,\mathcal D_1,\widetilde{\mathcal D}_1$ are at most two,
+zero, and one. These are the polynomial slots of ordinary dispersion
+relations with subtraction orders
+$(3,2,3;\,3,1,2;\,3,1,2)$.
+
+In particular, $O_1$ must be constant. Equation~\eqref{gauge:odd-general-recalled}
+therefore gives
+\begin{equation}
+ d_2=0,
+ \qquad 9-1=8.
+ \label{gauge:n3-growth}
+\end{equation}
+This also removes the quadratic term in $\widetilde O_1$. The same
+parameter generates the forbidden quadratic term in
+$\delta\mathcal M_1$ and cubic term in
+$\delta\widetilde{\mathcal M}_1$ in the general solution. The apparent
+cubic terms in $O_0$ already cancel each other before imposing
+$d_2=0$. The resulting crossed combinations are explicitly
+\begin{align}
+ E_1(x)&=c_1,\notag\\*
+ \widetilde E_1(x)&=e_1-c_1\frac{x}{M_{D_1}^2},\notag\\*
+ E_0(x)&=b_0+\frac{\Delta_{D\pi}e_1}{2M_{D_1}^2}\notag\\*
+ &\quad+\left[\frac{e_1}{2M_{D_1}^2}
+       -\frac{c_1(\Sigma_0+\Delta_{D\pi}/2)}{M_{D_1}^4}\right]x
+       +\frac{c_1x^2}{2M_{D_1}^4},\notag\\*
+ O_1(x)&=d_1,\notag\\*
+ \widetilde O_1(x)&=v_1+v_2x,\notag\\*
+ O_0(x)&=-w_0-\frac{\Delta_{D_1\pi}\Delta_{D\pi}d_1}{M_{D_1}^4}
+              +\frac{\Delta_{D\pi}v_1}{2M_{D_1}^2}\notag\\*
+ &\quad+\left[-w_1-\frac{\Sigma_0d_1}{M_{D_1}^4}
+              +\frac{v_1+\Delta_{D\pi}v_2}{2M_{D_1}^2}\right]x\notag\\*
+ &\quad+\left[-\frac{d_1}{M_{D_1}^4}
+              +\frac{v_2}{2M_{D_1}^2}\right]x^2.
+ \label{gauge:n3-expanded}
+\end{align}
+There is no further restriction in this class before fixing Taylor
+coefficients. In particular, eight independent ambiguity parameters
+remain.
+
+\subsection{Imposing the five Taylor conditions used in the reconstruction}
+
+The inverse isospin combinations, for each of the three types of
+crossed function, are
+\begin{align}
+ \delta\mathcal D^{1/2}(x)&=\frac{E(x)}{\sqrt6}-O(x),\notag\\*
+ \delta\mathcal D^{3/2}(x)&=\frac{E(x)}{\sqrt6}+\frac{O(x)}2.
+ \label{gauge:inverse-combinations}
+\end{align}
+We compare two decompositions satisfying the same five conditions
+\begin{align}
+ \mathcal D_0^{1/2}(0)&=\mathcal D_0^{3/2}(0)=0,\notag\\*
+ \bigl(\mathcal D_0^{3/2}\bigr)'(0)&=0,\notag\\*
+ \widetilde{\mathcal D}_1^{1/2}(0)&=
+ \widetilde{\mathcal D}_1^{3/2}(0)=0.
+ \label{gauge:five-full-function-conditions}
+\end{align}
+Their shifts satisfy the corresponding homogeneous conditions.
+Because the two-by-two transformation in
+\eqref{gauge:inverse-combinations} is invertible, the two conditions
+on the constants of $\widetilde{\mathcal D}_1$ are equivalent to
+\begin{equation}
+ \widetilde E_1(0)=e_1=0,
+ \qquad \widetilde O_1(0)=v_1=0.
+ \label{gauge:e1-v1}
+\end{equation}
+The two conditions on the constants of $\mathcal D_0$ then become
+\begin{align}
+ E_0(0)&=b_0=0,\notag\\*
+ O_0(0)&=-w_0-
+       \frac{\Delta_{D_1\pi}\Delta_{D\pi}d_1}{M_{D_1}^4}=0,\notag\\*
+ w_0&=-\frac{\Delta_{D_1\pi}\Delta_{D\pi}d_1}{M_{D_1}^4}.
+ \label{gauge:b0-w0}
+\end{align}
+It remains to impose the derivative condition. The derivatives of the
+two combinations are
+\begin{align}
+ E_0'(0)&=-\frac{c_1(\Sigma_0+\Delta_{D\pi}/2)}{M_{D_1}^4},\notag\\*
+ O_0'(0)&=-w_1-\frac{\Sigma_0d_1}{M_{D_1}^4}
+                     +\frac{\Delta_{D\pi}v_2}{2M_{D_1}^2}.
+ \label{gauge:two-derivatives}
+\end{align}
+Consequently
+\begin{align}
+ 0=\delta\bigl(\mathcal D_0^{3/2}\bigr)'(0)
+ &=\frac{E_0'(0)}{\sqrt6}+\frac{O_0'(0)}2\notag\\*
+ &=-\frac{c_1(\Sigma_0+\Delta_{D\pi}/2)}{\sqrt6M_{D_1}^4}
+   -\frac{w_1}{2}-\frac{\Sigma_0d_1}{2M_{D_1}^4}
+   +\frac{\Delta_{D\pi}v_2}{4M_{D_1}^2},\notag\\*
+ w_1&=-\frac{2c_1(\Sigma_0+\Delta_{D\pi}/2)}{\sqrt6M_{D_1}^4}
+       -\frac{\Sigma_0d_1}{M_{D_1}^4}
+       +\frac{\Delta_{D\pi}v_2}{2M_{D_1}^2}.
+ \label{gauge:w1}
+\end{align}
+Thus the five Taylor conditions determine
+$e_1,v_1,b_0,w_0,w_1$ in terms of $c_1,d_1,v_2$. The count is
+\begin{equation}
+ 13\ \longrightarrow\ 9\ \longrightarrow\ 8\ \longrightarrow\ 3.
+ \label{gauge:successive-counts}
+\end{equation}
+The first arrow imposes regularity, the second imposes the stated
+three-subtraction polynomial degrees, and the third fixes five Taylor
+coefficients. These are distinct restrictions.
+
+\section{The three remaining transformations in the original functions}
+\label{gauge:three-parameter-family}
+
+It is convenient to use the three remaining changes in the
+isospin-$3/2$ functions themselves as parameters:
+\begin{align}
+ \delta\mathcal D_1^{3/2}(x)&=A,\notag\\*
+ \delta\widetilde{\mathcal D}_1^{3/2}(x)&=B\frac{x}{M_{D_1}^2},\notag\\*
+ \delta\mathcal D_0^{3/2}(x)&=C\frac{x^2}{M_{D_1}^4}.
+ \label{gauge:ABC-definitions}
+\end{align}
+Using \eqref{gauge:n3-expanded} and
+\eqref{gauge:inverse-combinations} gives
+\begin{align}
+ A&=\frac{c_1}{\sqrt6}+\frac{d_1}{2},\notag\\*
+ B&=-\frac{c_1}{\sqrt6}+\frac{M_{D_1}^2v_2}{2},\notag\\*
+ C&=\frac{c_1}{2\sqrt6}-\frac{d_1}{2}
+                           +\frac{M_{D_1}^2v_2}{4}.
+ \label{gauge:ABC-forward}
+\end{align}
+The first two equations give
+$d_1=2A-2c_1/\sqrt6$ and
+$M_{D_1}^2v_2=2B+2c_1/\sqrt6$.
+Substitution into the third gives
+$C=2c_1/\sqrt6-A+B/2$. Therefore
+\begin{align}
+ c_1&=\frac{\sqrt6}{4}(2A-B+2C),\notag\\*
+ d_1&=\frac12(2A+B-2C),\notag\\*
+ v_2&=\frac{2A+3B+2C}{2M_{D_1}^2}.
+ \label{gauge:ABC-inverse}
+\end{align}
+Substituting these relations, together with
+\eqref{gauge:e1-v1}--\eqref{gauge:w1}, into the general solution gives
+the following nine shifts. Every function here has the same
+normalization as in the reconstruction of $D_1\to D\pi\pi$:
+\begin{align}
+ \delta\mathcal M_0(s)
+ &=\frac{\sqrt6(2A-B+2C)}{2M_{D_1}^4}
+       \left[(\Sigma_0-s)^2-\Delta_{D_1\pi}\Delta_{D\pi}\right],
+ \label{gauge:ABC-M0}
+\end{align}
+\begin{align}
+ \delta\mathcal M_1(s)
+ &=\frac{2(A+B+2C)\Sigma_0-B\Delta_{D\pi}}{M_{D_1}^2}
+       -2(B+2C)\frac{s}{M_{D_1}^2},
+ \label{gauge:ABC-M1}
+\end{align}
+\begin{align}
+ \delta\widetilde{\mathcal M}_1(s)
+ &=\frac{(2C-B)\Sigma_0^2
+           +(2A+B-2C)\Delta_{D_1\pi}\Delta_{D\pi}
+           -B\Sigma_0\Delta_{D\pi}}{M_{D_1}^4}\notag\\*
+ &\quad+\left[B\Delta_{D\pi}
+                  +2(A+B-2C)\Sigma_0\right]\frac{s}{M_{D_1}^4}
+       -(2A+B-2C)\frac{s^2}{M_{D_1}^4},
+ \label{gauge:ABC-Mt1}
+\end{align}
+\begin{align}
+ \delta\mathcal D_0^{1/2}(x)
+ &=-\frac{3(2A-B+2C)(\Delta_{D\pi}+2\Sigma_0)x}{8M_{D_1}^4}
+       +\frac{(6A-3B-10C)x^2}{8M_{D_1}^4},\notag\\*
+ \delta\mathcal D_1^{1/2}(x)
+ &=-\frac14(2A+3B-6C),\notag\\*
+ \delta\widetilde{\mathcal D}_1^{1/2}(x)
+ &=-\frac{(6A+5B+6C)x}{4M_{D_1}^2},\notag\\*
+ \delta\mathcal D_0^{3/2}(x)&=C\frac{x^2}{M_{D_1}^4},\notag\\*
+ \delta\mathcal D_1^{3/2}(x)&=A,\notag\\*
+ \delta\widetilde{\mathcal D}_1^{3/2}(x)&=B\frac{x}{M_{D_1}^2}.
+ \label{gauge:ABC-crossed}
+\end{align}
+Direct substitution leaves each of
+$\mathcal F_A^{(0)},\mathcal F_B^{(0)},\mathcal F_A^{(1)},
+\mathcal F_B^{(1)}$ unchanged. The five Taylor conditions are preserved
+for every $A,B,C$: the two $\mathcal D_0$ shifts vanish at the origin,
+the derivative of $\delta\mathcal D_0^{3/2}$ vanishes there, and the two
+$\delta\widetilde{\mathcal D}_1$ shifts have no constant term.
+
+These formulas provide a direct comparison with Eq.~(2.96) of the
+reference. Make the replacements
+$M_K\to M_{D_1}$,
+$\Delta_{K\pi}\to\Delta_{D\pi}$, and
+$\Delta_{K\pi}\Delta_{\ell\pi}\to
+ \Delta_{D_1\pi}\Delta_{D\pi}$.
+The six crossed-function transformations then have exactly the same
+coefficients. In the present form-factor normalization,
+$\delta\mathcal M_0$ is $\sqrt6$ times the reference's $\delta M_0$,
+while $\delta\mathcal M_1$ and
+$\delta\widetilde{\mathcal M}_1$ are $-2$ times the corresponding
+reference transformations. These factors follow from the different
+normalizations of the reconstructed form factors; they cannot be
+dropped when importing the reference's formulas.
+
+\subsection{How the two-subtraction class removes the last three parameters}
+
+For two starting subtractions, the allowed polynomial degrees of
+$\delta\mathcal M_0,\delta\mathcal M_1,
+\delta\widetilde{\mathcal M}_1$ are one, zero, and one. In particular,
+the coefficients of $s^2,s,s^2$, respectively, in
+\eqref{gauge:ABC-M0}--\eqref{gauge:ABC-Mt1} must vanish:
+\begin{align}
+ 2A-B+2C&=0,\notag\\*
+ B+2C&=0,\notag\\*
+ 2A+B-2C&=0.
+ \label{gauge:n2-three-equations}
+\end{align}
+Adding the first and third equations gives $4A=0$. With $A=0$,
+the first equation gives $B=2C$, while the second gives $B=-2C$.
+Thus
+\begin{equation}
+ A=B=C=0.
+ \label{gauge:n2-ABC-zero}
+\end{equation}
+All nine shifts in \eqref{gauge:ABC-M0}--\eqref{gauge:ABC-crossed}
+then vanish. In particular, the other two-subtraction requirements
+(linear $\mathcal D_0$ shifts, no polynomial shifts in
+$\mathcal D_1$, and constant $\widetilde{\mathcal D}_1$ shifts) are
+also satisfied. The five Taylor conditions therefore fix the gauge
+completely in the two-subtraction class.
+
+\subsection{Three additional Taylor choices for the three-subtraction class}
+
+In the larger class the parameters $A,B,C$ are allowed. Their changes
+of three Taylor coefficients are
+\begin{align}
+ \delta\mathcal D_1^{3/2}(0)&=A,\notag\\*
+ M_{D_1}^2\,\delta\bigl(\widetilde{\mathcal D}_1^{3/2}\bigr)'(0)&=B,\notag\\*
+ \frac{M_{D_1}^4}{2}\,
+       \delta\bigl(\mathcal D_0^{3/2}\bigr)''(0)&=C.
+ \label{gauge:n3-three-taylor-changes}
+\end{align}
+One may fix the three full-function Taylor coefficients on the left
+to prescribed values, for example zero. Two decompositions obeying
+the same choices have $A=B=C=0$ and are identical within this class.
+Together with the original five conditions, these are eight
+independent gauge conditions. They do not set an entire
+single-variable function to zero: its dispersive contribution remains.
+
+\section{The five-parameter freedom for two subtractions}
+\label{gauge:n2-five-family}
+
+The previous argument starts from the thirteen-parameter solution and
+then restricts it. It is also useful to obtain the minimal
+two-subtraction ambiguity directly from the four reconstructed form
+factors. This makes clear why exactly five Taylor choices were needed.
+
+Write the crossed polynomial shifts in their most general allowed
+form:
+\begin{align}
+ \delta\mathcal D_0^{1/2}(x)&=\alpha+b\frac{x}{M_{D_1}^2},\notag\\*
+ \delta\mathcal D_0^{3/2}(x)&=\beta+\gamma\frac{x}{M_{D_1}^2},\notag\\*
+ \delta\widetilde{\mathcal D}_1^{1/2}(x)&=\eta,\notag\\*
+ \delta\widetilde{\mathcal D}_1^{3/2}(x)&=\zeta,\notag\\*
+ \delta\mathcal D_1^{1/2}(x)&=\delta\mathcal D_1^{3/2}(x)=0.
+ \label{gauge:n2-crossed-ansatz}
+\end{align}
+The last line means that no \emph{polynomial change} is permitted for
+the two unsubtracted functions in this class. It does not require the
+functions themselves to vanish.
+
+There is no direct $\mathcal M$ term in $\mathcal F_B^{(0)}$.
+Its shift therefore first imposes a relation among the crossed
+coefficients:
+\begin{align}
+ \delta\mathcal F_B^{(0)}
+ &=\frac{\sqrt6}{3}\left[
+ (b+2\gamma)\frac{u-t}{M_{D_1}^2}
+ +(\eta+2\zeta)\frac{t-u}{2M_{D_1}^2}\right]\notag\\*
+ &=\frac{\sqrt6}{3}\frac{u-t}{M_{D_1}^2}
+                 \left(b+2\gamma-\frac\eta2-\zeta\right)=0,\notag\\*
+ b&=-2\gamma+\frac\eta2+\zeta.
+ \label{gauge:n2-slope-relation}
+\end{align}
+The remaining three form factors determine the compensating
+$\mathcal M$ shifts. First,
+\begin{align}
+ \delta\mathcal F_A^{(0)}
+ &=\delta\mathcal M_0(s)+\frac{\sqrt6}{3}(2\alpha+4\beta)\notag\\*
+ &\quad+\frac{\sqrt6}{3}(b+2\gamma)\frac{t+u}{M_{D_1}^2}
+       -\frac{\sqrt6}{3}(\eta+2\zeta)
+                 \frac{2\Delta_{D\pi}-3(t+u)}{2M_{D_1}^2}\notag\\*
+ &=\delta\mathcal M_0(s)+\frac{\sqrt6}{3}(2\alpha+4\beta)\notag\\*
+ &\quad+\frac{\sqrt6}{3}(\eta+2\zeta)
+                 \frac{2(\Sigma_0-s)-\Delta_{D\pi}}{M_{D_1}^2}=0.
+ \label{gauge:n2-M0-equation}
+\end{align}
+Here $b+2\gamma=(\eta+2\zeta)/2$ and
+$t+u=\Sigma_0-s$ were used in the last equality. Next,
+\begin{align}
+ \delta\mathcal F_A^{(1)}
+ &=\frac{u-t}{M_{D_1}^2}
+       \left[\delta\mathcal M_1(s)+\frac23(b-\gamma)+\eta-\zeta\right]
+       \notag\\*
+ &=\frac{u-t}{M_{D_1}^2}
+       \left[\delta\mathcal M_1(s)-2\gamma
+                              +\frac43\eta-\frac13\zeta\right]=0.
+ \label{gauge:n2-M1-equation}
+\end{align}
+Finally,
+\begin{align}
+ \delta\mathcal F_B^{(1)}
+ &=\delta\widetilde{\mathcal M}_1(s)+\frac43(\alpha-\beta)\notag\\*
+ &\quad+\frac23(b-\gamma)\frac{\Sigma_0-s}{M_{D_1}^2}
+       -\frac23(\eta-\zeta)
+                 \frac{2\Delta_{D\pi}+\Sigma_0-s}{2M_{D_1}^2}\notag\\*
+ &=\delta\widetilde{\mathcal M}_1(s)
+       +\frac43(\alpha-\beta)
+       +(-2\gamma+\zeta)\frac{\Sigma_0-s}{M_{D_1}^2}
+       -\frac23(\eta-\zeta)\frac{\Delta_{D\pi}}{M_{D_1}^2}=0.
+ \label{gauge:n2-Mt1-equation}
+\end{align}
+For this last simplification, the coefficient of
+$(\Sigma_0-s)/M_{D_1}^2$, before multiplying by $2/3$, is
+\begin{equation}
+ b-\gamma-\frac{\eta-\zeta}{2}
+ =-3\gamma+\frac32\zeta.
+ \label{gauge:n2-last-coefficient}
+\end{equation}
+Solving the three equations gives
+\begin{align}
+ \delta\mathcal M_0(s)
+ &=-\frac{\sqrt6}{3}\left[2\alpha+4\beta
+       +(\eta+2\zeta)\frac{2(\Sigma_0-s)-\Delta_{D\pi}}{M_{D_1}^2}\right],
+       \notag\\*
+ \delta\mathcal M_1(s)&=2\gamma-\frac43\eta+\frac13\zeta,\notag\\*
+ \delta\widetilde{\mathcal M}_1(s)
+ &=-\frac43(\alpha-\beta)
+       +(2\gamma-\zeta)\frac{\Sigma_0-s}{M_{D_1}^2}
+       +\frac23(\eta-\zeta)\frac{\Delta_{D\pi}}{M_{D_1}^2}.
+ \label{gauge:n2-five-M-shifts}
+\end{align}
+Together with
+\begin{align}
+ \delta\mathcal D_0^{1/2}(x)
+ &=\alpha+\left(-2\gamma+\frac\eta2+\zeta\right)
+                           \frac{x}{M_{D_1}^2},\notag\\*
+ \delta\mathcal D_0^{3/2}(x)&=\beta+\gamma\frac{x}{M_{D_1}^2},\notag\\*
+ \delta\widetilde{\mathcal D}_1^{1/2}(x)&=\eta,\notag\\*
+ \delta\widetilde{\mathcal D}_1^{3/2}(x)&=\zeta,\notag\\*
+ \delta\mathcal D_1^{1/2}(x)&=\delta\mathcal D_1^{3/2}(x)=0,
+ \label{gauge:n2-five-crossed-shifts}
+\end{align}
+this is the complete five-parameter family. No free coefficient is
+left unaccounted for: $\mathcal F_B^{(0)}$ fixed $b$, and each of the
+other three form factors fixed its direct-channel polynomial shift.
+The five selected Taylor changes are individually
+\begin{align}
+ \delta\mathcal D_0^{1/2}(0)&=\alpha,\notag\\*
+ \delta\mathcal D_0^{3/2}(0)&=\beta,\notag\\*
+ M_{D_1}^2\,\delta\bigl(\mathcal D_0^{3/2}\bigr)'(0)&=\gamma,\notag\\*
+ \delta\widetilde{\mathcal D}_1^{1/2}(0)&=\eta,\notag\\*
+ \delta\widetilde{\mathcal D}_1^{3/2}(0)&=\zeta.
+ \label{gauge:n2-five-taylor-changes}
+\end{align}
+They can be set to any prescribed values by a unique choice of the
+five parameters. In particular, preserving all five zero conditions
+forces $\alpha=\beta=\gamma=\eta=\zeta=0$.
+
+\section{Polynomial counts and Taylor conditions}
+\label{gauge:counts-and-meaning}
+
+In the two-subtraction class the numbers of polynomial coefficients
+in $\mathcal M_0,\mathcal M_1,\widetilde{\mathcal M}_1$ are $2,1,2$.
+For each crossed isospin the corresponding counts are $2,0,1$.
+Before fixing the gauge there are therefore
+\begin{equation}
+ (2+1+2)+2(2+0+1)=11
+ \label{gauge:n2-raw-count}
+\end{equation}
+coefficients. The five-parameter kernel just derived leaves
+$11-5=6$ independent polynomial contributions to the four form
+factors. The chosen gauge allocates them to the two coefficients of
+$\mathcal M_0$, the constant of $\mathcal M_1$, the two coefficients
+of $\widetilde{\mathcal M}_1$, and the linear coefficient of
+$\mathcal D_0^{1/2}$.
+
+In the stated three-subtraction class the count is instead
+\begin{equation}
+ (3+2+3)+2(3+1+2)=20,
+ \qquad 20-8=12.
+ \label{gauge:n3-raw-count}
+\end{equation}
+The five original Taylor choices leave the three-parameter family
+\eqref{gauge:ABC-M0}--\eqref{gauge:ABC-crossed}; the three additional
+choices remove it. With their values chosen to be zero, the twelve
+remaining polynomial slots can be placed in
+$\mathcal M_0$ (three), $\mathcal M_1$ (two),
+$\widetilde{\mathcal M}_1$ (three),
+$\mathcal D_0^{1/2}$ (linear and quadratic),
+$\mathcal D_1^{1/2}$ (constant), and
+$\widetilde{\mathcal D}_1^{1/2}$ (linear).
+
+This twelve-dimensional result concerns the specified polynomial
+class. The kinematic factors in the reconstruction give total degree
+at most two when the single-variable polynomial degrees are those
+used here. Bose symmetry then allows four coefficients in
+$\mathcal F_A^{(0)}$, two in $\mathcal F_B^{(0)}$, two in
+$\mathcal F_A^{(1)}$, and four in $\mathcal F_B^{(1)}$.
+Requiring degree at most two on only the three fixed-$s$, fixed-$t$,
+and fixed-$u$ lines also permits a term proportional to $stu$.
+It is even under $t\leftrightarrow u$ and would add one coefficient
+to each even form factor. Such terms are outside the present
+single-variable polynomial class. Thus the count twelve must not be
+used as a proof that the three fixed-variable bounds alone exclude
+the two additional $stu$ coefficients.
+
+Finally, a Taylor condition is a statement about a full analytic
+function, whereas a polynomial slot is a term in a particular
+dispersion representation. Their identification requires examining
+the integral at the subtraction point. For any one function $X$, an
+ordinary $r$-times subtracted integral with threshold $x_{\rm th}$ obeys
+\begin{align}
+ \frac{x^r}{\pi}\int_{x_{\rm th}}^\infty
+       \frac{\operatorname{Im}X(x')}{x'^r(x'-x)}\,dx'
+ &=\frac{x^r}{\pi}\int_{x_{\rm th}}^\infty
+       \frac{\operatorname{Im}X(x')}{x'^{r+1}}\,dx'
+       +O(x^{r+1}),
+ \label{gauge:subtracted-taylor}
+\end{align}
+provided the moments required for this expansion converge. It starts
+at order $x^r$. For two starting subtractions, the integrals in
+$\mathcal D_0$ start at $x^2$ and those in
+$\widetilde{\mathcal D}_1$ start at $x$.
+The five Taylor conditions consequently fix exactly the five
+polynomial slots described above. For three starting subtractions,
+the corresponding orders are $x^3$ and $x^2$, while the integral in
+$\mathcal D_1$ starts at $x$. The three further Taylor conditions
+then select its constant, the linear coefficient of
+$\widetilde{\mathcal D}_1^{3/2}$, and the quadratic coefficient of
+$\mathcal D_0^{3/2}$.
+
+In contrast, the two $\mathcal D_1$ functions of the minimal
+two-subtraction reconstruction have \emph{unsubtracted} dispersion
+relations. Although they have no freely adjustable polynomial slot
+in that class, their values at the origin are
+\begin{align}
+ \mathcal D_1^{1/2}(0)
+ &=\frac1\pi\int_{t_{\rm th}}^\infty
+       \frac{\operatorname{Im}\mathcal D_1^{1/2}(x')}{x'}\,dx',\notag\\*
+ \mathcal D_1^{3/2}(0)
+ &=\frac1\pi\int_{t_{\rm th}}^\infty
+       \frac{\operatorname{Im}\mathcal D_1^{3/2}(x')}{x'}\,dx'.
+ \label{gauge:n2-D1-at-zero}
+\end{align}
+They need not vanish. Setting either one to zero in this minimal
+class would impose a condition on its spectral integral, not merely
+fix an available polynomial ambiguity. All counts in this section
+refer to ordinary dispersive polynomial freedom; solving subsequent
+unitarity or Omn\`es equations is a separate question.

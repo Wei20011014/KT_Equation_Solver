@@ -1,0 +1,22 @@
+The standalone source dpipi_appendix_c_derivation.tex contains the complete revised note.
+Compile with a standard LaTeX engine (pdflatex, xelatex, or tectonic).
+Required packages: amsmath, amssymb, geometry.
+
+Authoring order:
+  01_partial_waves.tex: explicit Section 4.4 expansions through the P wave.
+  01_discontinuities.tex: imaginary parts, spectral identifications, and crossing insertions.
+  02_fixed_variable.tex: three fixed-variable Cauchy representations.
+  03_kernel_algebra.tex: algebra used by the dispersion generator.
+  03_dispersive_steps.tex: generated explicit integral formulas.
+  04_polynomials_functions.tex: polynomial matching and final functions.
+
+Run generate_dispersive_steps.py, then assemble_note.py to rebuild the standalone source.
+The generated PDF is ../dpipi_appendix_c_derivation.pdf (47 pages).
+The previous version is retained under revision_2026-11-09.
+
+This revision uses the supplied D1Dpipi.pdf conventions and explicit masses
+M_{D_1}, M_D, M_pi. Repeated kinematic and isospin derivations were removed.
+Only the coefficient algebra and crossing relations needed for the reconstruction remain.
+The original D1Dpipi.pdf was not modified; its SHA256 is in checks/layout_check.json.
+
+Verification scripts in checks/ require Python; audit_kernel_matching.py requires SymPy.

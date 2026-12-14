@@ -1,0 +1,209 @@
+\section{The three fixed-variable dispersion relations}
+\label{sec:fixed}
+
+The construction in this section applies separately to
+$X=F^{(0)},G^{(0)},F^{(1)},G^{(1)}$. We use the notation of Appendix C:
+\begin{align}
+t^u(s)&=\Sigma_0-u-s,&s^u(t)&=\Sigma_0-u-t,\\
+u^t(s)&=\Sigma_0-t-s,&s^t(u)&=\Sigma_0-t-u,\\
+u^s(t)&=\Sigma_0-s-t,&t^s(u)&=\Sigma_0-s-u.
+\end{align}
+The superscript specifies the variable held fixed, not a power. Define
+\begin{align}
+X_s^u(s)&=X(s,t^u(s),u),&X_t^u(t)&=X(s^u(t),t,u),\\
+X_s^t(s)&=X(s,t,u^t(s)),&X_u^t(u)&=X(s^t(u),t,u),\\
+X_t^s(t)&=X(s,t,u^s(t)),&X_u^s(u)&=X(s,t^s(u),u).
+\end{align}
+Thus, for example, $X_s^u(s^u(t))=X_t^u(t)$.
+We assume the large-circle terms vanish after $n$ subtractions,
+\begin{equation}
+\frac{X_s^u(s)}{s^n}\longrightarrow0,\qquad
+\frac{X_s^t(s)}{s^n}\longrightarrow0,\qquad
+\frac{X_t^s(t)}{t^n}\longrightarrow0,
+\label{eq:fixed-bounds}
+\end{equation}
+and use $n=2$ for the final construction. Keeping $n=2,3$ in the
+intermediate algebra also makes contact with both cases in the reference.
+
+\subsection{Fixed $u$: Cauchy relation and the crossed cut}
+
+On a fixed-$u$ line, the cuts in the $s$ plane start at
+\begin{equation}
+s\geq s_0,\qquad s\leq s^u(t_0)=\Sigma_0-u-t_0,
+\qquad s_0=4m_\pi^2,\quad t_0=(m+m_\pi)^2.
+\end{equation}
+Here and below we first perform the algebra off the cuts in an analytic
+reference domain. The boundary values in the decay region are obtained
+with the inherited continuation prescription. We adopt throughout the
+assumption requested for this note,
+\begin{equation}
+\operatorname{disc}X(x)=X(x+i0)-X(x-i0)
+=2i\operatorname{Im}X(x+i0).
+\label{eq:fixed-im-assumption}
+\end{equation}
+No separate absorptive-part notation is used.
+
+Cauchy's formula therefore gives
+\begin{align}
+X_s^u(s)&=P_{n-1}^u(s)
++\frac{s^n}{\pi}\int_{s_0}^{\infty}
+ \frac{\operatorname{Im}X_s^u(s'+i0)}{(s'-s)s'^n}\,ds'
+\nonumber\\
+&\quad+\frac{s^n}{\pi}\int_{-\infty}^{s^u(t_0)}
+ \frac{\operatorname{Im}X_s^u(s'+i0)}{(s'-s)s'^n}\,ds'.
+\label{eq:fixed-cauchy}
+\end{align}
+$P_{n-1}^u(s)$ is of degree at most $n-1$ in $s$; its coefficients
+may depend on $u$. In each equation below a redefined polynomial is
+again called $P_{n-1}^u$: this is the same convention as the reference.
+
+For the left-cut integral set
+\begin{equation}
+s'=s^u(t')=\Sigma_0-u-t',\qquad ds'=-dt',\qquad
+s'-s=t-t',\qquad t=t^u(s).
+\end{equation}
+The endpoints and rims transform as
+\begin{align}
+s'=-\infty&\ \longleftrightarrow\ t'=+\infty,
+&s'=s^u(t_0)&\ \longleftrightarrow\ t'=t_0,\\
+s'+i0=s^u(t'-i0)&\ \Longrightarrow\ 
+\operatorname{Im}X_s^u(s'+i0)
+ =-\operatorname{Im}X_t^u(t'+i0).
+\end{align}
+Consequently the complete sign calculation is
+\begin{align}
+&\frac{s^n}{\pi}\int_{-\infty}^{s^u(t_0)}
+ \frac{\operatorname{Im}X_s^u(s'+i0)}{(s'-s)s'^n}\,ds'
+\nonumber\\
+&\quad=-\frac{s^n}{\pi}\int_{\infty}^{t_0}
+ \frac{\operatorname{Im}X_t^u(t'-i0)}{(t-t')[s^u(t')]^n}\,dt'
+\nonumber\\
+&\quad=\frac{s^n}{\pi}\int_{t_0}^{\infty}
+ \frac{-\operatorname{Im}X_t^u(t'+i0)}{(t-t')[s^u(t')]^n}\,dt'
+\nonumber\\
+&\quad=\frac{s^n}{\pi}\int_{t_0}^{\infty}
+ \frac{\operatorname{Im}X_t^u(t'+i0)}{(t'-t)[s^u(t')]^n}\,dt'.
+\label{eq:fixed-left-sign}
+\end{align}
+
+The last expression uses a shifted subtraction point. To move it to
+$t=0$, first write the elementary finite geometric-series identity
+\begin{equation}
+\frac{1}{y-x}=\sum_{k=0}^{n-1}\frac{x^k}{y^{k+1}}
++\frac{x^n}{y^n(y-x)}.
+\label{eq:fixed-geometric}
+\end{equation}
+Apply it to $(x,y)=(s,s^u(t'))$ and to $(x,y)=(t,t')$.
+Since $s^u(t')-s=-(t'-t)$, the two results are
+\begin{align}
+\frac{s^n}{[s^u(t')]^n(t'-t)}
+&=\frac{1}{t'-t}
++\sum_{k=0}^{n-1}\frac{s^k}{[s^u(t')]^{k+1}},\\
+\frac{t^n}{t'^n(t'-t)}
+&=\frac{1}{t'-t}-\sum_{k=0}^{n-1}\frac{t^k}{t'^{k+1}}.
+\end{align}
+Subtracting gives
+\begin{equation}
+\frac{s^n}{[s^u(t')]^n(t'-t)}
+=\frac{t^n}{t'^n(t'-t)}
++\sum_{k=0}^{n-1}\left[
+\frac{s^k}{[s^u(t')]^{k+1}}+\frac{t^k}{t'^{k+1}}\right].
+\label{eq:fixed-shift}
+\end{equation}
+For $n=2$ the sum is explicitly
+\begin{equation}
+\frac{1}{s^u(t')}+\frac{s}{[s^u(t')]^2}
++\frac{1}{t'}+\frac{t}{t'^2}.
+\end{equation}
+For $n=3$ it additionally contains
+$s^2/[s^u(t')]^3+t^2/t'^3$.
+Because $t=\Sigma_0-u-s$, all these terms have degree at most $n-1$
+in $s$ at fixed $u$. Their integrals can therefore be included in
+$P_{n-1}^u(s)$. Combining this result with
+\eqref{eq:fixed-cauchy}, and now indicating the upper-rim prescription,
+yields
+\begin{align}
+X_s^u(s)&=P_{n-1}^u(s)
++\frac{s^n}{\pi}\int_{s_0}^{\infty}
+\frac{\operatorname{Im}X_s^u(s')}{(s'-s-i0)s'^n}\,ds'
+\nonumber\\
+&\quad+\frac{t^n}{\pi}\int_{t_0}^{\infty}
+\frac{\operatorname{Im}X_t^u(t')}{(t'-t-i0)t'^n}\,dt',
+\qquad t=t^u(s).
+\label{eq:fixed-u-final}
+\end{align}
+Every imaginary part in what follows means the upper-rim value.
+The $i0$ in an individual kernel specifies its channel boundary value;
+the complete continuation respects $s+t+u=\Sigma_0$.
+
+\subsection{Fixed $t$ and fixed $s$}
+
+At fixed $t$, the $s$-plane left cut is
+$s\leq\Sigma_0-t-t_0$. The substitution and rim reversal are
+\begin{equation}
+s'=\Sigma_0-t-u',\quad ds'=-du',\quad s'-s=u-u',
+\quad \operatorname{Im}X_s^t(s'+i0)=-\operatorname{Im}X_u^t(u'+i0).
+\end{equation}
+Thus the left integral becomes
+\begin{align}
+\frac{s^n}{\pi}\int_{-\infty}^{\Sigma_0-t-t_0}
+\frac{\operatorname{Im}X_s^t(s')}{(s'-s)s'^n}\,ds'
+&=\frac{s^n}{\pi}\int_{t_0}^{\infty}
+\frac{\operatorname{Im}X_u^t(u')}{(u'-u)[s^t(u')]^n}\,du'
+\nonumber\\
+&=P_{n-1}^t(s)+\frac{u^n}{\pi}\int_{t_0}^{\infty}
+\frac{\operatorname{Im}X_u^t(u')}{(u'-u)u'^n}\,du'.
+\end{align}
+The second equality follows from \eqref{eq:fixed-shift} with
+$t,t',u\mapsto u,u',t$; explicitly the added sum is
+\begin{equation}
+\sum_{k=0}^{n-1}\left[
+\frac{s^k}{[s^t(u')]^{k+1}}+\frac{u^k}{u'^{k+1}}\right].
+\end{equation}
+Including the direct cut gives
+\begin{align}
+X_s^t(s)&=P_{n-1}^t(s)
++\frac{s^n}{\pi}\int_{s_0}^{\infty}
+\frac{\operatorname{Im}X_s^t(s')}{(s'-s-i0)s'^n}\,ds'
+\nonumber\\
+&\quad+\frac{u^n}{\pi}\int_{t_0}^{\infty}
+\frac{\operatorname{Im}X_u^t(u')}{(u'-u-i0)u'^n}\,du',
+\qquad u=u^t(s).
+\label{eq:fixed-t-final}
+\end{align}
+
+At fixed $s$, the variable is $t$ and the cuts are
+$t\geq t_0$ and $t\leq\Sigma_0-s-t_0$. This time
+\begin{equation}
+t'=\Sigma_0-s-u',\quad dt'=-du',\quad t'-t=u-u',
+\quad\operatorname{Im}X_t^s(t'+i0)=-\operatorname{Im}X_u^s(u'+i0).
+\end{equation}
+The left integral is therefore
+\begin{align}
+\frac{t^n}{\pi}\int_{-\infty}^{\Sigma_0-s-t_0}
+\frac{\operatorname{Im}X_t^s(t')}{(t'-t)t'^n}\,dt'
+&=\frac{t^n}{\pi}\int_{t_0}^{\infty}
+\frac{\operatorname{Im}X_u^s(u')}{(u'-u)[t^s(u')]^n}\,du'
+\nonumber\\
+&=P_{n-1}^s(t)+\frac{u^n}{\pi}\int_{t_0}^{\infty}
+\frac{\operatorname{Im}X_u^s(u')}{(u'-u)u'^n}\,du'.
+\end{align}
+The polynomial change in this case is the integral of
+\begin{equation}
+\sum_{k=0}^{n-1}\left[
+\frac{t^k}{[t^s(u')]^{k+1}}+\frac{u^k}{u'^{k+1}}\right].
+\end{equation}
+The third relation is
+\begin{align}
+X_t^s(t)&=P_{n-1}^s(t)
++\frac{t^n}{\pi}\int_{t_0}^{\infty}
+\frac{\operatorname{Im}X_t^s(t')}{(t'-t-i0)t'^n}\,dt'
+\nonumber\\
+&\quad+\frac{u^n}{\pi}\int_{t_0}^{\infty}
+\frac{\operatorname{Im}X_u^s(u')}{(u'-u-i0)u'^n}\,du',
+\qquad u=u^s(t).
+\label{eq:fixed-s-final}
+\end{align}
+These are precisely the three types of relation needed. All subsequent
+partial-wave insertions must be made in the isospin basis of the cut
+being integrated, followed by the explicit crossing coefficients.

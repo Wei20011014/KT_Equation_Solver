@@ -1,0 +1,13 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.toml text eol=lf
+*.yml text eol=lf
+*.ipynb text eol=lf
+# Preserve the exact bytes of supplied scientific tables.
+*.dat -text
+*.csv -text
+*.pdf binary
+*.png binary
+*.jpg binary
+*.npz binary

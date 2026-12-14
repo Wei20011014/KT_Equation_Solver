@@ -1,0 +1,287 @@
+\section{The odd crossed-isospin combination: eight parameters}
+\label{amb:odd-sector}
+
+We now impose the two isovector conditions
+$\delta\mathcal F_A^{(1)}=\delta\mathcal F_B^{(1)}=0$.
+Throughout this section $s,t,u$ are the original dimensional invariants,
+with $s+t+u=\Sigma_0$. After eliminating $s$, the second condition is
+\begin{align}
+0={}&\delta\widetilde{\mathcal M}_1(\Sigma_0-t-u)\notag\\*
+&+\left[-O_0(t)
+ -\frac{t(\Sigma_0-t)+\Delta_{D_1\pi}\Delta_{D\pi}}
+ {M_{D_1}^4}O_1(t)
+ +\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}\widetilde O_1(t)\right]\notag\\
+&+\left[-O_0(u)
+ -\frac{u(\Sigma_0-u)+\Delta_{D_1\pi}\Delta_{D\pi}}
+ {M_{D_1}^4}O_1(u)
+ +\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}\widetilde O_1(u)\right]\notag\\
+&+\frac{2tu}{M_{D_1}^4}\bigl[O_1(t)+O_1(u)\bigr].
+\label{amb:odd-B-start}
+\end{align}
+The separate brackets contain functions of $t$ and $u$, respectively.
+We keep them explicit rather than introduce additional one-variable
+functions. The variables $t$ and $u$ can be varied independently on an
+open set; the differentiation argument does not require that this set
+include either origin.
+
+\subsection{Determining the allowed form of $O_1$}
+
+Apply $\partial_t-\partial_u$ to \eqref{amb:odd-B-start}.
+The term depending only on $t+u$ disappears. The result is
+\begin{align}
+0={}&\frac{d}{dt}\left[-O_0(t)
+ -\frac{t(\Sigma_0-t)+\Delta_{D_1\pi}\Delta_{D\pi}}
+ {M_{D_1}^4}O_1(t)
+ +\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}\widetilde O_1(t)\right]\notag\\*
+&-\frac{d}{du}\left[-O_0(u)
+ -\frac{u(\Sigma_0-u)+\Delta_{D_1\pi}\Delta_{D\pi}}
+ {M_{D_1}^4}O_1(u)
+ +\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}\widetilde O_1(u)\right]\notag\\
+&+\frac{2}{M_{D_1}^4}
+ \left\{u\frac{d}{dt}[tO_1(t)]
+       -t\frac{d}{du}[uO_1(u)]+uO_1(u)-tO_1(t)\right\}.
+\label{amb:odd-first-derivative}
+\end{align}
+The mixed derivative $\partial_t\partial_u$ annihilates both
+single-argument brackets. In the last line, its action on the four
+terms is, in order,
+\begin{equation}
+ \frac{d^2}{dt^2}[tO_1(t)],\qquad
+ -\frac{d^2}{du^2}[uO_1(u)],\qquad 0,\qquad 0.
+\label{amb:odd-product-derivatives}
+\end{equation}
+Consequently,
+\begin{equation}
+ \frac{d^2}{dt^2}[tO_1(t)]
+ =\frac{d^2}{du^2}[uO_1(u)].
+\label{amb:odd-O1-second-derivative}
+\end{equation}
+Since $t$ and $u$ are independent, both sides are a constant. Denote it
+by $2d_2$ and integrate twice:
+\begin{equation}
+ xO_1(x)=d_0+d_1x+d_2x^2,
+ \qquad
+ \boxed{O_1(x)=\frac{d_0}{x}+d_1+d_2x.}
+\label{amb:odd-O1}
+\end{equation}
+The simple pole is part of the general solution. Excluding it at this
+stage would remove an allowed ambiguity before any regularity condition
+has been imposed.
+
+\subsection{The combination fixed by $\delta\mathcal F_B^{(1)}=0$}
+
+Insertion of \eqref{amb:odd-O1} into the final term of
+\eqref{amb:odd-B-start} gives
+\begin{align}
+ \frac{2tu}{M_{D_1}^4}[O_1(t)+O_1(u)]
+ &=\frac{2tu}{M_{D_1}^4}
+ \left[d_0\left(\frac1t+\frac1u\right)+2d_1+d_2(t+u)\right]\notag\\*
+ &=\frac{2d_0(t+u)+4d_1tu+2d_2tu(t+u)}{M_{D_1}^4}.
+\label{amb:odd-product-expanded}
+\end{align}
+At fixed $s$, the sum $t+u$ is fixed and the derivative is
+$\partial_t-\partial_u$. Applying it now yields
+\begin{align}
+&\frac{d}{dt}\left[-O_0(t)
+ -\frac{t(\Sigma_0-t)+\Delta_{D_1\pi}\Delta_{D\pi}}
+ {M_{D_1}^4}O_1(t)
+ +\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}\widetilde O_1(t)\right]\notag\\*
+&\quad-\frac{d}{du}\left[-O_0(u)
+ -\frac{u(\Sigma_0-u)+\Delta_{D_1\pi}\Delta_{D\pi}}
+ {M_{D_1}^4}O_1(u)
+ +\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}\widetilde O_1(u)\right]\notag\\
+&\hspace{20mm}=\frac{4d_1(t-u)+2d_2(t^2-u^2)}{M_{D_1}^4}.
+\label{amb:odd-bracket-derivative}
+\end{align}
+Move $4d_1t/M_{D_1}^4+2d_2t^2/M_{D_1}^4$ to the first
+derivative and its $u$ counterpart to the second. The remaining
+single-argument expressions must be the same constant, $w_1$.
+Integration introduces one further constant, $w_0$, and gives
+\begin{align}
+&-O_0(x)
+ -\frac{x(\Sigma_0-x)+\Delta_{D_1\pi}\Delta_{D\pi}}
+ {M_{D_1}^4}O_1(x)
+ +\frac{\Delta_{D\pi}+x}{2M_{D_1}^2}\widetilde O_1(x)\notag\\*
+&\hspace{16mm}=w_0+w_1x
+ +\frac{2d_1x^2}{M_{D_1}^4}
+ +\frac{2d_2x^3}{3M_{D_1}^4}.
+\label{amb:odd-bracket-integrated}
+\end{align}
+
+To recover the direct-channel shift, substitute this result into
+\eqref{amb:odd-B-start}. The elementary identities
+\begin{align}
+ t^2+u^2+2tu&=(t+u)^2,\\
+ t^3+u^3+3tu(t+u)&=(t+u)^3
+\label{amb:odd-symmetric-powers}
+\end{align}
+combine all mixed products. Using $t+u=\Sigma_0-s$, one obtains
+\begin{align}
+ \boxed{\begin{aligned}
+ \delta\widetilde{\mathcal M}_1(s)
+ ={}&-2w_0-\left(w_1+\frac{2d_0}{M_{D_1}^4}\right)(\Sigma_0-s)\\
+ &-\frac{2d_1}{M_{D_1}^4}(\Sigma_0-s)^2
+  -\frac{2d_2}{3M_{D_1}^4}(\Sigma_0-s)^3.
+ \end{aligned}}
+\label{amb:odd-Mtilde}
+\end{align}
+In particular, the $d_0/x$ term in $O_1$ contributes a linear term to
+this shift; it has not disappeared from the cancellation.
+
+\subsection{Using $\delta\mathcal F_A^{(1)}=0$}
+
+First solve \eqref{amb:odd-bracket-integrated} for $O_0$:
+\begin{align}
+ O_0(x)={}&-w_0-w_1x
+ -\frac{2d_1x^2}{M_{D_1}^4}-\frac{2d_2x^3}{3M_{D_1}^4}\notag\\*
+ &-\frac{x(\Sigma_0-x)+\Delta_{D_1\pi}\Delta_{D\pi}}
+ {M_{D_1}^4}\left(\frac{d_0}{x}+d_1+d_2x\right)
+ +\frac{\Delta_{D\pi}+x}{2M_{D_1}^2}\widetilde O_1(x).
+\label{amb:odd-O0-before-tilde}
+\end{align}
+The first isovector condition, before this substitution, is
+\begin{align}
+0={}&\frac{u-t}{M_{D_1}^2}\delta\mathcal M_1(s)+O_0(t)-O_0(u)\notag\\*
+ &+\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}O_1(t)
+ -\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}O_1(u)\notag\\
+ &-\frac{\Delta_{D\pi}-3t}{2M_{D_1}^2}\widetilde O_1(t)
+ +\frac{\Delta_{D\pi}-3u}{2M_{D_1}^2}\widetilde O_1(u).
+\label{amb:odd-A-start}
+\end{align}
+After using \eqref{amb:odd-O0-before-tilde}, the terms proportional to
+$\Delta_{D_1\pi}\Delta_{D\pi}$ cancel. The surviving difference of
+$O_1$ is
+\begin{equation}
+ O_1(t)-O_1(u)
+ =(u-t)\left(\frac{d_0}{tu}-d_2\right).
+\label{amb:odd-O1-difference}
+\end{equation}
+Multiplying the remaining equation by $M_{D_1}^2/2$ gives
+\begin{align}
+ u\widetilde O_1(u)-t\widetilde O_1(t)
+ ={}&(u-t)\left[\frac{\delta\mathcal M_1(s)}2
+ +\frac{M_{D_1}^2w_1}2-\frac{d_0}{M_{D_1}^2}
+ +\frac{d_1(t+u)}{M_{D_1}^2}\right]\notag\\*
+ &+\frac{d_2(u-t)}{3M_{D_1}^2}(t^2+u^2+4tu).
+\label{amb:odd-tilde-difference-intermediate}
+\end{align}
+The $-d_0/M_{D_1}^2$ term is required by
+\eqref{amb:odd-O1-difference}. Adding
+$2d_2(u^3-t^3)/(3M_{D_1}^2)$ to both sides and using
+$u^3-t^3=(u-t)(u^2+ut+t^2)$ produces
+\begin{align}
+&\left[u\widetilde O_1(u)+\frac{2d_2u^3}{3M_{D_1}^2}\right]
+ -\left[t\widetilde O_1(t)+\frac{2d_2t^3}{3M_{D_1}^2}\right]\notag\\*
+&\quad=(u-t)\left[\frac{\delta\mathcal M_1(s)}2
+ +\frac{M_{D_1}^2w_1}2-\frac{d_0}{M_{D_1}^2}
+ +\frac{d_1(t+u)}{M_{D_1}^2}
+ +\frac{d_2(t+u)^2}{M_{D_1}^2}\right].
+\label{amb:odd-tilde-difference}
+\end{align}
+
+The mixed derivative of the left-hand side is zero. To display the
+right-hand derivative without introducing another function, temporarily
+write its argument as $r=t+u$:
+\begin{align}
+0=(u-t)\frac{d^2}{dr^2}\Biggl[
+ \frac{\delta\mathcal M_1(\Sigma_0-r)}2
+ +\frac{M_{D_1}^2w_1}2-\frac{d_0}{M_{D_1}^2}\notag\\*
+ \hspace{29mm}+\frac{d_1r}{M_{D_1}^2}
+ +\frac{d_2r^2}{M_{D_1}^2}\Biggr]_{r=t+u}.
+\label{amb:odd-linear-bracket-proof}
+\end{align}
+For $t\ne u$ the second derivative vanishes. The identity then extends
+to $t=u$ by continuity. The bracket must therefore be affine:
+\begin{align}
+ \frac{\delta\mathcal M_1(s)}2
+ +\frac{M_{D_1}^2w_1}2-\frac{d_0}{M_{D_1}^2}
+ ={}&v_1+v_2(\Sigma_0-s)\notag\\*
+ &-\frac{d_1(\Sigma_0-s)}{M_{D_1}^2}
+ -\frac{d_2(\Sigma_0-s)^2}{M_{D_1}^2}.
+\label{amb:odd-affine-bracket}
+\end{align}
+Equation~\eqref{amb:odd-tilde-difference} now has the right-hand side
+$v_1(u-t)+v_2(u^2-t^2)$. Hence
+\begin{equation}
+ x\widetilde O_1(x)+\frac{2d_2x^3}{3M_{D_1}^2}
+ -v_1x-v_2x^2=v_0,
+\label{amb:odd-tilde-integrated}
+\end{equation}
+where $v_0$ is another integration constant. The two resulting shifts are
+\begin{align}
+ \boxed{\widetilde O_1(x)
+ =\frac{v_0}{x}+v_1+v_2x-\frac{2d_2x^2}{3M_{D_1}^2},}
+\label{amb:odd-Otilde}\\[1mm]
+ \boxed{\begin{aligned}
+ \delta\mathcal M_1(s)
+ ={}&2v_1-M_{D_1}^2w_1+\frac{2d_0}{M_{D_1}^2}\\
+ &+\left(2v_2-\frac{2d_1}{M_{D_1}^2}\right)(\Sigma_0-s)
+ -\frac{2d_2}{M_{D_1}^2}(\Sigma_0-s)^2.
+ \end{aligned}}
+\label{amb:odd-M1}
+\end{align}
+
+\subsection{Expanding $O_0$ and checking the cancellation}
+
+Substitute \eqref{amb:odd-Otilde} into
+\eqref{amb:odd-O0-before-tilde}. The cubic contributions are
+\begin{equation}
+ -\frac{2d_2x^3}{3M_{D_1}^4}
+ +\frac{d_2x^3}{M_{D_1}^4}
+ -\frac{d_2x^3}{3M_{D_1}^4}=0.
+\label{amb:odd-cubic-cancellation}
+\end{equation}
+The first term comes from the integrated bracket, the second from the
+product containing $O_1$, and the third from the product containing
+$\widetilde O_1$. Collecting the remaining powers gives
+\begin{align}
+ O_0(x)={}&\frac1x\left[
+ \frac{\Delta_{D\pi}v_0}{2M_{D_1}^2}
+ -\frac{\Delta_{D_1\pi}\Delta_{D\pi}d_0}{M_{D_1}^4}\right]\notag\\*
+ &-w_0-\frac{\Sigma_0d_0+\Delta_{D_1\pi}\Delta_{D\pi}d_1}
+ {M_{D_1}^4}
+ +\frac{v_0+\Delta_{D\pi}v_1}{2M_{D_1}^2}\notag\\
+ &+\left[-w_1
+ +\frac{d_0-\Sigma_0d_1-\Delta_{D_1\pi}\Delta_{D\pi}d_2}
+ {M_{D_1}^4}
+ +\frac{v_1+\Delta_{D\pi}v_2}{2M_{D_1}^2}\right]x\notag\\
+ &+\left[\frac{v_2}{2M_{D_1}^2}
+ -\frac{d_1+(\Sigma_0+\Delta_{D\pi}/3)d_2}{M_{D_1}^4}\right]x^2.
+\label{amb:odd-O0}
+\end{align}
+
+For a direct verification, substitution into the original two
+isovector conditions reduces them to
+\begin{align}
+ \delta\mathcal F_A^{(1)}
+ ={}&\frac{u-t}{M_{D_1}^2}
+ \Bigg\{\delta\mathcal M_1(s)-2v_1+M_{D_1}^2w_1
+ -\frac{2d_0}{M_{D_1}^2}\notag\\*
+ &\hspace{17mm}
+ -\left(2v_2-\frac{2d_1}{M_{D_1}^2}\right)(\Sigma_0-s)
+ +\frac{2d_2}{M_{D_1}^2}(\Sigma_0-s)^2\Bigg\}=0,
+\label{amb:odd-check-A}\\[1mm]
+ \delta\mathcal F_B^{(1)}
+ ={}&\delta\widetilde{\mathcal M}_1(s)+2w_0
+ +\left(w_1+\frac{2d_0}{M_{D_1}^4}\right)(\Sigma_0-s)\notag\\*
+ &+\frac{2d_1}{M_{D_1}^4}(\Sigma_0-s)^2
+ +\frac{2d_2}{3M_{D_1}^4}(\Sigma_0-s)^3=0.
+\label{amb:odd-check-B}
+\end{align}
+The vanishing follows exactly from \eqref{amb:odd-M1} and
+\eqref{amb:odd-Mtilde}, including the $d_0$ terms.
+
+There are eight independent constants,
+\begin{equation}
+ d_0,\quad d_1,\quad d_2,\quad w_0,\quad w_1,\quad
+ v_0,\quad v_1,\quad v_2.
+\label{amb:odd-eight-constants}
+\end{equation}
+Their independence can be read directly from the functions:
+$O_1$ determines the three $d$ coefficients;
+$\widetilde O_1$ then determines the three $v$ coefficients;
+and the constant and linear coefficients of $O_0$ determine $w_0,w_1$.
+Conversely, every choice of these eight constants satisfies the two
+null conditions. Because the allowed forms were forced by differentiation
+before any degree ansatz was imposed, no additional higher-degree
+polynomial or higher-order Laurent-pole solution is omitted.

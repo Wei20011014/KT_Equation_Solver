@@ -1,0 +1,172 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[margin=2.4cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage[colorlinks=true,linkcolor=blue,urlcolor=blue]{hyperref}
+
+\newcommand{\Om}{\Omega}
+
+\title{Numerical Strategy for the Khuri--Treiman Solution of
+$D_1\to D\pi\pi$}
+\author{}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\section{Scope}
+
+The present implementation is a numerical baseline for testing the
+Khuri--Treiman (KT) iteration, contour-deformed angular averages, charge-channel
+reconstruction, and observables. It is not yet a complete physical solution:
+the $D\pi$ S-wave phases and subtraction constants remain test inputs, and the
+$D\pi$ P wave is represented by a constant-phase model.
+
+\section{Kinematics and single-variable amplitudes}
+
+The Mandelstam variables are
+\begin{equation}
+ s=(p_{\pi_1}+p_{\pi_2})^2,\qquad
+ t=(p_D+p_{\pi_1})^2,\qquad
+ u=(p_D+p_{\pi_2})^2,
+\end{equation}
+with
+\begin{equation}
+ s+t+u=M_{D_1}^2+M_D^2+2M_\pi^2.
+\end{equation}
+The functions $M(s)$, $N(t)$, and $R(u)$ carry the right-hand cuts of the
+$s$, $t$, and $u$ channels, respectively.
+
+\section{Active partial waves}
+
+The current test configuration is
+\begin{center}
+\begin{tabular}{ccc}
+\toprule
+Family & Isospin & Active waves \\
+\midrule
+$M$ & $0$ & $S0$ \\
+$N$ & $1/2$ & $S0$, $P0$, $P\perp$ \\
+$N$ & $3/2$ & $S0$ \\
+$R$ & $1/2$ & $S0$, $P0$, $P\perp$ \\
+$R$ & $3/2$ & $S0$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+Unconfigured waves are set to zero. The $I=1$ $\pi\pi$ P waves will be
+restored after the low-resolution baseline is stable.
+
+\section{Phase-shift inputs}
+
+The $\pi\pi$ phases are taken from Global Fit I in
+\texttt{pipi\_phase\_shifts.py}. The current $D\pi$ S waves are smooth test
+phases and must be replaced by calibrated $I=1/2$ and $I=3/2$ amplitudes.
+
+For the temporary $D\pi$ P-wave prescription,
+\begin{equation}
+ \delta_{P0}^{1/2}(t)=\delta_{P\perp}^{1/2}(t)=\pi,
+ \qquad
+ \delta_P^{3/2}(t)=0.
+\end{equation}
+Only the $I=1/2$ P wave is activated because the narrow $D^*$ pole has
+$I=1/2$. The constant-$\pi$ input is a CDD/bound-state-limit test model, not a
+charge-resolved $D^*$ line shape.
+
+\section{Omnes functions and KT update}
+
+For a general phase,
+\begin{equation}
+ \Om(x)=\exp\left\{
+ \frac{x}{\pi}\int_{x_{\rm th}}^{x_{\rm cut}}
+ \frac{\delta(x')\,dx'}{x'(x'-x-i0)}
+ \right\},
+ \qquad \Om(0)=1.
+\end{equation}
+For the constant-$\pi$ P wave, the finite-cutoff result is evaluated
+analytically:
+\begin{equation}
+ \Om_P(z)=\frac{1-z/t_{\rm cut}}{1-z/t_{\rm th}}.
+\end{equation}
+This avoids interpolation across the induced threshold pole. Since
+$\sin\delta_P=0$, the P-wave inhomogeneous dispersive term vanishes.
+
+Each active wave is updated as
+\begin{equation}
+ F(x)=\Om(x)\left[
+ P_{n-1}(x)+
+ \frac{(x-x_0)^n}{\pi}
+ \int_{x_{\rm th}}^{x_{\rm cut}}
+ \frac{\sin\delta(x')\,\widehat F(x')\,dx'}
+ {(x'-x_0)^n|\Om(x')|(x'-x-i0)}
+ \right].
+\end{equation}
+The current test uses three subtractions, $x_0=0$, and no explicit
+high-energy tail.
+
+\section{Contour prescription}
+
+Crossed-channel angular averages are analytically continued with
+\begin{equation}
+ M_{D_1}^2\longrightarrow M_{D_1}^2+i\epsilon,
+ \qquad \epsilon\to0^+.
+\end{equation}
+The angular path is deformed whenever a crossed variable encounters a
+right-hand cut. Upper-rim, lower-rim, and complex contour segments are
+evaluated separately.
+
+\section{Cutoffs and numerical settings}
+
+The current fast-test settings are
+\begin{equation}
+ s_{\rm cut}=2.25~\mathrm{GeV}^2,
+ \qquad
+ t_{\rm cut}=u_{\rm cut}=6.30~\mathrm{GeV}^2,
+\end{equation}
+with 10 $s$ points, 8 $t/u$ points, 6 angular points, mixing parameter
+$\alpha=0.3$, and at most 6 iterations.
+
+The $t/u$ cutoff covers the required contour windows but lies above the
+$D\eta$ and $D_s\bar K$ thresholds. A scalar elastic baseline should instead
+use approximately $5.75~\mathrm{GeV}^2$. Retaining $6.30~\mathrm{GeV}^2$ in a
+physical calculation requires a coupled-channel Omnes treatment.
+
+\section{Numerical workflow}
+
+\begin{enumerate}
+ \item Load masses, thresholds, branch prescriptions, and phase shifts.
+ \item Construct and cache the Omnes functions.
+ \item Define grids, active waves, and subtraction polynomials.
+ \item Initialize each wave with $F^{(0)}=\Om P$.
+ \item Compute $\widehat M$, $\widehat N$, and $\widehat R$ on the required
+ contour-deformed angular paths.
+ \item Apply the dispersive KT update to every active wave.
+ \item Mix old and new iterates and monitor the unmixed fixed-point residual.
+ \item Reconstruct the six charge processes and calculate Dalitz densities,
+ widths, and invariant-mass spectra.
+\end{enumerate}
+
+\section{Subtraction constants}
+
+The current coefficients are test normalizations. Physical coefficients will
+be obtained from basis solutions: set one independent subtraction constant to
+one at a time, solve the KT system, and fit the resulting linear combination
+to decay data.
+
+\section{Validation and next steps}
+
+The required checks are branch continuity, rim prescriptions, Bose symmetry,
+crossing relations, finite iterates, residual convergence, and stability under
+changes of grids, integration tolerances, mixing, and cutoffs.
+
+The next physics upgrades are:
+\begin{enumerate}
+ \item replace the $D\pi$ S-wave test phases by calibrated amplitudes;
+ \item restore the $\pi\pi$ $I=1$ P waves at adequate resolution;
+ \item replace the constant-$\pi$ model by an explicit narrow-$D^*$ treatment;
+ \item introduce charge-dependent thresholds and, when required, a
+ coupled-channel Omnes representation;
+ \item compute basis solutions and fit the subtraction constants.
+\end{enumerate}
+
+\end{document}

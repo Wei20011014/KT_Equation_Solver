@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dpipi-kt"
+version = "0.1.0"
+description = "Khuri-Treiman basis calculations for D1 to D pi pi"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "matplotlib"]
+
+[project.optional-dependencies]
+notebooks = ["jupyterlab", "threadpoolctl"]
+theory = ["sympy", "reportlab", "pypdf"]
+
+[project.urls]
+Repository = "https://github.com/Wei20011014/KT_Equation_Solver"
+
+[project.scripts]
+dpipi = "dpipi.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["dpipi*"]
+
+[tool.setuptools.package-data]
+dpipi = ["data/belle_2005_fig2/*.csv", "data/belle_2005_fig2/*.json", "data/belle_2005_fig2/*.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

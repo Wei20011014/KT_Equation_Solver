@@ -1,0 +1,8 @@
+{
+  "pdf_pages": 14,
+  "equations": 76,
+  "source_sha256": "bc849f9d76f57c9c02cede02c1b2921786b2043083cb453cb63967bb1e08b5a1",
+  "symbolic_audit": "Exact n=2 polynomial reconstruction audit\nSymPy version: 1.13.3\nSymbols: mu != 0; Delta, Sigma, s, v arbitrary; v=u-t; s+t+u=Sigma.\nRaw coefficient order: (a, b, m, e, f, ah, bh, gh, aq, bq, gq)\nPhysical coefficient order: (A0,A1,B0,C0,E0,E1).\nRaw-to-physical coefficient matrix (6 x 11):\nMatrix([[1, 0, 0, 0, 0, 2*sqrt(6)/3, sqrt(6)*Sigma/(3*mu), sqrt(6)*(-Delta/3 + Sigma/2)/mu, 4*sqrt(6)/3, 2*sqrt(6)*Sigma/(3*mu), sqrt(6)*(-2*Delta/3 + Sigma)/mu], [0, 1, 0, 0, 0, 0, -sqrt(6)/3, -sqrt(6)/2, 0, -2*sqrt(6)/3, -sqrt(6)], [0, 0, 0, 0, 0, 0, sqrt(6)/3, -sqrt(6)/6, 0, 2*sqrt(6)/3, -sqrt(6)/3], [0, 0, 1, 0, 0, 0, 2/3, 1, 0, -2/3, -1], [0, 0, 0, 1, 0, 4/3, 2*Sigma/(3*mu), (-2*Delta - Sigma)/(3*mu), -4/3, -2*Sigma/(3*mu), (2*Delta + Sigma)/(3*mu)], [0, 0, 0, 0, 1, 0, -2/3, 1/3, 0, 2/3, -1/3]])\nExact symbolic rank = 6\nExact nullity = 5\nDisplayed five-mode matrix has rank = 5\nAll four reconstructed zero-mode residuals: [0, 0, 0, 0]\nRaw-to-physical map times displayed zero-mode matrix: identically zero.\nCompact-vs-expanded zero-mode residuals: [0, 0, 0]\nFive gauge conditions on displayed modes: identity 5 x 5.\nInverse residual-polynomial mapping residuals: [0, 0, 0, 0]\nPASS: all assertions succeeded with exact symbolic arithmetic.\n",
+  "moment_identity_audit": "Linear prefactor integrand residual: 0\nQuadratic prefactor integrand residual: 0\nH/Omega Taylor coefficient residual: 0\nAll identities checked exactly with symbolic variables.\n",
+  "review": "Independent checks of reconstruction/gauge and Omnes mapping passed; vector equations visually inspected."
+}

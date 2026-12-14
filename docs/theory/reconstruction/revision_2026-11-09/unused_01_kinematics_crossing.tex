@@ -1,0 +1,576 @@
+\section{Kinematics, isospin crossing, and the retained imaginary parts}
+\label{kin:section}
+
+The method is the fixed-variable dispersive construction of the supplied
+Appendix C. Before applying its Cauchy argument, we derive the process-specific
+ingredients from the Lorentz and helicity conventions of the project notes,
+\texttt{docs/theory/Dpipi\_revised.tex}, Sections 1--6. We use the requested
+convention $\operatorname{disc}_x=2i\operatorname{Im}_x$ throughout. A subscript
+on $\operatorname{Im}$ identifies the channel cut under consideration.
+Only its S- and P-wave contributions will be retained. This restriction is
+not an S/P truncation of the full amplitude: crossed-channel contributions
+generally generate higher partial waves when projected in another channel.
+
+\subsection{Invariant form factors and Bose symmetry}
+\label{kin:invariants}
+
+Write $M=M_{D_1}$ and $m=M_D$. For
+$D_1(k)\to D(p_D)\pi(p_1)\pi(p_2)$ define
+\begin{align}
+ s&=(p_1+p_2)^2,& t&=(p_D+p_1)^2,& u&=(p_D+p_2)^2,\label{kin:mandelstam}\\
+ s+t+u&=\Sigma_0,& \Sigma_0&=M^2+m^2+2m_\pi^2.\label{kin:sum}
+\end{align}
+The two scalar form factors are denoted by $F=\mathcal F_A$ and
+$G=\mathcal F_B$:
+\begin{equation}
+ \mathcal M=\frac{1}{M}\epsilon_\mu(k)
+ \bigl[P^\mu F(s,t,u)+Q^\mu G(s,t,u)\bigr],
+ \qquad P=p_1+p_2,\quad Q=p_1-p_2.
+ \label{kin:lorentz}
+\end{equation}
+We shall also use
+\begin{align}
+ \Delta_{D\pi}&=m^2-m_\pi^2,&
+ \Delta_{D_1\pi}&=M^2-m_\pi^2,\label{kin:deltas}\\
+ \lambda(a,b,c)&=a^2+b^2+c^2-2ab-2ac-2bc,\nonumber\\
+ \lambda_s(s)&=\lambda(s,M^2,m^2),&
+ \lambda_t(x)&=\lambda(x,M^2,m_\pi^2).
+ \label{kin:lambdas}
+\end{align}
+The $s$-channel isospin is $I_s=0,1$. Exchanging the pions sends
+$t\leftrightarrow u$, $P\to P$ and $Q\to-Q$, while the dipion isospin state
+has exchange parity $(-1)^{I_s}$. Comparing the coefficients of $P$ and $Q$
+in \eqref{kin:lorentz} therefore gives
+\begin{align}
+ F^{(0)}(s,t,u)&= F^{(0)}(s,u,t),&
+ G^{(0)}(s,t,u)&=-G^{(0)}(s,u,t),\nonumber\\
+ F^{(1)}(s,t,u)&=-F^{(1)}(s,u,t),&
+ G^{(1)}(s,t,u)&= G^{(1)}(s,u,t).
+ \label{kin:bose}
+\end{align}
+The $I_s=0$ retained wave is consequently the S wave, whereas $I_s=1$
+has two independent P-wave helicity components.
+
+\subsection{Derivation of the isospin crossing matrices}
+\label{cross:derivation}
+
+Let $\mathcal A_s^{(0)},\mathcal A_s^{(1)}$ denote the full invariant
+amplitudes in an $s$-channel isospin basis. The corresponding $t$- and
+$u$-basis amplitudes have isospin $I=1/2,3/2$. These are alternative
+isospin descriptions of the same amplitude, not three separately
+truncated contributions that should already be added together.
+The project's Condon--Shortley phases give, for the two physical charge
+channels $D_1^0\to D^0\pi^0\pi^0$ and $D_1^0\to D^0\pi^+\pi^-$,
+\begin{align}
+ \mathcal M_{00}^0
+ &=\frac{1}{\sqrt6}\mathcal A_s^{(0)}
+ =\frac13\mathcal A_t^{(1/2)}+\frac23\mathcal A_t^{(3/2)},
+ \label{cross:charge00t}\\
+ \mathcal M_{+-}^0
+ &=\frac{1}{\sqrt6}\mathcal A_s^{(0)}-\frac12\mathcal A_s^{(1)}
+ =\frac23\mathcal A_t^{(1/2)}+\frac13\mathcal A_t^{(3/2)}.
+ \label{cross:chargepmt}
+\end{align}
+Multiplying \eqref{cross:charge00t} by $\sqrt6$ first yields
+\begin{equation}
+ \mathcal A_s^{(0)}
+ =\frac{\sqrt6}{3}\mathcal A_t^{(1/2)}
+  +\frac{2\sqrt6}{3}\mathcal A_t^{(3/2)}.
+ \label{cross:solve0t}
+\end{equation}
+Subtracting \eqref{cross:charge00t} from \eqref{cross:chargepmt} gives
+\begin{align}
+ -\frac12\mathcal A_s^{(1)}
+ &=\left(\frac23-\frac13\right)\mathcal A_t^{(1/2)}
+  +\left(\frac13-\frac23\right)\mathcal A_t^{(3/2)}\nonumber\\
+ &=\frac13\mathcal A_t^{(1/2)}-\frac13\mathcal A_t^{(3/2)},\nonumber\\
+ \mathcal A_s^{(1)}
+ &=-\frac23\mathcal A_t^{(1/2)}+\frac23\mathcal A_t^{(3/2)}.
+ \label{cross:solve1t}
+\end{align}
+For the $u$ basis the same two charge relations read
+\begin{align}
+ \mathcal M_{00}^0
+ &=\frac{1}{\sqrt6}\mathcal A_s^{(0)}
+ =\frac13\mathcal A_u^{(1/2)}+\frac23\mathcal A_u^{(3/2)},
+ \label{cross:charge00u}\\
+ \mathcal M_{+-}^0
+ &=\frac{1}{\sqrt6}\mathcal A_s^{(0)}-\frac12\mathcal A_s^{(1)}
+ =\mathcal A_u^{(3/2)}.
+ \label{cross:chargepmu}
+\end{align}
+Thus
+\begin{align}
+ \mathcal A_s^{(0)}
+ &=\frac{\sqrt6}{3}\mathcal A_u^{(1/2)}
+  +\frac{2\sqrt6}{3}\mathcal A_u^{(3/2)},\nonumber\\
+ -\frac12\mathcal A_s^{(1)}
+ &=-\frac13\mathcal A_u^{(1/2)}+\frac13\mathcal A_u^{(3/2)},\nonumber\\
+ \mathcal A_s^{(1)}
+ &=\frac23\mathcal A_u^{(1/2)}-\frac23\mathcal A_u^{(3/2)}.
+ \label{cross:solveu}
+\end{align}
+In the row order $(0,1)$ and column order $(1/2,3/2)$, the matrices are
+\begin{equation}
+ C_{s\leftarrow t}=
+ \begin{pmatrix}\sqrt6/3&2\sqrt6/3\\-2/3&2/3\end{pmatrix},
+ \qquad
+ C_{s\leftarrow u}=
+ \begin{pmatrix}\sqrt6/3&2\sqrt6/3\\2/3&-2/3\end{pmatrix}.
+ \label{cross:matrices}
+\end{equation}
+
+The Lorentz vectors $P,Q$ are kept in the same convention in every basis.
+Consequently the recoupling holds separately for each scalar coefficient.
+Here and below, $F_t^{(I)},G_t^{(I)}$ mean the full form factors in the
+$t$-isospin basis, and $F_u^{(I)},G_u^{(I)}$ mean the full form factors in
+the $u$-isospin basis. All functions in the next equations have the same
+arguments $(s,t,u)$:
+\begin{align}
+ F^{(0)}
+ &=\frac{\sqrt6}{3}F_t^{(1/2)}+\frac{2\sqrt6}{3}F_t^{(3/2)}
+  =\frac{\sqrt6}{3}F_u^{(1/2)}+\frac{2\sqrt6}{3}F_u^{(3/2)},
+ \label{cross:F0}\\
+ F^{(1)}
+ &=-\frac23 F_t^{(1/2)}+\frac23 F_t^{(3/2)}
+  =\frac23 F_u^{(1/2)}-\frac23 F_u^{(3/2)},
+ \label{cross:F1}\\
+ G^{(0)}
+ &=\frac{\sqrt6}{3}G_t^{(1/2)}+\frac{2\sqrt6}{3}G_t^{(3/2)}
+  =\frac{\sqrt6}{3}G_u^{(1/2)}+\frac{2\sqrt6}{3}G_u^{(3/2)},
+ \label{cross:G0}\\
+ G^{(1)}
+ &=-\frac23 G_t^{(1/2)}+\frac23 G_t^{(3/2)}
+  =\frac23 G_u^{(1/2)}-\frac23 G_u^{(3/2)}.
+ \label{cross:G1}
+\end{align}
+The explicit sign reversal of $Q$ under pion exchange will enter the
+$u$-channel helicity inversion below; it must not be inserted a second
+time into \eqref{cross:matrices}.
+
+\subsection{The $s$-channel helicity inversion}
+\label{pw:s}
+
+In the dipion center-of-mass frame set
+\begin{align}
+ X(s)&=\frac{\sqrt{\lambda_s(s)}}{2\sqrt{s}},&
+ q(s)&=\frac{\sqrt{s}}{2}\sigma_\pi(s),&
+ \sigma_\pi(s)&=\sqrt{1-\frac{4m_\pi^2}{s}},\nonumber\\
+ E_{D_1}(s)&=\frac{s+M^2-m^2}{2\sqrt{s}},&
+ \kappa_s(s)&=\frac{X(s)q(s)}{M^2}.\label{kin:s-momenta}
+\end{align}
+The angle $z_s$ is measured between $\boldsymbol p_D$ and
+$\boldsymbol p_1$. The scalar products in $t$ and $u$ give
+\begin{align}
+ t&=\frac{\Sigma_0-s}{2}-2Xqz_s,&
+ u&=\frac{\Sigma_0-s}{2}+2Xqz_s,\nonumber\\
+ u-t&=4Xqz_s,&
+ \kappa_s z_s&=\frac{u-t}{4M^2}.
+ \label{kin:s-angle}
+\end{align}
+The covariant longitudinal polarization is
+$\epsilon_\mu(0)=(X,0,0,-E_{D_1})/M$. Here
+$P=(\sqrt{s},0,0,0)$ and
+$Q=(0,2q\sqrt{1-z_s^2},0,2qz_s)$, so
+\begin{align}
+ \epsilon(0)\cdot P&=\frac{X\sqrt{s}}{M},&
+ \epsilon(0)\cdot Q&=-\frac{2E_{D_1}qz_s}{M},\nonumber\\
+ \epsilon(\pm)\cdot P&=0,&
+ \epsilon(\pm)\cdot Q&=\pm\sqrt2q\sqrt{1-z_s^2}.
+ \label{pw:s-contractions}
+\end{align}
+With the project polarization convention
+$H_\perp=(H_+-H_-)/\sqrt2$, these contractions yield
+\begin{align}
+ H_0^{(I_s)}
+ &=\frac{\sqrt{s}}{M^2}
+    \bigl[XF^{(I_s)}-E_{D_1}\sigma_\pi z_sG^{(I_s)}\bigr],\nonumber\\
+ H_\perp^{(I_s)}
+ &=\frac{\sqrt{s}\sigma_\pi}{M}\sqrt{1-z_s^2}\,G^{(I_s)}.
+ \label{pw:s-helicity}
+\end{align}
+Solving the second equation first, then substituting it in the first,
+gives the two inverse relations
+\begin{align}
+ G^{(I_s)}
+ &=\frac{M}{\sqrt{s}\sigma_\pi\sqrt{1-z_s^2}}H_\perp^{(I_s)},\nonumber\\
+ F^{(I_s)}
+ &=\frac{M^2}{\sqrt{s}X}H_0^{(I_s)}
+   +\frac{ME_{D_1}z_s}{\sqrt{s}X\sqrt{1-z_s^2}}H_\perp^{(I_s)}.
+ \label{pw:s-inverse}
+\end{align}
+
+For the dictionary to the project only, denote its reduced helicity
+partial waves by $h_{J,0}^{(I_s)},h_{J,\perp}^{(I_s)}$. They are the
+functions written as $f_{J,\lambda}^{(I_s)}$ in the project notes:
+\begin{align}
+ H_0^{(I_s)}
+ &=X\sum_{J\geq0}(2J+1)\kappa_s^J
+       h_{J,0}^{(I_s)}(s)P_J(z_s),\nonumber\\
+ H_\perp^{(I_s)}
+ &=\sqrt{1-z_s^2}\sum_{J\geq1}(2J+1)\kappa_s^{J-1}
+       h_{J,\perp}^{(I_s)}(s)P'_J(z_s).
+ \label{pw:s-expansion}
+\end{align}
+The identities $P_0=1$, $P_1=z_s$, and $P'_1=1$ imply, after retaining
+only the relevant imaginary parts,
+\begin{align}
+ \operatorname{Im}_s H_0^{(0)}
+ &=X\operatorname{Im}h_{0,0}^{(0)}(s),&
+ \operatorname{Im}_s H_\perp^{(0)}&=0,\nonumber\\
+ \operatorname{Im}_s H_0^{(1)}
+ &=3X\kappa_s z_s\operatorname{Im}h_{1,0}^{(1)}(s),&
+ \operatorname{Im}_s H_\perp^{(1)}
+ &=3\sqrt{1-z_s^2}\operatorname{Im}h_{1,\perp}^{(1)}(s).
+ \label{pw:s-retained-helicity}
+\end{align}
+Define the reference-style partial waves by
+\begin{align}
+ f_0(s)&=\frac{M^2}{\sqrt{s}}h_{0,0}^{(0)}(s),&
+ f_1(s)&=\frac{3M^2}{4\sqrt{s}}h_{1,0}^{(1)}(s),\nonumber\\
+ g_1(s)&=\frac{3M}{\sigma_\pi(s)\sqrt{s}}h_{1,\perp}^{(1)}(s).
+ \label{pw:s-dictionary}
+\end{align}
+In the longitudinal P-wave contribution, \eqref{kin:s-angle} gives
+\begin{equation}
+ \frac{3M^2}{\sqrt{s}}\kappa_s z_s h_{1,0}^{(1)}
+ =\frac{3(u-t)}{4\sqrt{s}}h_{1,0}^{(1)}
+ =\frac{u-t}{M^2}f_1(s).
+ \label{pw:s-longitudinal-algebra}
+\end{equation}
+In the transverse contribution to $F$, the required factor reduces as
+\begin{align}
+ \frac{3ME_{D_1}z_s}{\sqrt{s}X}h_{1,\perp}^{(1)}
+ &=\frac{E_{D_1}\sigma_\pi z_s}{X}g_1(s),\nonumber\\
+ \frac{E_{D_1}\sigma_\pi z_s}{X}
+ &=\frac{E_{D_1}\sigma_\pi}{X}
+   \frac{u-t}{2X\sqrt{s}\sigma_\pi}
+ =\frac{E_{D_1}(u-t)}{2X^2\sqrt{s}}\nonumber\\
+ &=\frac{(s+M^2-m^2)(u-t)}{\lambda_s(s)}.
+ \label{pw:s-transverse-algebra}
+\end{align}
+Substituting \eqref{pw:s-retained-helicity} into \eqref{pw:s-inverse}
+therefore gives all four $s$-channel imaginary parts:
+\begin{align}
+ \operatorname{Im}_s F^{(0)}(s,t,u)
+ &=\operatorname{Im}f_0(s),\label{pw:ImFs0}\\
+ \operatorname{Im}_s F^{(1)}(s,t,u)
+ &=\frac{u-t}{M^2}\left[
+    \operatorname{Im}f_1(s)
+    +\frac{M^2(s+M^2-m^2)}{\lambda_s(s)}
+       \operatorname{Im}g_1(s)\right],\label{pw:ImFs1}\\
+ \operatorname{Im}_s G^{(0)}(s,t,u)&=0,\label{pw:ImGs0}\\
+ \operatorname{Im}_s G^{(1)}(s,t,u)&=\operatorname{Im}g_1(s).
+ \label{pw:ImGs1}
+\end{align}
+
+\subsection{The $t$-channel helicity inversion and its kinematic factors}
+\label{pw:t}
+
+For $D_1(k)+\bar\pi(-p_2)\to D(p_D)+\pi(p_1)$ define
+\begin{align}
+ p_t&=\frac{\sqrt{\lambda_t(t)}}{2\sqrt t},&
+ q_{D\pi}(t)&=\frac{\sqrt{\lambda(t,m^2,m_\pi^2)}}{2\sqrt t},\nonumber\\
+ E_{D_1}^{(t)}&=\frac{t+\Delta_{D_1\pi}}{2\sqrt t},&
+ E_{\bar\pi}^{(t)}&=\frac{t-\Delta_{D_1\pi}}{2\sqrt t},\nonumber\\
+ E_D^{(t)}&=\frac{t+\Delta_{D\pi}}{2\sqrt t},&
+ E_\pi^{(t)}&=\frac{t-\Delta_{D\pi}}{2\sqrt t},\nonumber\\
+ \kappa_t(t)&=\frac{p_tq_{D\pi}(t)}{M^2}.&&
+ \label{kin:t-momenta}
+\end{align}
+Take $\boldsymbol k$ along $+z$ and let $z_t$ be the angle cosine between
+$\boldsymbol k$ and $\boldsymbol p_D$. Then
+\begin{align}
+ k&=(E_{D_1}^{(t)},0,0,p_t),&
+ \bar p_2&=(E_{\bar\pi}^{(t)},0,0,-p_t),\nonumber\\
+ p_D&=(E_D^{(t)},q_{D\pi}\sqrt{1-z_t^2},0,q_{D\pi}z_t),\nonumber\\
+ p_1&=(E_\pi^{(t)},-q_{D\pi}\sqrt{1-z_t^2},0,-q_{D\pi}z_t).
+ \label{kin:t-fourvectors}
+\end{align}
+Since $p_2=-\bar p_2$, direct evaluation of $s$ and $u$ gives
+\begin{align}
+ s&=2m_\pi^2-2E_\pi^{(t)}E_{\bar\pi}^{(t)}
+       +2p_tq_{D\pi}z_t,\nonumber\\
+ u&=m^2+m_\pi^2-2E_D^{(t)}E_{\bar\pi}^{(t)}
+       -2p_tq_{D\pi}z_t,\nonumber\\
+ s-u&=-\Delta_{D\pi}
+       +2E_{\bar\pi}^{(t)}\frac{\Delta_{D\pi}}{\sqrt t}
+       +4p_tq_{D\pi}z_t\nonumber\\
+ &=-\frac{\Delta_{D_1\pi}\Delta_{D\pi}}{t}
+       +4p_tq_{D\pi}z_t.
+ \label{kin:t-angle-derivation}
+\end{align}
+Consequently
+\begin{align}
+ z_t&=\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}
+ {\sqrt{\lambda_t(t)}\sqrt{\lambda(t,m^2,m_\pi^2)}},\nonumber\\
+ \kappa_t z_t
+ &=\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{4tM^2}.
+ \label{kin:t-angle}
+\end{align}
+
+For $I=1/2,3/2$, use the project's transverse convention
+$H_{\perp,t}^{(I)}=(H_{-,t}^{(I)}-H_{+,t}^{(I)})/\sqrt2$. Contracting the
+vectors in \eqref{kin:t-fourvectors} uses
+\begin{align}
+ P&=(E_\pi^{(t)}-E_{\bar\pi}^{(t)},
+      -q_{D\pi}\sqrt{1-z_t^2},0,p_t-q_{D\pi}z_t),\nonumber\\
+ Q&=(E_\pi^{(t)}+E_{\bar\pi}^{(t)},
+      -q_{D\pi}\sqrt{1-z_t^2},0,-p_t-q_{D\pi}z_t),\nonumber\\
+ \epsilon_\mu(0)&=\frac{1}{M}(p_t,0,0,-E_{D_1}^{(t)}).
+ \label{pw:t-PQ}
+\end{align}
+Since $E_{D_1}^{(t)}+E_{\bar\pi}^{(t)}=\sqrt t$
+and $E_D^{(t)}+E_\pi^{(t)}=\sqrt t$, the longitudinal contractions are
+\begin{align}
+ M\epsilon(0)\cdot P
+ &=p_t(E_\pi^{(t)}-E_{\bar\pi}^{(t)})
+      -E_{D_1}^{(t)}(p_t-q_{D\pi}z_t)\nonumber\\
+ &=-p_tE_D^{(t)}+E_{D_1}^{(t)}q_{D\pi}z_t,\nonumber\\
+ M\epsilon(0)\cdot Q
+ &=p_t(E_\pi^{(t)}+E_{\bar\pi}^{(t)})
+      +E_{D_1}^{(t)}(p_t+q_{D\pi}z_t)\nonumber\\
+ &=p_t(\sqrt t+E_\pi^{(t)})+E_{D_1}^{(t)}q_{D\pi}z_t.
+ \label{pw:t-longitudinal-contractions}
+\end{align}
+The transverse contractions are
+$\epsilon(\pm)\cdot P=\epsilon(\pm)\cdot Q
+=\mp q_{D\pi}\sqrt{1-z_t^2}/\sqrt2$.
+Using $-E_D^{(t)}=E_\pi^{(t)}-\sqrt t$ in the coefficient of $F_t^{(I)}$
+and collecting the coefficients of the sum and difference gives
+\begin{align}
+ H_{0,t}^{(I)}
+ &=\frac{1}{M^2}\bigl[
+  (p_tE_\pi^{(t)}+E_{D_1}^{(t)}q_{D\pi}z_t)(F_t^{(I)}+G_t^{(I)})
+ \nonumber\\[-1mm]
+ &\hspace{39mm}-p_t\sqrt t(F_t^{(I)}-G_t^{(I)})\bigr],\nonumber\\
+ H_{\perp,t}^{(I)}
+ &=\frac{q_{D\pi}\sqrt{1-z_t^2}}{M}(F_t^{(I)}+G_t^{(I)}).
+ \label{pw:t-helicity}
+\end{align}
+The second equation determines the sum. The first then determines the
+difference:
+\begin{align}
+ F_t^{(I)}+G_t^{(I)}
+ &=\frac{M}{q_{D\pi}\sqrt{1-z_t^2}}H_{\perp,t}^{(I)},\nonumber\\
+ F_t^{(I)}-G_t^{(I)}
+ &=\frac{p_tE_\pi^{(t)}+E_{D_1}^{(t)}q_{D\pi}z_t}{p_t\sqrt t}
+    \frac{M}{q_{D\pi}\sqrt{1-z_t^2}}H_{\perp,t}^{(I)}
+    -\frac{M^2}{p_t\sqrt t}H_{0,t}^{(I)}.
+ \label{pw:t-sum-difference}
+\end{align}
+For displaying this inversion only, introduce the dimensionless kinematic
+factor
+\begin{equation}
+ \alpha_t=\frac{p_tE_\pi^{(t)}+E_{D_1}^{(t)}q_{D\pi}z_t}{p_t\sqrt t}.
+ \label{kin:alpha-definition}
+\end{equation}
+Half the sum and half the difference of \eqref{pw:t-sum-difference} yield
+\begin{align}
+ F_t^{(I)}
+ &=-\frac{M^2}{2p_t\sqrt t}H_{0,t}^{(I)}
+   +\frac{M(1+\alpha_t)}{2q_{D\pi}\sqrt{1-z_t^2}}H_{\perp,t}^{(I)},\nonumber\\
+ G_t^{(I)}
+ &=\frac{M^2}{2p_t\sqrt t}H_{0,t}^{(I)}
+   +\frac{M(1-\alpha_t)}{2q_{D\pi}\sqrt{1-z_t^2}}H_{\perp,t}^{(I)}.
+ \label{pw:t-inverse}
+\end{align}
+We now eliminate $\alpha_t$ explicitly. First,
+\begin{align}
+ \frac{q_{D\pi}z_t}{p_t}
+ &=\frac{4p_tq_{D\pi}z_t}{4p_t^2}
+ =\frac{s-u+\Delta_{D_1\pi}\Delta_{D\pi}/t}{\lambda_t(t)/t}
+ \nonumber\\
+ &=\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{\lambda_t(t)}.
+ \label{kin:qz-over-p}
+\end{align}
+Thus \eqref{kin:alpha-definition} becomes
+\begin{align}
+ \alpha_t
+ &=\frac{E_\pi^{(t)}}{\sqrt t}
+   +\frac{E_{D_1}^{(t)}}{\sqrt t}\frac{q_{D\pi}z_t}{p_t}\nonumber\\
+ &=\frac{t-\Delta_{D\pi}}{2t}
+ +\frac{(t+\Delta_{D_1\pi})
+       [t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}]}{2t\lambda_t(t)}.
+ \label{kin:alpha-explicit}
+\end{align}
+
+The reduced partial-wave expansions, in the same normalization as
+\eqref{pw:s-expansion}, are explicitly
+\begin{align}
+ H_{0,t}^{(I)}(t,z_t)
+ &=p_t\sum_{J\geq0}(2J+1)\kappa_t^J
+ h_{J,0;t}^{(I)}(t)P_J(z_t),\nonumber\\
+ H_{\perp,t}^{(I)}(t,z_t)
+ &=\sqrt{1-z_t^2}\sum_{J\geq1}(2J+1)\kappa_t^{J-1}
+ h_{J,\perp;t}^{(I)}(t)P'_J(z_t).
+ \label{pw:t-full-expansion}
+\end{align}
+Using $P_0=1$, $P_1=z_t$ and $P'_1=1$, their retained
+imaginary parts are
+\begin{align}
+ \operatorname{Im}_t H_{0,t}^{(I)}
+ &=p_t\bigl[\operatorname{Im}h_{0,0;t}^{(I)}(t)
+       +3\kappa_tz_t\operatorname{Im}h_{1,0;t}^{(I)}(t)\bigr],\nonumber\\
+ \operatorname{Im}_t H_{\perp,t}^{(I)}
+ &=3\sqrt{1-z_t^2}\operatorname{Im}h_{1,\perp;t}^{(I)}(t).
+ \label{pw:t-retained-helicity}
+\end{align}
+The reference-style dictionary for $x=t$ or $u$ is
+\begin{align}
+ f_0^{(I)}(x)&=-\frac{M^2}{2\sqrt x}h_{0,0;t}^{(I)}(x),\nonumber\\
+ f_1^{(I)}(x)&=-\frac{3M^4}{8x\sqrt x}h_{1,0;t}^{(I)}(x),\nonumber\\
+ g_1^{(I)}(x)&=\frac{3M^3}{2xq_{D\pi}(x)}h_{1,\perp;t}^{(I)}(x),
+ \qquad I=\frac12,\frac32.
+ \label{pw:t-dictionary}
+\end{align}
+The label $t$ in the dictionary fixes the common convention for the two
+crossed channels; it does not introduce an independent set of functions
+when $x=u$. Inserting \eqref{pw:t-retained-helicity} into
+\eqref{pw:t-inverse} and using this dictionary gives, before eliminating
+$\alpha_t$,
+\begin{align}
+ \operatorname{Im}_t F_t^{(I)}
+ &=\operatorname{Im}f_0^{(I)}(t)
+ +\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M^4}
+       \operatorname{Im}f_1^{(I)}(t)
+ +\frac{t(1+\alpha_t)}{M^2}\operatorname{Im}g_1^{(I)}(t),
+ \nonumber\\
+ \operatorname{Im}_t G_t^{(I)}
+ &=-\operatorname{Im}f_0^{(I)}(t)
+ -\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M^4}
+       \operatorname{Im}f_1^{(I)}(t)
+ +\frac{t(1-\alpha_t)}{M^2}\operatorname{Im}g_1^{(I)}(t).
+ \label{pw:t-before-alpha}
+\end{align}
+For clarity, the longitudinal P-wave coefficient in this step follows
+directly from
+\begin{align}
+ -\frac{3M^2}{2\sqrt t}\kappa_tz_t h_{1,0;t}^{(I)}
+ &=-\frac{3[t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}]}{8t\sqrt t}
+       h_{1,0;t}^{(I)}\nonumber\\
+ &=\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M^4}f_1^{(I)}(t),
+ \label{pw:t-longitudinal-algebra}
+\end{align}
+and the transverse normalization follows from
+$3M h_{1,\perp;t}^{(I)}/(2q_{D\pi})=t g_1^{(I)}/M^2$.
+Finally \eqref{kin:alpha-explicit} gives
+\begin{align}
+ \frac{t(1+\alpha_t)}{M^2}
+ &=\frac{3t-\Delta_{D\pi}}{2M^2}
+ +\frac{(t+\Delta_{D_1\pi})
+       [t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}]}{2M^2\lambda_t(t)},
+ \nonumber\\
+ \frac{t(1-\alpha_t)}{M^2}
+ &=\frac{t+\Delta_{D\pi}}{2M^2}
+ -\frac{(t+\Delta_{D_1\pi})
+       [t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}]}{2M^2\lambda_t(t)}.
+ \label{pw:t-alpha-coefficients}
+\end{align}
+The desired explicit imaginary parts are therefore
+\begin{align}
+ \operatorname{Im}_t F_t^{(I)}(s,t,u)
+ &=\operatorname{Im}f_0^{(I)}(t)\nonumber\\
+ &\quad+\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M^4}
+ \left[\operatorname{Im}f_1^{(I)}(t)
+ +\frac{M^2(t+\Delta_{D_1\pi})}{2\lambda_t(t)}
+        \operatorname{Im}g_1^{(I)}(t)\right]\nonumber\\
+ &\quad-\frac{\Delta_{D\pi}-3t}{2M^2}
+       \operatorname{Im}g_1^{(I)}(t),
+ \label{pw:ImFt}\\
+ \operatorname{Im}_t G_t^{(I)}(s,t,u)
+ &=-\operatorname{Im}f_0^{(I)}(t)\nonumber\\
+ &\quad-\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M^4}
+ \left[\operatorname{Im}f_1^{(I)}(t)
+ +\frac{M^2(t+\Delta_{D_1\pi})}{2\lambda_t(t)}
+        \operatorname{Im}g_1^{(I)}(t)\right]\nonumber\\
+ &\quad+\frac{\Delta_{D\pi}+t}{2M^2}
+       \operatorname{Im}g_1^{(I)}(t),
+ \qquad I=\frac12,\frac32.
+ \label{pw:ImGt}
+\end{align}
+
+\subsection{The $u$ channel and all crossed imaginary parts}
+\label{pw:u}
+
+Exchanging $p_1\leftrightarrow p_2$ maps the $t$-channel kinematics to the
+$u$ channel. It keeps $P$ fixed and changes $Q$ to $-Q$. With the common
+partial-wave convention \eqref{pw:t-dictionary}, this gives
+\begin{align}
+ \operatorname{Im}_u F_u^{(I)}(s,t,u)
+ &=\operatorname{Im}_t F_t^{(I)}(s,u,t),\nonumber\\
+ \operatorname{Im}_u G_u^{(I)}(s,t,u)
+ &=-\operatorname{Im}_t G_t^{(I)}(s,u,t).
+ \label{pw:u-bose-map}
+\end{align}
+The subscript $t$ on the right means the expression
+\eqref{pw:ImFt} or \eqref{pw:ImGt} evaluated after interchanging its
+second and third arguments. Written without this shorthand,
+\begin{align}
+ \operatorname{Im}_u F_u^{(I)}(s,t,u)
+ &=\operatorname{Im}f_0^{(I)}(u)\nonumber\\
+ &\quad+\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M^4}
+ \left[\operatorname{Im}f_1^{(I)}(u)
+ +\frac{M^2(u+\Delta_{D_1\pi})}{2\lambda_t(u)}
+        \operatorname{Im}g_1^{(I)}(u)\right]\nonumber\\
+ &\quad-\frac{\Delta_{D\pi}-3u}{2M^2}
+       \operatorname{Im}g_1^{(I)}(u),
+ \label{pw:ImFu}\\
+ \operatorname{Im}_u G_u^{(I)}(s,t,u)
+ &=\operatorname{Im}f_0^{(I)}(u)\nonumber\\
+ &\quad+\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M^4}
+ \left[\operatorname{Im}f_1^{(I)}(u)
+ +\frac{M^2(u+\Delta_{D_1\pi})}{2\lambda_t(u)}
+        \operatorname{Im}g_1^{(I)}(u)\right]\nonumber\\
+ &\quad-\frac{\Delta_{D\pi}+u}{2M^2}
+       \operatorname{Im}g_1^{(I)}(u),
+ \qquad I=\frac12,\frac32.
+ \label{pw:ImGu}
+\end{align}
+
+Before inserting these results into any dispersion relation, apply
+\eqref{cross:F0}--\eqref{cross:G1} to the appropriate imaginary parts.
+For the $t$ cut the four relations are
+\begin{align}
+ \operatorname{Im}_t F^{(0)}
+ &=\frac{\sqrt6}{3}\operatorname{Im}_t F_t^{(1/2)}
+  +\frac{2\sqrt6}{3}\operatorname{Im}_t F_t^{(3/2)},
+ \label{cross:ImtF0}\\
+ \operatorname{Im}_t F^{(1)}
+ &=-\frac23\operatorname{Im}_t F_t^{(1/2)}
+  +\frac23\operatorname{Im}_t F_t^{(3/2)},
+ \label{cross:ImtF1}\\
+ \operatorname{Im}_t G^{(0)}
+ &=\frac{\sqrt6}{3}\operatorname{Im}_t G_t^{(1/2)}
+  +\frac{2\sqrt6}{3}\operatorname{Im}_t G_t^{(3/2)},
+ \label{cross:ImtG0}\\
+ \operatorname{Im}_t G^{(1)}
+ &=-\frac23\operatorname{Im}_t G_t^{(1/2)}
+  +\frac23\operatorname{Im}_t G_t^{(3/2)}.
+ \label{cross:ImtG1}
+\end{align}
+For the $u$ cut they are
+\begin{align}
+ \operatorname{Im}_u F^{(0)}
+ &=\frac{\sqrt6}{3}\operatorname{Im}_u F_u^{(1/2)}
+  +\frac{2\sqrt6}{3}\operatorname{Im}_u F_u^{(3/2)},
+ \label{cross:ImuF0}\\
+ \operatorname{Im}_u F^{(1)}
+ &=\frac23\operatorname{Im}_u F_u^{(1/2)}
+  -\frac23\operatorname{Im}_u F_u^{(3/2)},
+ \label{cross:ImuF1}\\
+ \operatorname{Im}_u G^{(0)}
+ &=\frac{\sqrt6}{3}\operatorname{Im}_u G_u^{(1/2)}
+  +\frac{2\sqrt6}{3}\operatorname{Im}_u G_u^{(3/2)},
+ \label{cross:ImuG0}\\
+ \operatorname{Im}_u G^{(1)}
+ &=\frac23\operatorname{Im}_u G_u^{(1/2)}
+  -\frac23\operatorname{Im}_u G_u^{(3/2)}.
+ \label{cross:ImuG1}
+\end{align}
+Equations \eqref{pw:ImFs0}--\eqref{pw:ImGs1},
+\eqref{pw:ImFt}--\eqref{pw:ImGt}, and
+\eqref{pw:ImFu}--\eqref{pw:ImGu}, together with these eight numerical
+recoupling equations, supply every imaginary part required by the three
+fixed-variable Cauchy relations. They have been derived before assigning
+any single-variable dispersive function or subtraction polynomial.

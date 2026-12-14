@@ -1,0 +1,2632 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath, amssymb, amsfonts}
+\numberwithin{equation}{subsection}
+\usepackage{braket}
+\usepackage{graphicx}
+\usepackage{geometry}
+\geometry{margin=1in}
+
+\title{$D_1 \to D \pi \pi$}
+\author{}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\section{Lorentz Decomposition and Form Factors}
+
+For the three-body decay $D_1(k) \to D(p_D) \pi(p_1) \pi(p_2)$, the initial state is an axial-vector meson ($1^+$) and the final state consists of three pseudoscalars ($0^-$). The hadronic matrix element $\mathcal{M}$ is parameterized by two independent invariant scalar form factors, $\mathcal{F}_A$ and $\mathcal{F}_B$, contracted with the $D_1$ polarization vector $\epsilon_\mu(k)$:
+
+\begin{align}
+\mathcal{M} &= \frac{1}{M_{D_1}} \epsilon_\mu(k) \left[P^\mu \mathcal{F}_A(s,t,u) + Q^\mu \mathcal{F}_B(s,t,u) \right]
+\end{align}
+Some kinematical variables are defined as:
+\begin{align}
+s &= (p_1 + p_2)^2 \nonumber \\
+t &= (p_D + p_1)^2 \nonumber \\
+u &= (p_D + p_2)^2 \nonumber \\
+P &= (p_1 + p_2)   \nonumber \\
+Q &= (p_1 - p_2)
+\end{align}
+
+Bose statistics require the total transition amplitude to be symmetric under the simultaneous exchange of the spatial momenta and isospin states of the two identical pions. For a definite $\pi\pi$ isospin state $I$, the exchange $p_1 \leftrightarrow p_2$ (which implies $t \leftrightarrow u$) yields:
+
+\begin{align}
+\mathcal{M}^{(I)}(p_1, p_2) &= (-1)^I \mathcal{M}^{(I)}(p_2, p_1)
+\end{align}
+
+This imposes specific constraints on the scalar form factors:
+
+\begin{align}
+\mathcal{F}_A^{(I)}(s, t, u) &= (-1)^I \mathcal{F}_A^{(I)}(s, u, t) \nonumber \\
+\mathcal{F}_B^{(I)}(s, t, u) &= (-1)^{I+1} \mathcal{F}_B^{(I)}(s, u, t)
+\end{align}
+
+\begin{itemize}
+    \item \textbf{Even Isospin ($I=0$):} $\mathcal{F}_A^{(0)}$ is symmetric in $t \leftrightarrow u$ (even partial waves), while $\mathcal{F}_B^{(0)}$ is antisymmetric.
+    \item \textbf{Odd Isospin ($I=1$):} $\mathcal{F}_A^{(1)}$ is antisymmetric (odd partial waves), while $\mathcal{F}_B^{(1)}$ is symmetric.
+\end{itemize}
+
+\section{Isospin Decomposition}
+
+The transition amplitudes for the six physical processes are defined as:
+
+\begin{align}
+\mathcal{M}_{+-}^0 &= \braket{\pi^+(p_1) \pi^-(p_2) D^0(p_3) | T | D_1^0} \nonumber \\
+\mathcal{M}_{00}^0 &= \braket{\pi^0(p_1) \pi^0(p_2) D^0(p_3) | T | D_1^0} \nonumber \\
+\mathcal{M}_{-0}^+ &= \braket{\pi^-(p_1) \pi^0(p_2) D^+(p_3) | T | D_1^0} \nonumber \\
+\mathcal{M}_{+-}^+ &= \braket{\pi^+(p_1) \pi^-(p_2) D^+(p_3) | T | D_1^+} \nonumber \\
+\mathcal{M}_{00}^+ &= \braket{\pi^0(p_1) \pi^0(p_2) D^+(p_3) | T | D_1^+} \nonumber \\
+\mathcal{M}_{+0}^0 &= \braket{\pi^+(p_1) \pi^0(p_2) D^0(p_3) | T | D_1^+}
+\end{align}
+
+\subsection{$s$-Channel ($D_1 \bar{D} \to \pi\pi$)}
+Constructing the $s$-channel process $D_1(k) + \bar{D}(-p_3) \to \pi(p_1) + \pi(p_2)$ using the Condon-Shortley phase convention(extra minus sign for $D^-$ and $\pi^+$):
+\begin{align}
+\ket{D_1^+, \bar{D}^0} &\equiv \ket{\frac{1}{2}, \frac{1}{2} ; \frac{1}{2}, \frac{1}{2}} = \ket{1, 1} \nonumber \\
+\ket{D_1^0, \bar{D}^0} &\equiv \ket{\frac{1}{2}, -\frac{1}{2} ; \frac{1}{2}, \frac{1}{2}} = \frac{1}{\sqrt{2}}\ket{1, 0} - \frac{1}{\sqrt{2}}\ket{0, 0} \nonumber \\
+\ket{D_1^+, D^-} &\equiv -\ket{\frac{1}{2}, \frac{1}{2} ; \frac{1}{2}, -\frac{1}{2}} = -\frac{1}{\sqrt{2}}\ket{1, 0} - \frac{1}{\sqrt{2}}\ket{0, 0} \nonumber \\
+\ket{D_1^0, D^-} &\equiv -\ket{\frac{1}{2}, -\frac{1}{2} ; \frac{1}{2}, -\frac{1}{2}} = -\ket{1, -1}
+\end{align}
+and,
+\begin{align}
+\ket{\pi^+, \pi^-} &\equiv -\ket{1, 1 ; 1, -1} = -\frac{1}{\sqrt{6}}\ket{2, 0} - \frac{1}{\sqrt{2}}\ket{1, 0} - \frac{1}{\sqrt{3}}\ket{0, 0} \nonumber \\
+\ket{\pi^0, \pi^0} &\equiv \ket{1, 0 ; 1, 0} = \sqrt{\frac{2}{3}}\ket{2, 0} - \frac{1}{\sqrt{3}}\ket{0, 0} \nonumber \\
+\ket{\pi^-, \pi^0} &\equiv \ket{1, -1 ; 1, 0} = \frac{1}{\sqrt{2}}\ket{2, -1} - \frac{1}{\sqrt{2}}\ket{1, -1} \nonumber \\
+\ket{\pi^+, \pi^0} &\equiv -\ket{1, 1 ; 1, 0} = -\frac{1}{\sqrt{2}}\ket{2, 1} - \frac{1}{\sqrt{2}}\ket{1, 1}
+\end{align}
+\textbf{Assembled s-Channel Amplitudes}
+\begin{align}
+\mathcal{M}_{D_1^0 \bar{D}^0 \to \pi^+ \pi^-} &= \frac{1}{\sqrt{6}} \mathcal{A}_s^{(0)} - \frac{1}{2} \mathcal{A}_s^{(1)} \nonumber \\
+\mathcal{M}_{D_1^0 \bar{D}^0 \to \pi^0 \pi^0} &= \frac{1}{\sqrt{6}} \mathcal{A}_s^{(0)} \nonumber \\
+\mathcal{M}_{D_1^0 D^- \to \pi^- \pi^0} &= \frac{1}{\sqrt{2}} \mathcal{A}_s^{(1)} \nonumber \\
+\mathcal{M}_{D_1^+ D^- \to \pi^+ \pi^-} &= \frac{1}{\sqrt{6}} \mathcal{A}_s^{(0)} + \frac{1}{2} \mathcal{A}_s^{(1)} \nonumber \\
+\mathcal{M}_{D_1^+ D^- \to \pi^0 \pi^0} &= \frac{1}{\sqrt{6}} \mathcal{A}_s^{(0)} \nonumber \\
+\mathcal{M}_{D_1^+ \bar{D}^0 \to \pi^+ \pi^0} &= -\frac{1}{\sqrt{2}} \mathcal{A}_s^{(1)}
+\end{align}
+
+\subsection{$t$-Channel}
+For the process $D_1 + \bar{\pi}_2 \to D + \pi_1$:\\
+\textbf{Assembled t-Channel Amplitudes}
+\begin{align}
+\mathcal{M}_{D_1^0 \pi^+ \to D^0 \pi^+} &= \frac{2}{3} \mathcal{A}_t^{(\frac{1}{2})} + \frac{1}{3} \mathcal{A}_t^{(\frac{3}{2})} \nonumber \\
+\mathcal{M}_{D_1^0 \pi^0 \to D^0 \pi^0} &= \frac{1}{3} \mathcal{A}_t^{(\frac{1}{2})} + \frac{2}{3} \mathcal{A}_t^{(\frac{3}{2})} \nonumber \\
+\mathcal{M}_{D_1^0 \pi^0 \to D^+ \pi^-} &= -\frac{\sqrt{2}}{3} \mathcal{A}_t^{(\frac{1}{2})} + \frac{\sqrt{2}}{3} \mathcal{A}_t^{(\frac{3}{2})} \nonumber \\
+\mathcal{M}_{D_1^+ \pi^+ \to D^+ \pi^+} &= \mathcal{A}_t^{(\frac{3}{2})} \nonumber \\
+\mathcal{M}_{D_1^+ \pi^0 \to D^+ \pi^0} &= \frac{1}{3} \mathcal{A}_t^{(\frac{1}{2})} + \frac{2}{3} \mathcal{A}_t^{(\frac{3}{2})} \nonumber \\
+\mathcal{M}_{D_1^+ \pi^0 \to D^0 \pi^+} &= \frac{\sqrt{2}}{3} \mathcal{A}_t^{(\frac{1}{2})} - \frac{\sqrt{2}}{3} \mathcal{A}_t^{(\frac{3}{2})}
+\end{align}
+
+\subsection{$u$-Channel}
+\begin{align}
+\mathcal{M}_{D_1^0 \pi^- \to D^0 \pi^-}(u) &= \mathcal{A}_u^{(\frac{3}{2})} \nonumber \\
+\mathcal{M}_{D_1^0 \pi^0 \to D^0 \pi^0}(u) &= \frac{1}{3} \mathcal{A}_u^{(\frac{1}{2})} + \frac{2}{3} \mathcal{A}_u^{(\frac{3}{2})} \nonumber \\
+\mathcal{M}_{D_1^0 \pi^+ \to D^+ \pi^0}(u) &= \frac{\sqrt{2}}{3} \mathcal{A}_u^{(\frac{1}{2})} - \frac{\sqrt{2}}{3} \mathcal{A}_u^{(\frac{3}{2})} \nonumber \\
+\mathcal{M}_{D_1^+ \pi^- \to D^+ \pi^-}(u) &= \frac{2}{3} \mathcal{A}_u^{(\frac{1}{2})} + \frac{1}{3} \mathcal{A}_u^{(\frac{3}{2})} \nonumber \\
+\mathcal{M}_{D_1^+ \pi^0 \to D^+ \pi^0}(u) &= \frac{1}{3} \mathcal{A}_u^{(\frac{1}{2})} + \frac{2}{3} \mathcal{A}_u^{(\frac{3}{2})} \nonumber \\
+\mathcal{M}_{D_1^+ \pi^- \to D^0 \pi^0}(u) &= -\frac{\sqrt{2}}{3} \mathcal{A}_u^{(\frac{1}{2})} + \frac{\sqrt{2}}{3} \mathcal{A}_u^{(\frac{3}{2})}
+\end{align}
+
+\section{Kinematics}
+Three invariant variables satisfy:
+\begin{align}
+s + t + u &= M_{D_1}^2 + M_D^2 + 2m_\pi^2 \equiv \Sigma_0
+\end{align}
+The physical decay region for the $s$-channel invariant mass $s = (p_1 + p_2)^2$ is constrained by the threshold of creating two pions and the upper limit where the final state $D$ meson is at rest relative to the $D_1$ meson:
+\begin{align}
+4m_\pi^2 &\leq s \leq (M_{D_1} - M_D)^2
+\end{align}
+To determine the boundaries of the Dalitz plot $t(s)$ at a fixed $s$, we analyze the momenta in the $s$-channel center-of-mass frame ($\vec{p}_1 + \vec{p}_2 = 0$). The magnitudes of the spatial three-momenta for the $D$ meson and the pions are given in terms of the K\"all\'en triangle function $\lambda(x, y, z) = x^2 + y^2 + z^2 - 2xy - 2yz - 2zx$:
+\begin{align}
+|\vec{p}_D| &= \frac{\lambda^{\frac{1}{2}}(s, M_{D_1}^2, M_D^2)}{2\sqrt{s}} \equiv X \nonumber \\
+|\vec{p}_1| &= \frac{\lambda^{\frac{1}{2}}(s, m_\pi^2, m_\pi^2)}{2\sqrt{s}} = \frac{\sqrt{s(s - 4m_\pi^2)}}{2\sqrt{s}} \equiv \frac{\sqrt{s}}{2}\sigma_\pi
+\end{align}
+where we have adopted the standard compact variables $X$ and $\sigma_\pi$.
+
+By expressing $t = (p_D + p_1)^2$ via the energies and momenta in the center-of-mass frame, we deduce the kinematic formula relating $t$ and the scattering angle $\theta_s$ (the angle between $\vec{p}_D$ and $\vec{p}_1$):
+\begin{align}
+t(s, \cos\theta_s) &= \frac{1}{2}(\Sigma_0 - s) - \frac{\lambda^{\frac{1}{2}}(s, M_{D_1}^2, M_D^2) \lambda^{\frac{1}{2}}(s, m_\pi^2, m_\pi^2)}{2s} \cos\theta_s
+\end{align}
+The absolute boundaries $t_{max}(s)$ and $t_{min}(s)$ are thus elegantly realized at $\cos\theta_s = \mp 1$:
+\begin{align}
+t_{\pm}(s) &= \frac{1}{2}(\Sigma_0 - s) \pm \frac{1}{2s}\lambda^{\frac{1}{2}}(s, M_{D_1}^2, M_D^2) \lambda^{\frac{1}{2}}(s, m_\pi^2, m_\pi^2)
+\end{align}
+
+For the $s$-channel ($D_1 \bar{D} \to \pi\pi$), using the definitions of $X$ and $\sigma_\pi$, the geometric derivation gives:
+\begin{align}
+z_s &= \frac{u - t}{\frac{1}{s}\lambda^{\frac{1}{2}}(s, M_{D_1}^2, M_D^2) \lambda^{\frac{1}{2}}(s, m_\pi^2, m_\pi^2)} = \frac{u - t}{2 X \sqrt{s}\sigma_\pi}
+\end{align}
+Following the identical procedure for the crossed $t$-channel ($D_1 \bar{\pi}_2 \to D \pi_1$), the center-of-mass $z_t$ tracks the momentum transfer:
+\begin{align}
+z_t &= \frac{s - u + \frac{1}{t}(M_{D_1}^2 - m_\pi^2)(M_D^2 - m_\pi^2)}{\frac{1}{t}\lambda^{\frac{1}{2}}(t, M_{D_1}^2, m_\pi^2) \lambda^{\frac{1}{2}}(t, M_D^2, m_\pi^2)}
+\end{align}
+Correspondingly, the $u$-channel angle is expressed as:
+\begin{align}
+z_u &= \frac{s - t + \frac{1}{u}(M_{D_1}^2 - m_\pi^2)(M_D^2 - m_\pi^2)}{\frac{1}{u}\lambda^{\frac{1}{2}}(u, M_{D_1}^2, m_\pi^2) \lambda^{\frac{1}{2}}(u, M_D^2, m_\pi^2)}
+\end{align}
+
+\section{Helicity Formalism and Partial-Wave Expansion}
+
+\subsection{$s$-channel}
+In earlier formulations, Lorentz invariants $\mathcal{F}_A$ and $\mathcal{F}_B$ inherently mixed spatial geometry with dynamics. Following the helicity formalism, we project the amplitude directly onto Wigner $D$-matrices to isolate definite angular momentum states.
+
+We evaluate the hadronic matrix element $\mathcal{M}$ in the $s$-channel ($\pi\pi$) center-of-mass frame. The total momentum of the two pions is purely time-like: $P^\mu = (p_1 + p_2)^\mu = (\sqrt{s}, 0, 0, 0)$. The $D_1$ meson possesses momentum $\vec{k} = \vec{p}_D$. We align the quantization $z$-axis with $\vec{k}$.
+Since all final-state particles ($D, \pi, \pi$) are spin-$0$ pseudoscalars, their individual helicities are zero. The only non-trivial helicity in the system resides in the initial state vector $D_1$, which carries helicity $\lambda \in \{0, \pm 1\}$.
+Using the Jacob-Wick reduction, the total transition amplitude $\mathcal{H}_\lambda$ can be expanded in terms of the total dipion angular momentum $J$ using the Wigner $d$-functions $d^J_{\lambda, 0}(\theta_s)$, where $\theta_s$ is the scattering angle of the pion relative to the $D_1$ axis:
+\begin{align}
+\mathcal{H}_\lambda(s, \theta_s, \phi_s) &= \sum_{J\geqslant \left| \lambda \right|} (2J+1) \mathcal{H}_{J,\lambda}(s) e^{i \lambda \phi_s} d^J_{\lambda, 0}(\theta_s)
+\end{align}
+We write down the explicit form of helicity amplitudes $\mathcal{H}_\lambda$ in the $s$-channel CM frame. Starting from the Lorentz decomposition
+\begin{equation}
+\mathcal{M} = \frac{1}{M_{D_1}}\epsilon_{\mu}(k)\left[P^{\mu} \mathcal{F}_A(s,t,u)+Q^{\mu} \mathcal{F}_B(s,t,u)\right], \nonumber
+\end{equation}
+with
+\begin{equation}
+P^\mu = p_1^\mu+p_2^\mu,
+\qquad
+Q^\mu = p_1^\mu-p_2^\mu,\nonumber
+\end{equation}
+we now define the helicity amplitudes in the $s$-channel CM frame for the crossed $s$-channel process
+\begin{equation}
+D_1(k)+\bar D(\bar p)\to \pi(p_1)+\pi(p_2).\nonumber
+\end{equation}
+We choose the $z$-axis along the three-momentum of the incoming $D_1$, and the scattering plane to be the $x$-$z$ plane. The momenta are then parametrized as
+\begin{equation}
+k^\mu = \left(E_{D_1},\,0,\,0,\,X\right),
+\qquad
+\bar p^\mu = \left(E_D,\,0,\,0,\,-X\right),\nonumber
+\end{equation}
+where
+\begin{equation}
+E_{D_1} = \frac{s+M_{D_1}^2-M_D^2}{2\sqrt{s}}, \qquad E_D = \frac{s+M_D^2-M_{D_1}^2}{2\sqrt{s}},
+\end{equation}
+and
+\begin{equation}
+X =\frac{\lambda^{1/2}(s,M_{D_1}^2,M_D^2)}{2\sqrt{s}}.\nonumber
+\end{equation}
+For the final-state pions, we take
+\begin{equation}
+p_1^\mu = \left(\frac{\sqrt{s}}{2},\,q\sin\theta_s,\,0,\,q\cos\theta_s\right),
+\qquad p_2^\mu = \left(\frac{\sqrt{s}}{2},\,-q\sin\theta_s,\,0,\,-q\cos\theta_s\right),
+\end{equation}
+with
+\begin{equation}
+q = \frac{\lambda^{1/2}(s,m_\pi^2,m_\pi^2)}{2\sqrt{s}} = \frac{\sqrt{s}}{2}\,\sigma_\pi(s). \nonumber
+\end{equation}
+Therefore,
+\begin{equation}
+P^\mu = p_1^\mu+p_2^\mu = \left(\sqrt{s},\,0,\,0,\,0\right),
+\end{equation}
+and
+\begin{equation}
+Q^\mu = p_1^\mu-p_2^\mu = \left(0,\,2q\sin\theta_s,\,0,\,2q\cos\theta_s\right).
+\end{equation}
+For the polarization vector, we work with the metric
+\begin{equation}
+g^{\mu\nu}=\mathrm{diag}(1,-1,-1,-1).
+\end{equation}
+For a massive spin-1 particle moving along the $+z$ direction, a convenient helicity basis is
+\begin{align}
+\epsilon^\mu(+) &=\frac{1}{\sqrt{2}}(0,\,-1,\,-i,\,0)\nonumber\\
+\epsilon^\mu(-) &=\frac{1}{\sqrt{2}}(0,\,+1,\,-i,\,0)\nonumber\\
+\epsilon^\mu(0) &=\frac{1}{M_{D_1}}\left(X,\,0,\,0,\,E_{D_1}\right).
+\end{align}
+They satisfy
+\begin{equation}
+k_\mu \epsilon^\mu(\lambda)=0,
+\qquad
+\epsilon^*_\mu(\lambda)\epsilon^\mu(\lambda')=-\delta_{\lambda\lambda'}.
+\end{equation}
+Lowering the Lorentz index with the metric gives
+\begin{align}
+\epsilon_\mu(+) &=\frac{1}{\sqrt{2}}(0,\,1,\,i,\,0)\nonumber\\
+\epsilon_\mu(-) &=\frac{1}{\sqrt{2}}(0,\,-1,\,i,\,0)\nonumber\\
+\epsilon_\mu(0) &=\frac{1}{M_{D_1}}\left(X,\,0,\,0,\,-E_{D_1}\right).
+\end{align}
+The $s$-channel helicity amplitudes are defined by
+\begin{equation}
+H_\lambda^{(I)}(s,\theta_s) =\frac{1}{M_{D_1}}\,\epsilon_\mu(\lambda)\left[
+P^\mu \mathcal{F}_A^{(I)}(s,t,u)+Q^\mu \mathcal{F}_B^{(I)}(s,t,u)\right],\qquad\lambda=0,\pm1.
+\end{equation}
+Using
+\begin{align}
+\epsilon_\mu(0)P^\mu &=\frac{1}{M_{D_1}}\left(X,\,0,\,0,\,-E_{D_1}\right)
+\cdot\left(\sqrt{s},\,0,\,0,\,0\right)=\frac{X\sqrt{s}}{M_{D_1}} \nonumber\\
+\epsilon_\mu(0)Q^\mu &=\frac{1}{M_{D_1}}\left(X,\,0,\,0,\,-E_{D_1}\right)\cdot\left(
+0,\,2q\sin\theta_s,\,0,\,2q\cos\theta_s\right)=-\frac{2E_{D_1}q\cos\theta_s}{M_{D_1}},
+\end{align}
+we obtain
+\begin{equation}
+H_0^{(I)}(s,\theta_s)
+=
+\frac{X\sqrt{s}}{M_{D_1}^2}\,\mathcal{F}_A^{(I)}(s,t,u)
+-
+\frac{2E_{D_1}q\cos\theta_s}{M_{D_1}^2}\,\mathcal{F}_B^{(I)}(s,t,u).
+\end{equation}
+Using
+\begin{equation}
+2q=\sqrt{s}\,\sigma_\pi(s),\nonumber
+\end{equation}
+this may also be written as
+\begin{equation}
+H_0^{(I)}(s,\theta_s) =\frac{\sqrt{s}}{M_{D_1}^2}\left[X\,\mathcal{F}_A^{(I)}(s,t,u)
+-E_{D_1}\sigma_\pi(s)\cos\theta_s\,\mathcal{F}_B^{(I)}(s,t,u)\right].
+\end{equation}
+
+
+For $\mathcal{H}_{\pm1}$, since $P^\mu$ has only a time component,
+\begin{equation}
+\epsilon_\mu(\pm)P^\mu=0.
+\end{equation}
+For the contraction with $Q^\mu$, one finds
+\begin{align}
+\epsilon_\mu(+)Q^\mu &=\frac{1}{\sqrt{2}}(0,\,1,\,i,\,0)\cdot(0,\,2q\sin\theta_s,\,0,\,2q\cos\theta_s)
+= \sqrt{2}\,q\sin\theta_s,\nonumber\\
+\epsilon_\mu(-)Q^\mu &=\frac{1}{\sqrt{2}}(0,\,-1,\,i,\,0)\cdot(0,\,2q\sin\theta_s,\,0,\,2q\cos\theta_s)
+= -\sqrt{2}\,q\sin\theta_s.
+\end{align}
+Hence,
+\begin{align}
+H_+^{(I)}(s,\theta_s) &= \frac{\sqrt{2}\,q\sin\theta_s}{M_{D_1}}\,\mathcal{F}_B^{(I)}(s,t,u),\nonumber\\
+H_-^{(I)}(s,\theta_s) &= -\frac{\sqrt{2}\,q\sin\theta_s}{M_{D_1}}\,\mathcal{F}_B^{(I)}(s,t,u).
+\end{align}
+Equivalently,
+\begin{equation}
+H_\pm^{(I)}(s,\theta_s)
+=
+\pm\frac{\sqrt{s}\,\sigma_\pi(s)}{\sqrt{2}\,M_{D_1}}\,
+\sin\theta_s\,\mathcal{F}_B^{(I)}(s,t,u).
+\end{equation}
+Collecting the results, the $s$-channel helicity amplitudes are
+\begin{align}
+H_0^{(I)}(s,\theta_s) &=\frac{X\sqrt{s}}{M_{D_1}^2}\,\mathcal{F}_A^{(I)}(s,t,u)-
+\frac{2E_{D_1}q\cos\theta_s}{M_{D_1}^2}\,\mathcal{F}_B^{(I)}(s,t,u),\nonumber\\
+H_\pm^{(I)}(s,\theta_s) &=\pm\frac{\sqrt{2}\,q\sin\theta_s}{M_{D_1}}\,\mathcal{F}_B^{(I)}(s,t,u).
+\end{align}
+Since $\mathcal{H}^I_{\pm}$ are linear dependent, it is convenient to define,
+\begin{align}
+    H_\perp^{(I)}(s,z_s)\equiv\frac{H_+^{(I)}(s,z_s)-H_-^{(I)}(s,z_s)}{\sqrt{2}}
+=\frac{\sqrt{s}\,\sigma_\pi(s)}{M_{D_1}}\sqrt{1-z_s^2}\,\mathcal{F}_B^{(I)}(s,t,u),
+\end{align}
+where $z_s\equiv\cos{\theta_s}$.
+For helicity $\lambda=0$, one has $d^J_{00}(\theta_s)=P_J(z_s)$, and therefore
+\begin{equation}
+H_0^{(I)}(s,z_s)=\sum_{J=0}^{\infty}(2J+1)\,h_{J,0}^{(I)}(s)\,P_J(z_s).
+\end{equation}
+The corresponding projection formula is
+\begin{equation}
+h_{J,0}^{(I)}(s)=\frac{1}{2}\int_{-1}^{1} dz_s\,P_J(z_s)\,H_0^{(I)}(s,z_s).
+\end{equation}
+For the transverse amplitude, we do the partial wave expansion as:
+\begin{equation}
+H_\perp^{(I)}(s,z_s)=-\sum_{J=1}^{\infty}(2J+1)\,\sqrt{J(J+1)}\,h_{J,\perp}^{(I)}(s)\,d^J_{10}(\theta_s).
+\end{equation}
+Noting that,
+\begin{align}
+d^J_{10}(\theta_s)=-\frac{\sin\theta_s}{\sqrt{J(J+1)}}\,P_J'(z_s)
+=-\frac{\sqrt{1-z_s^2}}{\sqrt{J(J+1)}}\,P_J'(z_s).
+\end{align}
+Therefore, we can also write the expansion with $P'_J(z_s)$ as:
+\begin{equation}
+H_\perp^{(I)}(s,z_s)=\sqrt{1-z_s^2}\sum_{J=1}^{\infty}(2J+1)\,h_{J,\perp}^{(I)}(s)\,P_J'(z_s).
+\end{equation}
+Using orthogonality relation
+\begin{equation}
+\int_{-1}^{1} dz\,(1-z^2)\,P_J'(z)\,P_{J'}'(z)=\frac{2J(J+1)}{2J+1}\,\delta_{JJ'},
+\end{equation}
+the projection formula becomes
+\begin{equation}
+h_{J,\perp}^{(I)}(s)=\frac{1}{2J(J+1)}\int_{-1}^{1} dz_s\,\sqrt{1-z_s^2}\,P_J'(z_s)\,
+H_\perp^{(I)}(s,z_s),\qquad J\ge 1.
+\end{equation}
+There is a symmetry constrain under the exchange $p_1 \leftrightarrow p_2$, namely
+\begin{equation}
+t \leftrightarrow u,\qquad z_s \to -z_s.
+\end{equation}
+From the symmetry properties mentioned earlier
+\begin{equation}
+\mathcal{F}_A^{(I)}(s,t,u)=(-1)^I \mathcal{F}_A^{(I)}(s,u,t),
+\qquad
+\mathcal{F}_B^{(I)}(s,t,u)=(-1)^{I+1} \mathcal{F}_B^{(I)}(s,u,t),
+\end{equation}
+it follows that
+\begin{equation}
+H_0^{(0)}(s,-z_s)=+H_0^{(0)}(s,z_s),
+\qquad
+H_\perp^{(0)}(s,-z_s)=-H_\perp^{(0)}(s,z_s),
+\end{equation}
+and
+\begin{equation}
+H_0^{(1)}(s,-z_s)=-H_0^{(1)}(s,z_s),
+\qquad
+H_\perp^{(1)}(s,-z_s)=+H_\perp^{(1)}(s,z_s).
+\end{equation}
+Therefore the partial waves satisfy the selection rules
+\begin{equation}
+h_{J,0}^{(0)}(s)=h_{J,\perp}^{(0)}(s)=0
+\qquad \text{for odd } J,
+\end{equation}
+and
+\begin{equation}
+h_{J,0}^{(1)}(s)=h_{J,\perp}^{(1)}(s)=0
+\qquad \text{for even } J.
+\end{equation}
+Equivalently, only partial waves with
+\begin{equation}
+I+J \;\; \text{even}
+\end{equation}
+survive, as required by Bose symmetry in the $\pi\pi$ system.
+
+\subsubsection{Stripping off Kinematical Singularities}
+Recalling that we have helicity amplitudes
+\begin{align}
+H_0^{(I)}(s,z_s) &=\frac{\sqrt{s}}{M_{D_1}^2}\left[X(s)\,\mathcal{F}_A^{(I)}(s,t,u)
+-E_{D_1}(s)\,\sigma_\pi(s)\,z_s\,\mathcal{F}_B^{(I)}(s,t,u)\right],\nonumber\\
+H_\perp^{(I)}(s,z_s) &=\frac{\sqrt{s}\,\sigma_\pi(s)}{M_{D_1}}\sqrt{1-z_s^2}\,\mathcal{F}_B^{(I)}(s,t,u)
+\end{align}
+and some shorthands
+\begin{align}
+z_s &\equiv \cos\theta_s=\frac{u-t}{4X(s)q(s)}\nonumber\\
+X(s)&=\frac{\lambda^{1/2}(s,M_{D_1}^2,M_D^2)}{2\sqrt{s}}\nonumber\\
+q(s)&=\frac{\lambda^{1/2}(s,m_\pi^2,m_\pi^2)}{2\sqrt{s}}\nonumber\\
+\sigma_\pi(s)&=\frac{2q(s)}{\sqrt{s}}\nonumber\\
+E_{D_1}(s)&=\frac{s+M_{D_1}^2-M_D^2}{2\sqrt{s}},
+\end{align}
+these factors are purely kinematical, bringing Non-dynamical singularities. In order to formulate dispersion relations for quantities with only the
+dynamical singularities, one needs to strip off these factors and define
+reduced helicity partial waves free of kinematical singularities. It is also convenient to introduce a dimensionless quantity,
+\begin{equation}
+    \kappa(s) \equiv \frac{X(s)q(s)}{M^2_{D_1}}.
+\end{equation}
+For the longitudinal helicity amplitude, we do the partial wave expansion as
+\begin{align}
+H_0^{(I)}(s,z_s) = X(s)\sum_{J=0}^{\infty}(2J+1)\kappa(s)^J f_{J,0}^{(I)}(s)P_J(z_s).
+\end{align}
+The prefactor $X(s)$ originates from the helicity basis polarization vector
+$$\epsilon^\mu(0)=\frac{1}{M_{D_1}}(X,0,0,E_{D_1}).$$
+And put $\kappa(s)$ there to cancel the kinematical factors when writing $z_s$ back to Mandelstam variable as
+$$z_s \equiv \frac{u-t}{4X(s)q(s)}.$$
+Using the orthogonal relation of Legendre polynomials, the reduced partial waves are projected as
+\begin{equation}
+    f_{J,0}^{(I)}(s)=
+\frac{1}{2\,X(s)\,\kappa(s)^J}
+\int_{-1}^{1}dz_s P_J(z_s) H_0^{(I)}(s,z_s).
+\end{equation}
+Similarly for the transverse amplitude,
+\begin{equation}
+    H_{\perp}^{(I)}(s, z_s) = \sqrt{1-z_s^2} \sum_{J=1}^{\infty} (2J+1) P'_J(z_s) \kappa(s)^{J-1} f_{J,\perp}^{(I)}(s).
+\end{equation}
+The corresponding projection relation reads
+\begin{equation}
+f_{J,\perp}^{(I)}(s)=
+\frac{1}{2J(J+1)\,\kappa(s)^{J-1}} \int_{-1}^{1}dz_s \sqrt{1-z_s^2} P_J'(z_s) H_\perp^{(I)}(s,z_s).
+\end{equation}
+In the region where $s \geqslant 4M_\pi^2$(below some inelastic thresholds), the reduced partial waves satisfy Waston's theorem,
+\begin{align}
+    f^{(I)}_{J,0}(s) &=\left|f^{(I)}_{J,0}(s)\right|
+    e^{i\delta^I_J}, \nonumber\\
+    f^{(I)}_{J,\perp}(s) &= \left|f^{(I)}_{J,\perp}(s)\right|e^{i\delta^I_J}.
+\end{align}
+
+\subsection{$t$-channel}
+For the crossed $t-$channel process
+$$D_1(k)+\bar{\pi}(\bar{p}_2)\rightarrow \pi(p_1)+D(p_D),\qquad
+\bar{p_2}\equiv-p_2,$$
+so that
+$$t=(k+\bar{p}_2)^2=(p_1+p_D)^2.$$
+In the $t$-channel center-of-mass frame, we also choose the $z$-axis along the three-momentum of the
+incoming $D_1$, and the scattering plane to be the $x$-$z$ plane. We define
+\begin{equation}
+\left|p_t\right| \equiv \frac{\lambda^{1/2}(t,M_{D_1}^2,m_\pi^2)}{2\sqrt{t}},
+\qquad
+\left|q_t\right| \equiv \frac{\lambda^{1/2}(t,M_D^2,m_\pi^2)}{2\sqrt{t}}.
+\end{equation}
+as the magnitudes of initial and final state momenta. The corresponding energies are
+\begin{equation}
+E_{D_1}^{(t)}=\frac{t+M_{D_1}^2-m_\pi^2}{2\sqrt{t}},
+\qquad
+E_{\bar\pi}^{(t)}=\frac{t+m_\pi^2-M_{D_1}^2}{2\sqrt{t}},
+\end{equation}
+\begin{equation}
+E_D^{(t)}=\frac{t+M_D^2-m_\pi^2}{2\sqrt{t}},
+\qquad
+E_\pi^{(t)}=\frac{t+m_\pi^2-M_D^2}{2\sqrt{t}}.
+\end{equation}
+The momenta are parametrized as
+\begin{align}
+k^\mu &=\bigl(E_{D_1}^{(t)},\,0,\,0,\,+p_t\bigr),\nonumber\\
+\bar p_2^\mu &=\bigl(E_{\bar\pi}^{(t)},\,0,\,0,\,-p_t\bigr),\nonumber\\
+p_D^\mu &=\bigl(E_D^{(t)},\,q_t\sin\theta_t,\,0,\,q_t\cos\theta_t\bigr),\nonumber\\
+p_1^\mu &=\bigl(E_\pi^{(t)},\,-q_t\sin\theta_t,\,0,\,-q_t\cos\theta_t\bigr).
+\end{align}
+where we have defined the scattering angel as the angle between $\overrightarrow{p_{D_1}}$ and $\overrightarrow{p_{D}}$. By the way,
+\begin{equation}
+z_t\equiv \cos\theta_t.
+\end{equation}
+Introduce
+\begin{equation}
+\Delta_{D_1\pi}\equiv M_{D_1}^2-m_\pi^2,
+\qquad
+\Delta_{D\pi}\equiv M_D^2-m_\pi^2.
+\end{equation}
+Then
+\begin{equation}
+z_t =\frac{s-u+\dfrac{\Delta_{D_1\pi}\Delta_{D\pi}}{t}}{
+\dfrac{1}{t}\lambda^{1/2}(t,M_{D_1}^2,m_\pi^2)\lambda^{1/2}(t,M_D^2,m_\pi^2)
+}.
+\end{equation}
+Equivalently,
+\begin{equation}
+s(t,z_t) =\frac{1}{2}\left[\Sigma_0-t+\frac{z_t\,\lambda^{1/2}(t,M_{D_1}^2,m_\pi^2)\lambda^{1/2}(t,M_D^2,m_\pi^2)-\Delta_{D_1\pi}\Delta_{D\pi}}{t}
+\right],
+\end{equation}
+\begin{equation}
+u(t,z_t) =\frac{1}{2}\left[\Sigma_0-t-\frac{z_t\,\lambda^{1/2}(t,M_{D_1}^2,m_\pi^2)\lambda^{1/2}(t,M_D^2,m_\pi^2)-\Delta_{D_1\pi}\Delta_{D\pi}
+}{t}
+\right],
+\end{equation}
+with $\Sigma_0\equiv s+t+u$ which we've defined earlier.
+
+The Lorentz decomposition of the decay amplitude reads
+\begin{equation}
+\mathcal M =\frac{1}{M_{D_1}}\epsilon_\mu(k)\left[
+P^\mu \mathcal{F}_A(s,t,u)+Q^\mu \mathcal{F}_B(s,t,u)\right],\nonumber
+\end{equation}
+with
+\begin{equation}
+P^\mu=p_1^\mu+p_2^\mu,
+\qquad
+Q^\mu=p_1^\mu-p_2^\mu.\nonumber
+\end{equation}
+Since in the crossed $t$-channel one has $p_2=-\bar p_2$, these become
+\begin{equation}
+P^\mu=p_1^\mu-\bar p_2^\mu,
+\qquad
+Q^\mu=p_1^\mu+\bar p_2^\mu.
+\end{equation}
+Using the kinematical relations above, one finds
+\begin{align}
+P^\mu &=\left(E_\pi^{(t)}-E_{\bar\pi}^{(t)},
+-q_t\sin\theta_t,0,p_t-q_t z_t\right),\nonumber\\
+Q^\mu&=\left(E_\pi^{(t)}+E_{\bar\pi}^{(t)},-q_t\sin\theta_t,0,
+-p_t-q_t z_t\right).
+\end{align}
+The time components can also be written explicitly as
+\begin{align}
+E_\pi^{(t)}-E_{\bar\pi}^{(t)}
+&=
+\frac{M_{D_1}^2-M_D^2}{2\sqrt{t}},\nonumber\\
+E_\pi^{(t)}+E_{\bar\pi}^{(t)}
+&=
+\frac{2t+2m_\pi^2-M_{D_1}^2-M_D^2}{2\sqrt{t}}.
+\end{align}
+
+\subsubsection{Helicity Amplitudes in $t$-channel}
+For convenience, we also list the definitions of polarization vectors here
+\begin{align}
+\epsilon_\mu(+)&=\frac{1}{\sqrt2}(0,1,i,0),\nonumber\\
+\epsilon_\mu(-)&=\frac{1}{\sqrt2}(0,-1,i,0),\nonumber\\
+\epsilon_\mu(0)&=\frac{1}{M_{D_1}}\left(p_t,0,0,-E_{D_1}^{(t)}\right).
+\end{align}
+For fixed $t$-channel isospin $I_t\in\{\frac{1}{2},\frac{3}{2}\}$, we define
+\begin{equation}
+H_{\lambda,t}^{(I_t)}(t,\theta_t)=
+\frac{1}{M_{D_1}}\epsilon_\mu(\lambda)
+\left[
+P^\mu \mathcal{F}_A^{(I_t)}(s,t,u)+Q^\mu \mathcal{F}_B^{(I_t)}(s,t,u)
+\right],
+\qquad
+\lambda=0,\pm1,
+\end{equation}
+where $s$ and $u$ are understood as the functions $s(t,z_t)$ and $u(t,z_t)$ given above. Then we write down the helicity amplitudes step by step in case anything goes wrong.
+
+For the contractions with the longitudinal polarization vector, one obtains
+\begin{equation}
+\epsilon_\mu(0)P^\mu = \frac{1}{M_{D_1}}\left[
+p_t\left(E_\pi^{(t)}-E_{\bar\pi}^{(t)}\right)
+- E_{D_1}^{(t)}\left(p_t-q_t z_t\right)
+\right]= \frac{-p_t E_D^{(t)}+E_{D_1}^{(t)}q_t z_t}{M_{D_1}},
+\end{equation}
+and
+\begin{equation}
+\epsilon_\mu(0)Q^\mu=\frac{1}{M_{D_1}}
+\left[
+p_t\left(E_\pi^{(t)}+E_{\bar\pi}^{(t)}\right)
++
+E_{D_1}^{(t)}\left(p_t+q_t z_t\right)
+\right].
+\end{equation}
+Hence
+\begin{equation}
+H_{0,t}^{(I_t)}(t,z_t)
+=
+\frac{1}{M_{D_1}^2}
+\left[
+\left(-p_t E_D^{(t)}+E_{D_1}^{(t)}q_t z_t\right)\mathcal{F}_A^{(I_t)}
++
+\left(
+p_t\left(E_\pi^{(t)}+E_{\bar\pi}^{(t)}\right)
++
+E_{D_1}^{(t)}(p_t+q_t z_t)
+\right)\,\mathcal{F}_B^{(I_t)}
+\right].
+\label{eq:t-channel-longitudinal}
+\end{equation}
+Using $E_{\bar\pi}^{(t)}+E_{D_1}^{(t)}=\sqrt{t}$, this may be rewritten as
+\begin{equation}
+H_{0,t}^{(I_t)}(t,z_t)
+=
+\frac{1}{M_{D_1}^2}
+\left[
+\left(-p_t E_D^{(t)}+E_{D_1}^{(t)}q_t z_t\right)\mathcal{F}_A^{(I_t)}
++
+\left(p_t(\sqrt{t}+E_\pi^{(t)})+E_{D_1}^{(t)}q_t z_t\right)\mathcal{F}_B^{(I_t)}
+\right].
+\end{equation}
+For the transverse part,
+\begin{equation}
+\epsilon_\mu(+)P^\mu
+=
+-\frac{q_t\sin\theta_t}{\sqrt2},
+\qquad
+\epsilon_\mu(+)Q^\mu
+=
+-\frac{q_t\sin\theta_t}{\sqrt2},
+\end{equation}
+\begin{equation}
+\epsilon_\mu(-)P^\mu
+=
++\frac{q_t\sin\theta_t}{\sqrt2},
+\qquad
+\epsilon_\mu(-)Q^\mu
+=
++\frac{q_t\sin\theta_t}{\sqrt2}.
+\end{equation}
+Therefore,
+\begin{equation}
+H_{+,t}^{(I_t)}(t,\theta_t)
+=
+-\frac{q_t\sin\theta_t}{\sqrt2\,M_{D_1}}
+\Bigl(\mathcal{F}_A^{(I_t)}+\mathcal{F}_B^{(I_t)}\Bigr),
+\end{equation}
+\begin{equation}
+H_{-,t}^{(I_t)}(t,\theta_t)
+=
++\frac{q_t\sin\theta_t}{\sqrt2\,M_{D_1}}
+\Bigl(\mathcal{F}_A^{(I_t)}+\mathcal{F}_B^{(I_t)}\Bigr).
+\end{equation}
+Define the independent transverse combination
+\begin{equation}
+H_{\perp,t}^{(I_t)}(t,z_t)
+\equiv
+\frac{H_{-,t}^{(I_t)}(t,z_t)-H_{+,t}^{(I_t)}(t,z_t)}{\sqrt2}.
+\end{equation}
+This gives
+\begin{equation}
+H_{\perp,t}^{(I_t)}(t,z_t)
+=
+\frac{q_t\sqrt{1-z_t^2}}{M_{D_1}}
+\Bigl(\mathcal{F}_A^{(I_t)}+\mathcal{F}_B^{(I_t)}\Bigr).
+\end{equation}
+Introduce
+\begin{equation}
+\mathcal{F}_+^{(I_t)} \equiv \mathcal{F}_A^{(I_t)}+\mathcal{F}_B^{(I_t)},
+\qquad
+\mathcal{F}_-^{(I_t)} \equiv \mathcal{F}_A^{(I_t)}-\mathcal{F}_B^{(I_t)}.
+\end{equation}
+Then the transverse amplitude becomes
+\begin{equation}
+H_{\perp,t}^{(I_t)}(t,z_t)
+=
+\frac{q_t\sqrt{1-z_t^2}}{M_{D_1}}\,\mathcal{F}_+^{(I_t)},
+\end{equation}
+and the longitudinal amplitude can be rewritten as
+\begin{equation}
+H_{0,t}^{(I_t)}(t,z_t)
+=
+\frac{1}{M_{D_1}^2}
+\left[
+\bigl(p_t E_\pi^{(t)}+E_{D_1}^{(t)}q_t z_t\bigr)\,\mathcal{F}_+^{(I_t)}
+-
+p_t\sqrt{t}\,\mathcal{F}_-^{(I_t)}
+\right].
+\end{equation}
+\subsubsection{p.w.e in $t$-channel}
+We do the p.w.e as what we did in the $s$-channel since the two particles in the final state are spin-0, too. So we have
+\begin{align}
+H_{0,t}^{(I_t)}(t,z_t)
+&=p_t\sum_{J=0}^{\infty}(2J+1)\kappa_t(t)^J f_{J,0;t}^{(I_t)}(t)P_J(z_t).\nonumber\\
+H_{\perp,t}^{(I_t)}(t,z_t)
+&=
+\sqrt{1-z_t^2}
+\sum_{J=1}^{\infty}(2J+1)\,
+\kappa_t(t)^{J-1}\,
+f_{J,\perp;t}^{(I_t)}(t)\,
+P'_J(z_t),
+\end{align}
+where $\kappa_t(t)\equiv\frac{p_tq_t}{M^2_{D_1}}$.
+The corresponding projection formulas are
+\begin{align}
+f_{J,0;t}^{(I_t)}(t)
+&=
+\frac{1}{2\,p_t\,\kappa_t(t)^J}
+\int_{-1}^{1}dz_t\,
+P_J(z_t)\,H_{0,t}^{(I_t)}(t,z_t).\nonumber\\
+f_{J,\perp;t}^{(I_t)}(t)
+&=
+\frac{1}{2J(J+1)\,\kappa_t(t)^{J-1}}
+\int_{-1}^{1}dz_t\,
+\sqrt{1-z_t^2}\,
+P'_J(z_t)\,
+H_{\perp,t}^{(I_t)}(t,z_t),
+\qquad J\ge 1.
+\end{align}
+From the unitarity relation, we can also arrive
+\begin{align}
+f_{J,0;t}^{(I_t)}(t)
+&=
+\bigl|f_{J,0;t}^{(I_t)}(t)\bigr|\,
+e^{\,i\delta_J^{(I_t)}(t)},\nonumber\\
+f_{J,\perp;t}^{(I_t)}(t)
+&=
+\bigl|f_{J,\perp;t}^{(I_t)}(t)\bigr|\,
+e^{\,i\delta_J^{(I_t)}(t)}.
+\end{align}
+in which $\delta^{(I_t)}_J$ is the elastic $D\pi$ phase shift.
+
+\subsection{$u$-channel}
+The same as in the $t$-channel
+\begin{align}
+H_{0,u}^{(I_u)}(u,z_u)
+&=
+\frac{1}{M_{D_1}^2}
+\left[
+\bigl(p_u E_\pi^{(u)}+E_{D_1}^{(u)}q_u z_u\bigr)\,
+\mathcal{F}_-^{(I_u)}
+-
+p_u\sqrt{u}\,
+\mathcal{F}_+^{(I_u)}
+\right],\nonumber\\
+H_{\perp,u}^{(I_u)}(u,z_u)
+&=
+\frac{q_u\sqrt{1-z_u^2}}{M_{D_1}}\,
+\mathcal{F}_-^{(I_u)}.
+\end{align}
+where
+\begin{equation}
+\mathcal{F}_\pm^{(I_u)}\equiv \mathcal{F}_A^{(I_u)}\pm \mathcal{F}_B^{(I_u)}.
+\end{equation}
+We also introduce a dimensionless quantity
+\begin{equation}
+\kappa_u(u)\equiv \frac{p_u q_u}{M_{D_1}^2}.
+\end{equation}
+Then the reduced partial-wave expansions are
+\begin{align}
+H_{0,u}^{(I_u)}(u,z_u)
+&=
+p_u
+\sum_{J=0}^{\infty}(2J+1)\,
+\kappa_u(u)^J\,
+f_{J,0;u}^{(I_u)}(u)\,
+P_J(z_u),\nonumber\\
+H_{\perp,u}^{(I_u)}(u,z_u)
+&=
+\sqrt{1-z_u^2}
+\sum_{J=1}^{\infty}(2J+1)\,
+\kappa_u(u)^{J-1}\,
+f_{J,\perp;u}^{(I_u)}(u)\,
+P'_J(z_u).
+\end{align}
+Below relevant inelastic thresholds, the reduced $u$-channel partial waves satisfy
+\begin{align}
+f_{J,0;u}^{(I_u)}(u)
+&=
+\left|f_{J,0;u}^{(I_u)}(u)\right|
+e^{\,i\delta_J^{(I_u)}(u)},\nonumber\\
+f_{J,\perp;u}^{(I_u)}(u)
+&=
+\left|f_{J,\perp;u}^{(I_u)}(u)\right|
+e^{\,i\delta_J^{(I_u)}(u)}.
+\end{align}
+
+\subsection{p.w.e of the form factors}
+\textbf{$s$-channel}\\
+First, we express the fixed isospin form factors by helicity amplitudes as:
+\begin{align}
+\mathcal{F} _{A}^{(I)}(s,t,u)&=\frac{M_{D_1}^{2}}{\sqrt{s}\,X(s)}\,H_{0}^{(I)}(s,z_s)+\frac{M_{D_1}E_{D_1}(s)z_s}{\sqrt{s}\,X(s)\sqrt{1-z_{s}^{2}}}\,H_{\bot}^{(I)}(s,z_s)\nonumber\\
+\mathcal{F} _{B}^{(I)}(s,t,u)&=\frac{M_{D_1}}{\sqrt{s}\,\sigma _{\pi}(s)\sqrt{1-z_{s}^{2}}}\,H_{\bot}^{(I)}(s,z_s).
+\end{align}
+This leads us to the p.w.e of the form factors
+\begin{align}
+\mathcal F_A^{(I)}(s,t,u)
+&=
+\frac{M_{D_1}^2}{\sqrt{s}}
+\sum_{J=0}^{\infty}
+(2J+1)\kappa(s)^J
+f^{(I)}_{J,0}(s)P_J(z_s)
+\\
+&\quad
++
+\frac{M_{D_1}E_{D_1}(s)z_s}{\sqrt{s}X(s)}
+\sum_{J=1}^{\infty}
+(2J+1)P'_J(z_s)\kappa(s)^{J-1}
+f^{(I)}_{J,\perp}(s),\nonumber\\
+\mathcal F_B^{(I)}(s,t,u)
+&=
+\frac{M_{D_1}}{\sqrt{s}\sigma_\pi(s)}
+\sum_{J=1}^{\infty}
+(2J+1)P'_J(z_s)\kappa(s)^{J-1}
+f^{(I)}_{J,\perp}(s).
+\end{align}
+\\\textbf{$t$-channel}
+\begin{align}
+\mathcal{F} _{A}^{(I_t)}(s,t,u)&=\frac{M_{D_1}}{2q_t\sqrt{1-z_{t}^{2}}}\left[ 1+\frac{p_tE_{\pi}^{(t)}+E_{D_1}^{(t)}q_tz_t}{p_t\sqrt{t}} \right] H_{\perp ,t}^{(I_t)}(t,z_t)\nonumber\\
+&\quad -\frac{M_{D_1}^{2}}{2p_t\sqrt{t}}H_{0,t}^{(I_t)}(t,z_t),\nonumber\\
+\mathcal{F} _{B}^{(I_t)}(s,t,u)&=\frac{M_{D_1}}{2q_t\sqrt{1-z_{t}^{2}}}\left[ 1-\frac{p_tE_{\pi}^{(t)}+E_{D_1}^{(t)}q_tz_t}{p_t\sqrt{t}} \right] H_{\bot ,t}^{(I_t)}(t,z_t)\nonumber\\
+&\quad +\frac{M_{D_1}^{2}}{2p_t\sqrt{t}}H_{0,t}^{(I_t)}(t,z_t).\nonumber\\
+\end{align}
+Using the p.w.e of helicity amplitudes, we find
+\begin{align}
+\mathcal{F} _{A}^{(I_t)}(s,t,u)&=\frac{M_{D_1}}{2q_t}\left[ 1+\frac{p_tE_{\pi}^{(t)}+E_{D_1}^{(t)}q_tz_t}{p_t\sqrt{t}} \right] \sum_{J=1}^{\infty}{(2J}+1)\kappa _t(t)^{J-1}f_{J,\bot ;t}^{(I_t)}(t)P\prime _J(z_t)\nonumber\\
+&\quad -\frac{M_{D_1}^{2}}{2\sqrt{t}}\sum_{J=0}^{\infty}{(2J}+1)\kappa _t(t)^Jf_{J,0;t}^{(I_t)}(t)P_J(z_t)\nonumber\\
+\mathcal{F} _{B}^{(I_t)}(s,t,u)&=\frac{M_{D_1}}{2q_t}\left[ 1-\frac{p_tE_{\pi}^{(t)}+E_{D_1}^{(t)}q_tz_t}{p_t\sqrt{t}} \right] \sum_{J=1}^{\infty}{(2J}+1)\kappa _t(t)^{J-1}f_{J,\bot ;t}^{(I_t)}(t)P\prime _J(z_t)\nonumber\\
+&\quad +\frac{M_{D_1}^{2}}{2\sqrt{t}}\sum_{J=0}^{\infty}{(2J}+1)\kappa _t(t)^Jf_{J,0;t}^{(I_t)}(t)P_J(z_t).\nonumber\\
+\end{align}
+\\
+\textbf{$u$-channel}
+\begin{align}
+	\mathcal{F} _{A}^{(I_u)}(s,t,u)&=\frac{M_{D_1}}{2q_u}\left[ 1+\frac{p_uE_{\pi}^{(u)}+E_{D_1}^{(u)}q_uz_u}{p_u\sqrt{u}} \right] \sum_{J=1}^{\infty}{(2J}+1)\kappa _u(u)^{J-1}f_{J,\bot ;u}^{(I_u)}(u)P\prime _J(z_u)\nonumber\\
+	&\quad -\frac{M_{D_1}^{2}}{2\sqrt{u}}\sum_{J=0}^{\infty}{(2J}+1)\kappa _u(u)^Jf_{J,0;u}^{(I_u)}(u)P_J(z_u),\nonumber\\
+	\mathcal{F} _{B}^{(I_u)}(s,t,u)&=\frac{M_{D_1}}{2q_u}\left[ \frac{p_uE_{\pi}^{(u)}+E_{D_1}^{(u)}q_uz_u}{p_u\sqrt{u}}-1 \right] \sum_{J=1}^{\infty}{(2J}+1)\kappa _u(u)^{J-1}f_{J,\bot ;u}^{(I_u)}(u)P\prime _J(z_u)\nonumber\\
+	&\quad -\frac{M_{D_1}^{2}}{2\sqrt{u}}\sum_{J=0}^{\infty}{(2J}+1)\kappa _u(u)^Jf_{J,0;u}^{(I_u)}(u)P_J(z_u).\nonumber\\
+\end{align}
+
+
+
+
+
+
+
+
+
+\section{Reconstruction theorem}
+Relate each reduced helicity partial wave with a single-variable amplitude as follows:
+\begin{align}
+f_{J,0}^{(I_s)}(s)
+&=
+M_{J,0}^{(I_s)}(s)
++
+\widehat M_{J,0}^{(I_s)}(s),\nonumber
+\\
+f_{J,\perp}^{(I_s)}(s)
+&=
+M_{J,\perp}^{(I_s)}(s)
++
+\widehat M_{J,\perp}^{(I_s)}(s),\nonumber
+\\
+f_{J,0;t}^{(I_t)}(t)
+&=
+N_{J,0}^{(I_t)}(t)
++
+\widehat N_{J,0}^{(I_t)}(t),\nonumber
+\\
+f_{J,\perp;t}^{(I_t)}(t)
+&=
+N_{J,\perp}^{(I_t)}(t)
++
+\widehat N_{J,\perp}^{(I_t)}(t),\nonumber
+\\
+f_{J,0;u}^{(I_u)}(u)
+&=
+R_{J,0}^{(I_u)}(u)
++
+\widehat R_{J,0}^{(I_u)}(u),\nonumber
+\\
+f_{J,\perp;u}^{(I_u)}(u)
+&=
+R_{J,\perp}^{(I_u)}(u)
++
+\widehat R_{J,\perp}^{(I_u)}(u).
+\end{align}
+Here $M$, $N$, and $R$ denote the single-variable functions carrying the $s$-, $t$-, and $u$-channel right-hand cuts, respectively. The hat function called inhomogeneity can be calculated by projecting the entire form factor into one specific channel.The isospin recoupling coefficients between different channel are denoted by
+\begin{align}
+C_{s\leftarrow t}^{I_s I_t},
+\qquad
+C_{s\leftarrow u}^{I_s I_u},
+\qquad
+C_{t\leftarrow s}^{I_t I_s},
+\qquad
+C_{t\leftarrow u}^{I_t I_u},
+\qquad
+C_{u\leftarrow s}^{I_u I_s},
+\qquad
+C_{u\leftarrow t}^{I_u I_t}.
+\end{align}
+They are purely algebraic coefficients fixed by the isospin phase convention.
+
+\subsection{Crossing matrices}
+Define
+\begin{align}
+    \vec{\mathcal{M}}=\left( \begin{array}{l}
+	\mathcal{M} _{+-}^{0}\\
+	\mathcal{M} _{00}^{0}\\
+	\mathcal{M} _{-0}^{+}\\
+	\mathcal{M} _{+-}^{+}\\
+	\mathcal{M} _{00}^{+}\\
+	\mathcal{M} _{+0}^{0}\\
+\end{array} \right),
+\end{align}
+\begin{align}
+    \vec{\mathcal{A}}_s=\left( \begin{array}{c}
+	\mathcal{A} _{s}^{\left( 0 \right)}\\
+	\mathcal{A} _{s}^{\left( 1 \right)}\\
+\end{array} \right) ,\vec{\mathcal{A}}_t=\left( \begin{array}{c}
+	\mathcal{A} _{t}^{\left( 1/2 \right)}\\
+	\mathcal{A} _{t}^{\left( 3/2 \right)}\\
+\end{array} \right) ,\vec{\mathcal{A}}_u=\left( \begin{array}{c}
+	\mathcal{A} _{u}^{\left( 1/2 \right)}\\
+	\mathcal{A} _{u}^{\left( 3/2 \right)}\\
+\end{array} \right),
+\end{align}
+so that
+\begin{align}
+\vec{\mathcal{M}}=S\vec{\mathcal{A}}_s=T\vec{\mathcal{A}}_t=U\vec{\mathcal{A}}_u,
+\end{align}
+where
+\begin{align}
+S=\left( \begin{matrix}
+	\frac{1}{\sqrt{6}}&		-\frac{1}{2}\\
+	\frac{1}{\sqrt{6}}&		0\\
+	0&		\frac{1}{\sqrt{2}}\\
+	\frac{1}{\sqrt{6}}&		\frac{1}{2}\\
+	\frac{1}{\sqrt{6}}&		0\\
+	0&		-\frac{1}{\sqrt{2}}\\
+\end{matrix} \right) , T=\left( \begin{matrix}
+	\frac{2}{3}&		\frac{1}{3}\\
+	\frac{1}{3}&		\frac{2}{3}\\
+	-\frac{\sqrt{2}}{3}&		\frac{\sqrt{2}}{3}\\
+	0&		1\\
+	\frac{1}{3}&		\frac{2}{3}\\
+	\frac{\sqrt{2}}{3}&		-\frac{\sqrt{2}}{3}\\
+\end{matrix} \right) , U=\left( \begin{matrix}
+	0&		1\\
+	\frac{1}{3}&		\frac{2}{3}\\
+	\frac{\sqrt{2}}{3}&		-\frac{\sqrt{2}}{3}\\
+	\frac{2}{3}&		\frac{1}{3}\\
+	\frac{1}{3}&		\frac{2}{3}\\
+	-\frac{\sqrt{2}}{3}&		\frac{\sqrt{2}}{3}\\
+\end{matrix} \right).
+\end{align}
+By definition,
+\begin{equation}
+    SC_{s\gets t}=T.
+\end{equation}
+Solving this matrix equation gives
+\begin{equation}
+    C_{s\gets t}=\left( \begin{matrix}
+	\frac{\sqrt{6}}{3}&		\frac{2\sqrt{6}}{3}\\
+	-\frac{2}{3}&		\frac{2}{3}\\
+\end{matrix} \right)
+\end{equation}
+With the completely the same strategy, we have
+\begin{align}
+    C_{s\gets t}=\left( \begin{matrix}
+	\frac{\sqrt{6}}{3}&		\frac{2\sqrt{6}}{3}\\
+	-\frac{2}{3}&		\frac{2}{3}\\
+\end{matrix} \right) , C_{s\gets u}=\left( \begin{matrix}
+	\frac{\sqrt{6}}{3}&		\frac{2\sqrt{6}}{3}\\
+	\frac{2}{3}&		-\frac{2}{3}\\
+\end{matrix} \right) ,
+\\
+C_{t\gets s}=\left( \begin{matrix}
+	\frac{\sqrt{6}}{6}&		-1\\
+	\frac{\sqrt{6}}{6}&		\frac{1}{2}\\
+\end{matrix} \right) , C_{t\gets u}=\left( \begin{matrix}
+	-\frac{1}{3}&		\frac{4}{3}\\
+	\frac{2}{3}&		\frac{1}{3}\\
+\end{matrix} \right) ,
+\\
+C_{u\gets s}=\left( \begin{matrix}
+	\frac{\sqrt{6}}{6}&		1\\
+	\frac{\sqrt{6}}{6}&		-\frac{1}{2}\\
+\end{matrix} \right) ,C_{u\gets t}=\left( \begin{matrix}
+	-\frac{1}{3}&		\frac{4}{3}\\
+	\frac{2}{3}&		\frac{1}{3}\\
+\end{matrix} \right) .
+\end{align}
+
+\subsection{$s$-channel hat functions}
+The crossed channel contribution to the $s$-channel fixed-isospin form factors is
+\begin{align}
+\mathcal F_{X,s}^{(I_s),\mathrm{cross}}(s,z_s)
+&=
+\sum_{I_t=\frac12,\frac32}
+C_{s\leftarrow t}^{I_s I_t}
+\mathcal F_{X,t}^{(I_t)}(s,t_s,u_s)
+\nonumber\\
+&
++
+\sum_{I_u=\frac12,\frac32}
+C_{s\leftarrow u}^{I_s I_u}
+\mathcal F_{X,u}^{(I_u)}(s,t_s,u_s),
+\qquad X=A,B .
+\end{align}
+The corresponding $s$-channel helicity amplitudes are
+\begin{align}
+H_{0,s}^{(I_s),\mathrm{cross}}(s,z_s)
+&=
+\frac{\sqrt{s}}{M_{D_1}^2}
+\left[
+X(s)\mathcal F_{A,s}^{(I_s),\mathrm{cross}}(s,z_s)
+-
+E_{D_1}(s)\sigma_\pi(s)z_s
+\mathcal F_{B,s}^{(I_s),\mathrm{cross}}(s,z_s)
+\right],\nonumber
+\\
+H_{\perp,s}^{(I_s),\mathrm{cross}}(s,z_s)
+&=
+\frac{\sqrt{s}\sigma_\pi(s)}{M_{D_1}}
+\sqrt{1-z_s^2}\,
+\mathcal F_{B,s}^{(I_s),\mathrm{cross}}(s,z_s).
+\end{align}
+Applying projection formulae gives
+\begin{align}
+\widehat M_{J,0}^{(I_s)}(s)
+&=
+\frac{1}{2X(s)\kappa(s)^J}
+\int_{-1}^{1}dz_s\,
+P_J(z_s)
+H_{0,s}^{(I_s),\mathrm{cross}}(s,z_s),\nonumber
+\\
+\widehat M_{J,\perp}^{(I_s)}(s)
+&=
+\frac{1}{2J(J+1)\kappa(s)^{J-1}}
+\int_{-1}^{1}dz_s\,
+\sqrt{1-z_s^2}\,
+P'_J(z_s)
+H_{\perp,s}^{(I_s),\mathrm{cross}}(s,z_s).
+\end{align}
+After a truncation up to $P$ wave, only
+\begin{align}
+\widehat M_{0,0}^{(0)}(s),
+\qquad
+\widehat M_{1,0}^{(1)}(s),
+\qquad
+\widehat M_{1,\perp}^{(1)}(s)\nonumber
+\end{align}
+are retained.
+
+\subsection{$t$-channel}
+The same procedure as we did in $s$-channel.
+\begin{align}
+\mathcal F_{X,t}^{(I_t),\mathrm{cross}}(t,z_t)
+&=
+\sum_{I_s=0,1}
+C_{t\leftarrow s}^{I_t I_s}
+\mathcal F_{X,s}^{(I_s)}(s_t,t,u_t)
+\nonumber\\
+&
++
+\sum_{I_u=\frac12,\frac32}
+C_{t\leftarrow u}^{I_t I_u}
+\mathcal F_{X,u}^{(I_u)}(s_t,t,u_t),
+\qquad X=A,B .
+\end{align}
+We define
+\begin{align}
+\mathcal F_{+,t}^{(I_t),\mathrm{cross}}(t,z_t)
+&=
+\mathcal F_{A,t}^{(I_t),\mathrm{cross}}(t,z_t)
++
+\mathcal F_{B,t}^{(I_t),\mathrm{cross}}(t,z_t),\nonumber
+\\
+\mathcal F_{-,t}^{(I_t),\mathrm{cross}}(t,z_t)
+&=
+\mathcal F_{A,t}^{(I_t),\mathrm{cross}}(t,z_t)
+-
+\mathcal F_{B,t}^{(I_t),\mathrm{cross}}(t,z_t).
+\end{align}
+as we did when addressing the helicity amplitudes.
+The crossed \(t\)-channel helicity amplitudes are therefore
+\begin{align}
+H_{0,t}^{(I_t),\mathrm{cross}}(t,z_t)
+&=
+\frac{1}{M_{D_1}^2}
+\left[
+\left(
+p_tE_\pi^{(t)}
++
+E_{D_1}^{(t)}q_tz_t
+\right)
+\mathcal F_{+,t}^{(I_t),\mathrm{cross}}(t,z_t)
+-
+p_t\sqrt{t}\,
+\mathcal F_{-,t}^{(I_t),\mathrm{cross}}(t,z_t)
+\right],\nonumber
+\\
+H_{\perp,t}^{(I_t),\mathrm{cross}}(t,z_t)
+&=
+\frac{q_t\sqrt{1-z_t^2}}{M_{D_1}}\,
+\mathcal F_{+,t}^{(I_t),\mathrm{cross}}(t,z_t).
+\end{align}
+Then the hat functions are obtained by
+\begin{align}
+\widehat N_{J,0}^{(I_t)}(t)
+&=
+\frac{1}{2p_t\kappa_t(t)^J}
+\int_{-1}^{1}dz_t\,
+P_J(z_t)
+H_{0,t}^{(I_t),\mathrm{cross}}(t,z_t),\nonumber
+\\
+\widehat N_{J,\perp}^{(I_t)}(t)
+&=
+\frac{1}{2J(J+1)\kappa_t(t)^{J-1}}
+\int_{-1}^{1}dz_t\,
+\sqrt{1-z_t^2}\,
+P'_J(z_t)
+H_{\perp,t}^{(I_t),\mathrm{cross}}(t,z_t).
+\end{align}
+We keep
+\begin{align}
+\widehat N_{0,0}^{(I_t)}(t),
+\qquad
+\widehat N_{1,0}^{(I_t)}(t),
+\qquad
+\widehat N_{1,\perp}^{(I_t)}(t),
+\qquad
+I_t=\frac12,\frac32.
+\end{align}
+after the truncation.
+
+\subsection{$u$-channel}
+\begin{align}
+\mathcal F_{X,u}^{(I_u),\mathrm{cross}}(u,z_u)
+&=
+\sum_{I_s=0,1}
+C_{u\leftarrow s}^{I_u I_s}
+\mathcal F_{X,s}^{(I_s)}(s_u,t_u,u)
+\nonumber\\
+&
++
+\sum_{I_t=\frac12,\frac32}
+C_{u\leftarrow t}^{I_u I_t}
+\mathcal F_{X,t}^{(I_t)}(s_u,t_u,u),
+\qquad X=A,B .
+\end{align}
+We also define
+\begin{align}
+\mathcal F_{+,u}^{(I_u),\mathrm{cross}}(u,z_u)
+&=
+\mathcal F_{A,u}^{(I_u),\mathrm{cross}}(u,z_u)
++
+\mathcal F_{B,u}^{(I_u),\mathrm{cross}}(u,z_u),\nonumber
+\\
+\mathcal F_{-,u}^{(I_u),\mathrm{cross}}(u,z_u)
+&=
+\mathcal F_{A,u}^{(I_u),\mathrm{cross}}(u,z_u)
+-
+\mathcal F_{B,u}^{(I_u),\mathrm{cross}}(u,z_u).
+\end{align}
+And the crossed helicity amplitudes are
+\begin{align}
+H_{0,u}^{(I_u),\mathrm{cross}}(u,z_u)
+&=
+\frac{1}{M_{D_1}^2}
+\left[
+\left(
+p_uE_\pi^{(u)}
++
+E_{D_1}^{(u)}q_uz_u
+\right)
+\mathcal F_{-,u}^{(I_u),\mathrm{cross}}(u,z_u)
+-
+p_u\sqrt{u}\,
+\mathcal F_{+,u}^{(I_u),\mathrm{cross}}(u,z_u)
+\right],\nonumber
+\\
+H_{\perp,u}^{(I_u),\mathrm{cross}}(u,z_u)
+&=
+\frac{q_u\sqrt{1-z_u^2}}{M_{D_1}}\,
+\mathcal F_{-,u}^{(I_u),\mathrm{cross}}(u,z_u).
+\end{align}
+Thus the hat functions are obtained by
+\begin{align}
+\widehat R_{J,0}^{(I_u)}(u)
+&=
+\frac{1}{2p_u\kappa_u(u)^J}
+\int_{-1}^{1}dz_u\,
+P_J(z_u)
+H_{0,u}^{(I_u),\mathrm{cross}}(u,z_u),\nonumber
+\\
+\widehat R_{J,\perp}^{(I_u)}(u)
+&=
+\frac{1}{2J(J+1)\kappa_u(u)^{J-1}}
+\int_{-1}^{1}dz_u\,
+\sqrt{1-z_u^2}\,
+P'_J(z_u)
+H_{\perp,u}^{(I_u),\mathrm{cross}}(u,z_u).
+\end{align}
+
+\subsection{Unitarity relations of single-variable amplitudes}
+Below the relevant inelastic thresholds, the reduced partial waves obey Watson's theorem. Since the single-variable amplitudes only contain discontinuity from the right-hand cut, therefore
+\begin{align}
+\operatorname{disc}M_{J,\lambda}^{(I_s)}(s)
+&=
+2i
+\left[
+M_{J,\lambda}^{(I_s)}(s)
++
+\widehat M_{J,\lambda}^{(I_s)}(s)
+\right]
+\sin\delta_J^{(I_s)}(s)
+e^{-i\delta_J^{(I_s)}(s)},\nonumber
+\\
+\operatorname{disc}N_{J,\lambda}^{(I_t)}(t)
+&=
+2i
+\left[
+N_{J,\lambda}^{(I_t)}(t)
++
+\widehat N_{J,\lambda}^{(I_t)}(t)
+\right]
+\sin\delta_J^{(I_t)}(t)
+e^{-i\delta_J^{(I_t)}(t)},\nonumber
+\\
+\operatorname{disc}R_{J,\lambda}^{(I_u)}(u)
+&=
+2i
+\left[
+R_{J,\lambda}^{(I_u)}(u)
++
+\widehat R_{J,\lambda}^{(I_u)}(u)
+\right]
+\sin\delta_J^{(I_u)}(u)
+e^{-i\delta_J^{(I_u)}(u)}.
+\end{align}
+The Omn\`es functions are defined as
+\begin{align}
+\Omega_J^{(I_s)}(s)
+&=
+\exp
+\left\{
+\frac{s}{\pi}
+\int_{s_{\mathrm{th}}}^{\infty}
+\frac{ds'}{s'}
+\frac{\delta_J^{(I_s)}(s')}{s'-s-i\epsilon}
+\right\},\nonumber
+\\
+\Omega_J^{(I_t)}(t)
+&=
+\exp
+\left\{
+\frac{t}{\pi}
+\int_{t_{\mathrm{th}}}^{\infty}
+\frac{dt'}{t'}
+\frac{\delta_J^{(I_t)}(t')}{t'-t-i\epsilon}
+\right\},\nonumber
+\\
+\Omega_J^{(I_u)}(u)
+&=
+\exp
+\left\{
+\frac{u}{\pi}
+\int_{u_{\mathrm{th}}}^{\infty}
+\frac{du'}{u'}
+\frac{\delta_J^{(I_u)}(u')}{u'-u-i\epsilon}
+\right\},
+\end{align}
+with thresholds
+\begin{align}
+s_{\mathrm{th}}
+&=
+4m_\pi^2,
+&
+t_{\mathrm{th}}
+&=
+(M_D+m_\pi)^2,
+&
+u_{\mathrm{th}}
+&=
+(M_D+m_\pi)^2.
+\end{align}
+With \(n\) subtractions, the coupled single-variable integral equations are
+\begin{align}
+M_{J,\lambda}^{(I_s)}(s)
+&=
+\Omega_J^{(I_s)}(s)
+\left[
+\mathcal P_{J,\lambda}^{M,I_s}(s)
++
+\frac{s^n}{\pi}
+\int_{s_{\mathrm{th}}}^{\infty}
+\frac{ds'}{s'^n}
+\frac{
+\sin\delta_J^{(I_s)}(s')\,
+\widehat M_{J,\lambda}^{(I_s)}(s')
+}{
+|\Omega_J^{(I_s)}(s')|(s'-s)
+}
+\right],\nonumber
+\\
+N_{J,\lambda}^{(I_t)}(t)
+&=
+\Omega_J^{(I_t)}(t)
+\left[
+\mathcal P_{J,\lambda}^{N,I_t}(t)
++
+\frac{t^n}{\pi}
+\int_{t_{\mathrm{th}}}^{\infty}
+\frac{dt'}{t'^n}
+\frac{
+\sin\delta_J^{(I_t)}(t')\,
+\widehat N_{J,\lambda}^{(I_t)}(t')
+}{
+|\Omega_J^{(I_t)}(t')|(t'-t)
+}
+\right],\nonumber
+\\
+R_{J,\lambda}^{(I_u)}(u)
+&=
+\Omega_J^{(I_u)}(u)
+\left[
+\mathcal P_{J,\lambda}^{R,I_u}(u)
++
+\frac{u^n}{\pi}
+\int_{u_{\mathrm{th}}}^{\infty}
+\frac{du'}{u'^n}
+\frac{
+\sin\delta_J^{(I_u)}(u')\,
+\widehat R_{J,\lambda}^{(I_u)}(u')
+}{
+|\Omega_J^{(I_u)}(u')|(u'-u)
+}
+\right],
+\end{align}
+where the $\mathcal{P}'s$ denote subtraction polynomials.
+
+\section{Reconstruction of Form Factors}
+\subsection{$s$-channel}
+The fully reconstructed fixed-$s$-channel isospin form factors should be written as
+\begin{align}
+    \mathcal{F} _{X}^{\left( I_S \right) ,rec}\left( s,t,u \right) =\mathcal{F} _{X,s}^{\left( I_s \right)}\left[ M \right] +\sum_{I_t}{C_{s\gets t}\mathcal{F} _{X,t}^{\left( I_t \right)}\left[ N \right]}+\sum_{I_u}{C_{s\gets u}\mathcal{F} _{X,u}^{I_u}\left[ R \right]}
+\end{align}
+where $X=A,B$. The single-variable functions $M,N,R$ carry the $s,t,u$-channel right-hand cuts respectively.
+By substituting the partial waves$f_{J,\lambda}^{(I_s)}$ with the single-variable functions, we have 
+\begin{align}
+    \mathcal{F} _{A,s}^{\left( I_s \right)}\left[ M \right] \left( s,t,u \right) &=\frac{M_{D_1}^{2}}{\sqrt{s}}\sum_{J=0}^{\infty}{\left( 2J+1 \right)}\kappa _s\left( s \right) ^JM_{J,0}^{\left( I_s \right)}\left( s \right) P_J\left( z_s \right) \nonumber
+\\
+&+\frac{M_{D_1}E_{D_1}\left( s \right) z_s}{\sqrt{s}X}\sum_{J=1}^{\infty}{\left( 2J+1 \right) \kappa _s\left( s \right) ^{J-1}M_{J,\bot}^{\left( I_s \right)}\left( s \right) P_{J}^{\prime}\left( z_s \right)}\nonumber
+\\
+\mathcal{F} _{B,s}^{\left( I_s \right)}\left[ M \right] \left( s,t,u \right) &=\frac{M_{D_1}}{\sigma _{\pi}\left( s \right) \sqrt{s}}\sum_{J=1}^{\infty}{\left( 2J+1 \right)}\kappa _s\left( s \right) ^{J-1}M_{J,\bot}^{\left( I_s \right)}\left( s \right) P_{J}^{\prime}\left( z_s \right) 
+\end{align}
+\subsection{$t$-channel}
+Define
+\begin{align}
+\alpha _t\left( t,z_t \right) \equiv \frac{p_tE_{\pi}^{\left( t \right)}+E_{D_1}^{\left( t \right)}q_tz_t}{p_t\sqrt{t}}.
+\end{align}
+Then,
+\begin{align}
+\mathcal{F} _{A,t}^{\left( I_t \right)}\left[ N \right] \left( s,t,u \right) &=\frac{M_{D_1}}{2q_t}\left[ 1+\alpha _t \right] \sum_{J=1}^{\infty}{\left( 2J+1 \right) \kappa _t\left( t \right) ^{J-1}N_{J,\bot}^{\left( I_t \right)}\left( t \right) P_{J}^{\prime}\left( z_t \right)}\nonumber
+\\
+&-\frac{M_{D_1}^{2}}{2\sqrt{t}}\sum_{J=0}^{\infty}{\left( 2J+1 \right) \kappa _t\left( t \right) ^JN_{J,0}^{\left( I_t \right)}\left( t \right) P_J\left( z_t \right)},
+\\
+\mathcal{F} _{B,t}^{\left( I_t \right)}\left[ N \right] \left( s,t,u \right) &=\frac{M_{D_1}}{2q_t}\left[ 1-\alpha _t \right] \sum_{J=1}^{\infty}{\left( 2J+1 \right) \kappa _t\left( t \right) ^{J-1}N_{J,\bot}^{\left( I_t \right)}\left( t \right)}P_{J}^{\prime}\left( z_t \right)\nonumber
+\\
+&+\frac{M_{D_1}^{2}}{2\sqrt{t}}\sum_{J=0}^{\infty}{\left( 2J+1 \right) \kappa _t\left( t \right) ^JN_{J,0}^{\left( I_t \right)}\left( t \right) P_J\left( z_t \right)}.
+\end{align}
+
+\subsection{$u$-channel}
+\begin{align}
+\mathcal{F} _{A,u}^{\left( I_u \right)}\left[ R \right] \left( s,t,u \right) &=\frac{M_{D_1}}{2q_u}\left[ 1+\alpha _u \right] \sum_{J=1}^{\infty}{\left( 2J+1 \right) \kappa _u\left( u \right) ^{J-1}R_{J,\bot}^{\left( I_u \right)}\left( u \right)}P_{J}^{\prime}\left( z_u \right)\nonumber 
+\\
+&-\frac{M_{D_1}^{2}}{2\sqrt{u}}\sum_{J=0}^{\infty}{\left( 2J+1 \right) \kappa _u\left( u \right) ^JR_{J,0}^{\left( I_u \right)}\left( u \right) P_J\left( z_u \right)}
+\\
+\mathcal{F} _{B,u}^{\left( I_u \right)}\left[ R \right] \left( s,t,u \right) &=\frac{M_{D_1}}{2q_u}\left[ \alpha _u-1 \right] \sum_{J=1}^{\infty}{\left( 2J+1 \right) \kappa _u\left( u \right) ^{J-1}R_{J,\bot}^{\left( I_u \right)}\left( u \right)}P_{J}^{\prime}\left( z_u \right)\nonumber 
+\\
+&-\frac{M_{D_1}^{2}}{2\sqrt{u}}\sum_{J=0}^{\infty}{\left( 2J+1 \right) \kappa _u\left( u \right) ^JR_{J,0}^{\left( I_u \right)}\left( u \right) P_J\left( z_u \right)}.
+\end{align}
+\subsection{$s$-channel fully reconstructed fixed-isospin form factors}
+Using crossing matrices
+\begin{align}
+    C_{s\gets t}=\left( \begin{matrix}
+	\frac{\sqrt{6}}{3}&		\frac{2\sqrt{6}}{3}\\
+	-\frac{2}{3}&		\frac{2}{3}\\
+\end{matrix} \right) , C_{s\gets u}=\left( \begin{matrix}
+	\frac{\sqrt{6}}{3}&		\frac{2\sqrt{6}}{3}\\
+	\frac{2}{3}&		-\frac{2}{3}\\
+\end{matrix} \right),\nonumber
+\end{align}
+we get the explicit reconstructed $I_s=0$ form factors:
+\begin{align}
+    \mathcal{F} _{X}^{\left( 0 \right) ,rec}&=\mathcal{F} _{X,s}^{\left( 0 \right)}\left[ M \right] +\frac{\sqrt{6}}{3}\mathcal{F} _{X,t}^{\left( 1/2 \right)}\left[ N \right]+\frac{2\sqrt{6}}{3}\mathcal{F} _{X,t}^{\left( 3/2 \right)}\left[ N \right] +\frac{\sqrt{6}}{3}\mathcal{F} _{X,u}^{\left( 1/2 \right)}\left[ R \right] +\frac{2\sqrt{6}}{3}\mathcal{F} _{X,u}^{\left( 3/2 \right)}\left[ R \right],
+\end{align}
+and the $I_s=1$ form factors:
+\begin{align}
+    \mathcal{F} _{X}^{\left( 1 \right) ,rec}=\mathcal{F} _{X,s}^{\left( 1 \right)}\left[ M \right] -\frac{2}{3}\mathcal{F} _{X,t}^{\left( 1/2 \right)}\left[ N \right] +\frac{2}{3}\mathcal{F} _{X,t}^{\left( 3/2 \right)}\left[ N \right] +\frac{2}{3}\mathcal{F} _{X,u}^{\left( 1/2 \right)}\left[ R \right] -\frac{2}{3}\mathcal{F} _{X,u}^{\left( 3/2 \right)}\left[ R \right],
+\end{align}
+where $X=A,B$. Since in the $s$-channel helicity amplitude only $I+J$-even partial waves contribute, so after truncation up to $P$ wave, we have
+\begin{align}
+    \mathcal{F} _{A,s}^{(0),tru}\left[ M \right] &=\frac{M_{D_1}^{2}}{\sqrt{s}} M_{0,0}^{0}\left( s \right)\nonumber\\
+    \mathcal{F} _{A,s}^{(1),tru}\left[ M \right] &=\frac{3M_{D_1}^{2}}{\sqrt{s}}\kappa \left( s \right) z_sM_{1,0}^{1}\left( s \right) +\frac{3M_{D_1}E_{D_1}\left( s \right) z_s}{\sqrt{s}X\left( s \right)}M_{1,\bot}^{1}\left( s \right)
+    \nonumber\\
+    \mathcal{F} _{A,t}^{(\frac{1}{2}),tru}\left[ N \right]
+    &=-\frac{M_{D_1}^{2}}{2\sqrt{t}}N_{0,0}^{\frac{1}{2}}\left( t \right) -\frac{3M_{D_1}^{2}}{2\sqrt{t}}\kappa _t\left( t \right) z_tN_{1,0}^{\frac{1}{2}}\left( t \right) +\frac{3M_{D_1}}{2q_t}\left[ 1+\alpha _t \right] N_{1,\bot}^{\frac{1}{2}}\left( t \right)\nonumber\\
+    \mathcal{F} _{A,t}^{\left( \frac{3}{2} \right) ,tru}\left[ N \right]
+    &=-\frac{M_{D_1}^{2}}{2\sqrt{t}}N_{0,0}^{\frac{3}{2}}\left( t \right) -\frac{3M_{D_1}^{2}}{2\sqrt{t}}\kappa _t\left( t \right) z_tN_{1,0}^{\frac{3}{2}}\left( t \right) +\frac{3M_{D_1}}{2q_t}\left[ 1+\alpha _t \right] N_{1,\bot}^{\frac{3}{2}}\left( t \right)\nonumber\\
+    \mathcal{F} _{A,u}^{\left( \frac{1}{2} \right) ,tru}\left[ R \right]
+    &=-\frac{M_{D_1}^{2}}{2\sqrt{u}}R_{0,0}^{\frac{1}{2}}\left( u \right) -\frac{3M_{D_1}^{2}}{2\sqrt{u}}\kappa _u\left( u \right) z_uR_{1,0}^{\frac{1}{2}}\left( u \right) +\frac{3M_{D_1}}{2q_u}\left[ 1+\alpha _u \right] R_{1,\bot}^{\frac{1}{2}}\left( u \right)\nonumber\\
+    \mathcal{F} _{A,u}^{\left( \frac{3}{2} \right) ,tru}\left[ R \right]
+    &=-\frac{M_{D_1}^{2}}{2\sqrt{u}}R_{0,0}^{\frac{3}{2}}\left( u \right) -\frac{3M_{D_1}^{2}}{2\sqrt{u}}\kappa _u\left( u \right) z_uR_{1,0}^{\frac{3}{2}}\left( u \right) +\frac{3M_{D_1}}{2q_u}\left[ 1+\alpha _u \right] R_{1,\bot}^{\frac{3}{2}}\left( u \right)\nonumber\\
+\end{align}
+and
+\begin{align}
+    \mathcal{F} _{B,s}^{\left( 0 \right) ,tru}\left[ M \right] &=0\nonumber\\
+    \mathcal{F} _{B,s}^{\left( 1 \right) ,tru}\left[ M \right] &=\frac{3M_{D_1}}{\sigma _{\pi}\left( s \right) \sqrt{s}}M_{1,\bot}^{1}\left( s \right)\nonumber
+    \\
+    \mathcal{F} _{B,t}^{\left( \frac{1}{2} \right) ,tru}\left[ N \right] &=\frac{3M_{D_1}}{2q_t}\left[ 1-\alpha _t \right] N_{1,\bot}^{\frac{1}{2}}\left( t \right) +\frac{M_{D_1}^{2}}{2\sqrt{t}}\left( N_{0,0}^{\frac{1}{2}}\left( t \right) +3\kappa _t\left( t \right) z_tN_{1,0}^{\frac{1}{2}}\left( t \right) \right)\nonumber
+    \\
+    \mathcal{F} _{B,t}^{\left( \frac{3}{2} \right) ,tru}\left[ N \right] &=\frac{3M_{D_1}}{2q_t}\left[ 1-\alpha _t \right] N_{1,\bot}^{\frac{3}{2}}\left( t \right) +\frac{M_{D_1}^{2}}{2\sqrt{t}}\left( N_{0,0}^{\frac{3}{2}}\left( t \right) +3\kappa _t\left( t \right) z_tN_{1,0}^{\frac{3}{2}}\left( t \right) \right)\nonumber
+    \\
+    \mathcal{F} _{B,u}^{\left( \frac{1}{2} \right) ,tru}\left[ R \right] &=\frac{3M_{D_1}}{2q_u}\left[ \alpha _u-1 \right] R_{1,\bot}^{\frac{1}{2}}\left( u \right) -\frac{M_{D_1}^{2}}{2\sqrt{u}}\left( R_{0,0}^{\frac{1}{2}}\left( u \right) +3\kappa _u\left( u \right) z_uR_{1,0}^{\frac{1}{2}}\left( u \right) \right)\nonumber
+    \\
+    \mathcal{F} _{B,u}^{\left( \frac{3}{2} \right) ,tru}\left[ R \right] &=\frac{3M_{D_1}}{2q_u}\left[ \alpha _u-1 \right] R_{1,\bot}^{\frac{3}{2}}\left( u \right) -\frac{M_{D_1}^{2}}{2\sqrt{u}}\left( R_{0,0}^{\frac{3}{2}}\left( u \right) +3\kappa _u\left( u \right) z_uR_{1,0}^{\frac{3}{2}}\left( u \right) \right)
+\end{align}
+
+\section{Ambiguity of the Decomposition}
+The retained independent SVFs are the three
+$\pi\pi$ functions and the three $D\pi$ functions in each of the
+$I=1/2$ and $I=3/2$ channels(due to Bose symmetry).
+\subsection{Redefinition of Single-Variable Functions}
+In $s$ channel, define
+\begin{align}
+\mathcal M_0(s)
+&=
+\frac{M_{D_1}^2}{\sqrt{s}}M_{0,0}^{0}(s),
+\nonumber\\
+\widetilde{\mathcal M}_1(s)
+&=
+\frac{3M_{D_1}}{\sigma_\pi(s)\sqrt{s}}M_{1,\perp}^{1}(s),
+\nonumber\\
+\mathcal M_1(s)
+&=
+M_{D_1}^2
+\left[
+\frac{3}{4\sqrt{s}}M_{1,0}^{1}(s)
++
+\frac{s+M_{D_1}^2-M_D^2}
+{\lambda(s,M_{D_1}^2,M_D^2)}
+\widetilde{\mathcal M}_1(s)
+\right].
+\label{eq:poly-basis-s}
+\end{align}
+They reconstruct the direct-channel terms as
+\begin{align}
+\mathcal F_{A,s}^{(0)}&=\mathcal M_0(s),
+&
+\mathcal F_{A,s}^{(1)}&=
+\frac{u-t}{M_{D_1}^2}\mathcal M_1(s),
+&
+\mathcal F_{B,s}^{(1)}&=\widetilde{\mathcal M}_1(s).
+\label{eq:poly-reconstruction-s}
+\end{align}
+
+For a $D\pi$ function $D_{J,\lambda}^{I}(x)$, where $x=t$ or $u$, define
+\begin{align}
+\mathcal D_0^{I}(x)
+&=-\frac{M_{D_1}^2}{2\sqrt{x}}D_{0,0}^{I}(x),
+\nonumber\\
+\widetilde{\mathcal D}_1^{I}(x)
+&=
+\frac{3M_{D_1}^3}{2xq_{D\pi}(x)}D_{1,\perp}^{I}(x),
+\nonumber\\
+\mathcal D_1^{I}(x)
+&=-\frac{3M_{D_1}^4}{8x\sqrt{x}}D_{1,0}^{I}(x)
++\frac{M_{D_1}^2(x+M_{D_1}^2-m_\pi^2)}
+{2\lambda(x,M_{D_1}^2,m_\pi^2)}
+\widetilde{\mathcal D}_1^{I}(x).
+\label{eq:poly-basis-dpi}
+\end{align}
+Introduce the mass combinations
+\begin{align}
+\Delta_{D_1\pi}&=M_{D_1}^2-m_\pi^2,
+&
+\Delta_{D\pi}&=M_D^2-m_\pi^2,
+&
+\Sigma_0&=M_{D_1}^2+M_D^2+2m_\pi^2.
+\end{align}
+The $t$-channel contribution then becomes
+\begin{align}
+\mathcal F_{A,t}^{I}
+&=
+\mathcal D_0^{I}(t)
++\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}
+{M_{D_1}^4}\mathcal D_1^{I}(t)
+-\frac{\Delta_{D\pi}-3t}{2M_{D_1}^2}
+\widetilde{\mathcal D}_1^{I}(t),
+\nonumber\\
+\mathcal F_{B,t}^{I}
+&=
+-\mathcal D_0^{I}(t)
+-\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}
+{M_{D_1}^4}\mathcal D_1^{I}(t)
++\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}
+\widetilde{\mathcal D}_1^{I}(t),
+\label{eq:poly-reconstruction-t}
+\end{align}
+while the $u$-channel contribution is
+\begin{align}
+\mathcal F_{A,u}^{I}
+&=
+\mathcal D_0^{I}(u)
++\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}
+{M_{D_1}^4}\mathcal D_1^{I}(u)
+-\frac{\Delta_{D\pi}-3u}{2M_{D_1}^2}
+\widetilde{\mathcal D}_1^{I}(u),
+\nonumber\\
+\mathcal F_{B,u}^{I}
+&=
+\mathcal D_0^{I}(u)
++\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}
+{M_{D_1}^4}\mathcal D_1^{I}(u)
+-\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}
+\widetilde{\mathcal D}_1^{I}(u).
+\label{eq:poly-reconstruction-u}
+\end{align}
+
+
+The nine retained functions are therefore
+\begin{equation}
+\mathcal M_0,\quad
+\mathcal M_1,\quad
+\widetilde{\mathcal M}_1,\quad
+\mathcal D_0^{1/2},\quad
+\mathcal D_1^{1/2},\quad
+\widetilde{\mathcal D}_1^{1/2},\quad
+\mathcal D_0^{3/2},\quad
+\mathcal D_1^{3/2},\quad
+\widetilde{\mathcal D}_1^{3/2}.
+\end{equation}
+
+\subsubsection{Dispersive representations and subtraction constants of SVFs}
+The following ordinary
+dispersion relations reproduce the twice-subtracted complete form factors(the tedious proof of this representation will be put in appendix A):
+\begin{align}
+\mathcal{M} _0(s)&=m_{0}^{0}+m_{0}^{1}\frac{s}{M_{D_1}^{2}}+\frac{s^2}{\pi}\int_{s_{\mathrm{th}}}^{\infty}{\frac{\mathrm{Im}\mathcal{M} _0(s\prime )}{s\prime ^2(s\prime -s-i0)}\,ds\prime ,}\nonumber\\
+	\mathcal{M} _1(s)&=m_{1}^{0}+\frac{s}{\pi}\int_{s_{\mathrm{th}}}^{\infty}{\frac{\mathrm{Im}\mathcal{M} _1(s\prime )}{s\prime (s\prime -s-i0)}\,ds\prime ,}\nonumber\\
+	\widetilde{\mathcal{M} }_1(s)&=\widetilde{m}_{1}^{0}+\widetilde{m}_{1}^{1}\frac{s}{M_{D_1}^{2}}+\frac{s^2}{\pi}\int_{s_{\mathrm{th}}}^{\infty}{\frac{\mathrm{Im}\widetilde{\mathcal{M} }_1(s\prime)}{s\prime ^2(s\prime -s-i0)}\,ds\prime}\nonumber\\
+	\mathcal{D} _{0}^{1/2}(x)&=d_{0}^{1}\frac{x}{M_{D_1}^{2}}+\frac{x^2}{\pi}\int_{t_{\mathrm{th}}}^{\infty}{\frac{\mathrm{Im}\mathcal{D} _{0}^{1/2}(x\prime )}{x\prime ^2(x\prime -x-i0)}\,dx\prime ,}\nonumber\\
+	\mathcal{D} _{0}^{3/2}(x)&=\frac{x^2}{\pi}\int_{t_{\mathrm{th}}}^{\infty}{\frac{\mathrm{Im}\mathcal{D} _{0}^{3/2}(x\prime )}{x\prime ^2(x\prime -x-i0)}\,dx\prime ,}\nonumber\\
+	\mathcal{D} _{1}^{I}(x)&=\frac{1}{\pi}\int_{t_{\mathrm{th}}}^{\infty}{\frac{\mathrm{Im}\mathcal{D} _{1}^{I}(x\prime )}{x\prime -x-i0}\,dx\prime ,}\nonumber\\
+	\widetilde{\mathcal{D} }_{1}^{I}(x)&=\frac{x}{\pi}\int_{t_{\mathrm{th}}}^{\infty}{\frac{\mathrm{Im}\widetilde{\mathcal{D} }_{1}^{I}(x\prime )}{x\prime (x\prime -x-i0)}\,dx\prime ,\qquad I}=\tfrac{1}{2},\tfrac{3}{2}.
+    \label{SVFs}
+\end{align}
+
+\subsubsection{Ambiguity}
+We write the shifts of SVFs, for example,
+\begin{align}
+\mathcal M_0(s)&\longmapsto\mathcal M_0(s)+\delta\mathcal M_0(s),\notag\\*
+\mathcal D_0^{I}(x)&\longmapsto\mathcal D_0^{I}(x)
+ +\delta\mathcal D_0^{I}(x),\qquad I=\tfrac12,\tfrac32.
+\end{align}
+The other 7 functions are shifted in the same way.The condition is
+\begin{equation}
+\boxed{\delta\mathcal F_A^{(0)}=\delta\mathcal F_B^{(0)}
+=\delta\mathcal F_A^{(1)}=\delta\mathcal F_B^{(1)}=0.}
+\label{amb:four-zero}
+\end{equation}
+Setting all shifts to zero gives the following equations.
+\begin{align}
+ 0={}&\delta\mathcal M_0(s)
+ +\frac{\sqrt6}{3}\delta\mathcal D_0^{1/2}(t)+\frac{\sqrt6}{3}\delta\mathcal D_0^{1/2}(u)\notag\\*
+ &+\frac{\sqrt6}{3}
+ \frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{1/2}(t)\notag\\
+ &+\frac{\sqrt6}{3}
+ \frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{1/2}(u)\notag\\
+ &-\frac{\sqrt6}{3}\frac{\Delta_{D\pi}-3t}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{1/2}(t)\notag\\
+ &-\frac{\sqrt6}{3}\frac{\Delta_{D\pi}-3u}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{1/2}(u)\notag\\
+ &+\frac{2\sqrt6}{3}\delta\mathcal D_0^{3/2}(t)+\frac{2\sqrt6}{3}\delta\mathcal D_0^{3/2}(u)\notag\\
+ &+\frac{2\sqrt6}{3}
+ \frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{3/2}(t)\notag\\
+ &+\frac{2\sqrt6}{3}
+ \frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{3/2}(u)\notag\\
+ &-\frac{2\sqrt6}{3}\frac{\Delta_{D\pi}-3t}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{3/2}(t)\notag\\
+ &-\frac{2\sqrt6}{3}\frac{\Delta_{D\pi}-3u}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{3/2}(u).
+ \label{amb:invariance-A0}
+\end{align}
+
+\begin{align}
+ 0={}&-\frac{\sqrt6}{3}\delta\mathcal D_0^{1/2}(t)+\frac{\sqrt6}{3}\delta\mathcal D_0^{1/2}(u)\notag\\
+ &-\frac{\sqrt6}{3}
+ \frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{1/2}(t)\notag\\
+ &+\frac{\sqrt6}{3}
+ \frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{1/2}(u)\notag\\
+ &+\frac{\sqrt6}{3}\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{1/2}(t)\notag\\
+ &-\frac{\sqrt6}{3}\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{1/2}(u)\notag\\
+ &-\frac{2\sqrt6}{3}\delta\mathcal D_0^{3/2}(t)+\frac{2\sqrt6}{3}\delta\mathcal D_0^{3/2}(u)\notag\\
+ &-\frac{2\sqrt6}{3}
+ \frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{3/2}(t)\notag\\
+ &+\frac{2\sqrt6}{3}
+ \frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{3/2}(u)\notag\\
+ &+\frac{2\sqrt6}{3}\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{3/2}(t)\notag\\
+ &-\frac{2\sqrt6}{3}\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{3/2}(u).
+ \label{amb:invariance-B0}
+\end{align}
+
+\begin{align}
+ 0={}&\frac{u-t}{M_{D_1}^2}\delta\mathcal M_1(s)
+ -\frac23\delta\mathcal D_0^{1/2}(t)+\frac23\delta\mathcal D_0^{1/2}(u)\notag\\*
+ &-\frac23
+ \frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{1/2}(t)\notag\\
+ &+\frac23
+ \frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{1/2}(u)\notag\\
+ &+\frac23\frac{\Delta_{D\pi}-3t}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{1/2}(t)\notag\\
+ &-\frac23\frac{\Delta_{D\pi}-3u}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{1/2}(u)\notag\\
+ &+\frac23\delta\mathcal D_0^{3/2}(t)-\frac23\delta\mathcal D_0^{3/2}(u)\notag\\
+ &+\frac23
+ \frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{3/2}(t)\notag\\
+ &-\frac23
+ \frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{3/2}(u)\notag\\
+ &-\frac23\frac{\Delta_{D\pi}-3t}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{3/2}(t)\notag\\
+ &+\frac23\frac{\Delta_{D\pi}-3u}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{3/2}(u).
+ \label{amb:invariance-A1}
+\end{align}
+
+\begin{align}
+ 0={}&\delta\widetilde{\mathcal M}_1(s)
+ +\frac23\delta\mathcal D_0^{1/2}(t)+\frac23\delta\mathcal D_0^{1/2}(u)\notag\\*
+ &+\frac23
+ \frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{1/2}(t)\notag\\
+ &+\frac23
+ \frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{1/2}(u)\notag\\
+ &-\frac23\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{1/2}(t)\notag\\
+ &-\frac23\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{1/2}(u)\notag\\
+ &-\frac23\delta\mathcal D_0^{3/2}(t)-\frac23\delta\mathcal D_0^{3/2}(u)\notag\\
+ &-\frac23
+ \frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{3/2}(t)\notag\\
+ &-\frac23
+ \frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{3/2}(u)\notag\\
+ &+\frac23\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{3/2}(t)\notag\\
+ &+\frac23\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{3/2}(u).
+ \label{amb:invariance-B1}
+\end{align}
+The most general solution is:
+\begin{align}
+\delta\mathcal M_0(s)&=c_0^{\mathcal M_0}
+ +c_1^{\mathcal M_0}s+c_2^{\mathcal M_0}s^2,\nonumber\\
+\delta\mathcal M_1(s)&=c_0^{\mathcal M_1}
+ +c_1^{\mathcal M_1}s+c_2^{\mathcal M_1}s^2,\nonumber\\
+\delta\widetilde{\mathcal M}_1(s)&=c_0^{\widetilde{\mathcal M}_1}
+ +c_1^{\widetilde{\mathcal M}_1}s
+ +c_2^{\widetilde{\mathcal M}_1}s^2
+ +c_3^{\widetilde{\mathcal M}_1}s^3,\nonumber\\
+\delta\mathcal D_0^I(x)&=\frac{c_{-1}^{0,I}}x+c_0^{0,I}
+ +c_1^{0,I}x+c_2^{0,I}x^2,\nonumber\\
+\delta\mathcal D_1^I(x)&=\frac{c_{-1}^{1,I}}x+c_0^{1,I}
+ +c_1^{1,I}x,\nonumber\\
+\delta\widetilde{\mathcal D}_1^I(x)&=
+ \frac{\widetilde c_{-1}^{1,I}}x+\widetilde c_0^{1,I}
+ +\widetilde c_1^{1,I}x+\widetilde c_2^{1,I}x^2,
+\qquad I=\tfrac12,\tfrac32.
+\end{align}
+After imposing the 4 invariance equations of form factors, there are still 13 "gauge" parameters left. We further impose the same vanishing Taylor coefficients in (\ref{SVFs}) and exclude pole terms. Then we demand that the SVFs behave asymptotically at most as three-times-subtracted case. Now we are left with a gauge freedom of 3 parameters. In order to fix the gauge completely, we exclude quadratic terms in $\delta \mathcal{M}_0(s)$ and $\delta \widetilde{\mathcal{M}}_1(s)$, or a linear term in $\delta \mathcal{M}_1(s)$ considering an asymptotic behaviour that needs $n=2$ subtractions(as Peter Stoffer did in his Ph.D thesis). Therefore, the gauge is completely fixed in the representation (\ref{SVFs})
+
+\subsubsection{Omn\`es subtraction orders}
+By analyzing the asymptotic behaviors,
+\begin{align}
+H(x)&=O(x^k),\qquad \Omega_H(x)\sim O(x^{-m}),
+\qquad m=\frac{\delta_H(\infty)}{\pi},\nonumber\\
+n_{\min}&=k+m+1.
+\end{align}
+\begin{center}
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{lcccccl}
+\hline
+SVF & Asymptotics & $k$ & $\delta(\infty)$ & $m$ & $n_{\min}$ & Polynomial \\
+\hline
+$\mathcal M_0$ & $O(s)$ & $1$ & $\pi$ & $1$ & $3$ & Quadratic \\
+$\mathcal M_1$ & $O(1)$ & $0$ & $\pi$ & $1$ & $2$ & Linear \\
+$\widetilde{\mathcal M}_1$ & $O(s)$ & $1$ & $\pi$ & $1$ & $3$ & Quadratic \\
+\hline
+$\mathcal D_0^{1/2}$ & $O(x)$ & $1$ & $\pi$ & $1$ & $3$ & Quadratic \\
+$\mathcal D_1^{1/2}$ & $O(x^{-1})$ & $-1$ & $\pi$ & $1$ & $1$ & Constant \\
+$\widetilde{\mathcal D}_1^{1/2}$ & $O(1)$ & $0$ & $\pi$ & $1$ & $2$ & Linear \\
+\hline
+$\mathcal D_0^{3/2}$ & $O(x)$ & $1$ & $0$ & $0$ & $2$ & Linear \\
+$\mathcal D_1^{3/2}$ & $O(x^{-1})$ & $-1$ & $0$ & $0$ & $0$ & None \\
+$\widetilde{\mathcal D}_1^{3/2}$ & $O(1)$ & $0$ & $0$ & $0$ & $1$ & Constant \\
+\hline
+\end{tabular}
+\end{center}
+The nine polynomials contain 17 subtraction coefficients,
+before gauge and matching constraints.
+
+\subsection{Inhomogeneous Omn\`es representations}
+\label{sec:redefined-omnes}
+For each SVF $H$, unitarity gives
+\begin{align}
+\operatorname{disc}H(x)
+&=2i\bigl[H(x)+\widehat H(x)\bigr]
+ e^{-i\delta_H(x)}\sin\delta_H(x),
+\label{eq:redefined-unitarity}\\
+\operatorname{disc}\!\left(\frac{H}{\Omega_H}\right)(x)
+&=\frac{2i\,\widehat H(x)\sin\delta_H(x)}{|\Omega_H(x)|},
+\qquad \operatorname{disc}H(x)=H(x+i0)-H(x-i0).
+\label{eq:redefined-omnes-disc}
+\end{align}
+We use
+\begin{align}
+\Omega_J^I(z)
+&=\exp\!\left\{
+\frac{z}{\pi}\int_{z_{\mathrm{th}}}^{\infty}
+\frac{\delta_J^I(z')}{z'(z'-z)}\,dz'
+\right\},\qquad \Omega_J^I(0)=1,
+\label{eq:redefined-omnes-definition}\\
+s_{\mathrm{th}}&=4m_\pi^2,\qquad
+ t_{\mathrm{th}}=(M_D+m_\pi)^2,\qquad x=t\ \text{or}\ u.
+\label{eq:redefined-omnes-thresholds}
+\end{align}
+Here $z_{\mathrm{th}}=s_{\mathrm{th}}$ for $\pi\pi$ and
+$z_{\mathrm{th}}=t_{\mathrm{th}}$ for $D\pi$.
+
+\subsubsection{$\pi\pi$ channel}
+\begin{align}
+\mathcal M_0(s)
+&=\Omega_0^0(s)\left[
+ a_0+b_0s+c_0s^2
+ +\frac{s^3}{\pi}\int_{s_{\mathrm{th}}}^{\infty}
+ \frac{\widehat{\mathcal M}_0(s')\sin\delta_0^0(s')}
+ {|\Omega_0^0(s')|\,s'^3(s'-s-i0)}\,ds'
+ \right],
+\label{eq:omnes-M0}\\[1ex]
+\mathcal M_1(s)
+&=\Omega_1^1(s)\left[
+ a_1+b_1s
+ +\frac{s^2}{\pi}\int_{s_{\mathrm{th}}}^{\infty}
+ \frac{\widehat{\mathcal M}_1(s')\sin\delta_1^1(s')}
+ {|\Omega_1^1(s')|\,s'^2(s'-s-i0)}\,ds'
+ \right],
+\label{eq:omnes-M1}\\[1ex]
+\widetilde{\mathcal M}_1(s)
+&=\Omega_1^1(s)\left[
+ \widetilde a_1+\widetilde b_1s+\widetilde c_1s^2
+ +\frac{s^3}{\pi}\int_{s_{\mathrm{th}}}^{\infty}
+ \frac{\widehat{\widetilde{\mathcal M}}_1(s')\sin\delta_1^1(s')}
+ {|\Omega_1^1(s')|\,s'^3(s'-s-i0)}\,ds'
+ \right].
+\label{eq:omnes-M1tilde}
+\end{align}
+
+\subsubsection{$D\pi$ channel with $I=1/2$}
+\begin{align}
+\mathcal D_0^{1/2}(x)
+&=\Omega_0^{1/2}(x)\left[
+ a_{D0}^{1/2}+b_{D0}^{1/2}x+c_{D0}^{1/2}x^2
+ +\frac{x^3}{\pi}\int_{t_{\mathrm{th}}}^{\infty}
+ \frac{\widehat{\mathcal D}_0^{1/2}(x')\sin\delta_0^{1/2}(x')}
+ {|\Omega_0^{1/2}(x')|\,x'^3(x'-x-i0)}\,dx'
+ \right],
+\label{eq:omnes-D0-half}\\[1ex]
+\mathcal D_1^{1/2}(x)
+&=\Omega_1^{1/2}(x)\left[
+ a_{D1}^{1/2}
+ +\frac{x}{\pi}\int_{t_{\mathrm{th}}}^{\infty}
+ \frac{\widehat{\mathcal D}_1^{1/2}(x')\sin\delta_1^{1/2}(x')}
+ {|\Omega_1^{1/2}(x')|\,x'(x'-x-i0)}\,dx'
+ \right],
+\label{eq:omnes-D1-half}\\[1ex]
+\widetilde{\mathcal D}_1^{1/2}(x)
+&=\Omega_1^{1/2}(x)\left[
+ \widetilde a_{D1}^{1/2}+\widetilde b_{D1}^{1/2}x
+ +\frac{x^2}{\pi}\int_{t_{\mathrm{th}}}^{\infty}
+ \frac{\widehat{\widetilde{\mathcal D}}_1^{1/2}(x')\sin\delta_1^{1/2}(x')}
+ {|\Omega_1^{1/2}(x')|\,x'^2(x'-x-i0)}\,dx'
+ \right].
+\label{eq:omnes-D1tilde-half}
+\end{align}
+
+\subsubsection{$D\pi$ channel with $I=3/2$}
+\begin{align}
+\mathcal D_0^{3/2}(x)
+&=\Omega_0^{3/2}(x)\left[
+ a_{D0}^{3/2}+b_{D0}^{3/2}x
+ +\frac{x^2}{\pi}\int_{t_{\mathrm{th}}}^{\infty}
+ \frac{\widehat{\mathcal D}_0^{3/2}(x')\sin\delta_0^{3/2}(x')}
+ {|\Omega_0^{3/2}(x')|\,x'^2(x'-x-i0)}\,dx'
+ \right],
+\label{eq:omnes-D0-threehalf}\\[1ex]
+\mathcal D_1^{3/2}(x)
+&=\frac{\Omega_1^{3/2}(x)}{\pi}
+ \int_{t_{\mathrm{th}}}^{\infty}
+ \frac{\widehat{\mathcal D}_1^{3/2}(x')\sin\delta_1^{3/2}(x')}
+ {|\Omega_1^{3/2}(x')|\,(x'-x-i0)}\,dx',
+\label{eq:omnes-D1-threehalf}\\[1ex]
+\widetilde{\mathcal D}_1^{3/2}(x)
+&=\Omega_1^{3/2}(x)\left[
+ \widetilde a_{D1}^{3/2}
+ +\frac{x}{\pi}\int_{t_{\mathrm{th}}}^{\infty}
+ \frac{\widehat{\widetilde{\mathcal D}}_1^{3/2}(x')\sin\delta_1^{3/2}(x')}
+ {|\Omega_1^{3/2}(x')|\,x'(x'-x-i0)}\,dx'
+ \right].
+\label{eq:omnes-D1tilde-threehalf}
+\end{align}
+The polynomial coefficients here are distinct from
+those in the ordinary dispersion relations for $H$. Before additional
+matching constraints,the total number is
+\begin{equation}
+(3+2+3)+(3+1+2)+(2+0+1)=17.
+\label{eq:omnes-raw-count}
+\end{equation}
+
+\subsection{Taylor constraints on the subtraction polynomials}
+\label{sec:omnes-taylor-constraints}
+The ordinary dispersion relations require the following Taylor conditions
+at the subtraction point:
+\begin{align}
+\mathcal D_0^{1/2}(0)&=0,\qquad
+\mathcal D_0^{3/2}(0)=0,\qquad
+\mathcal D_0^{3/2\,\prime}(0)=0,
+\nonumber\\
+\widetilde{\mathcal D}_1^I(0)&=0,
+\qquad I=\tfrac12,\tfrac32.
+\label{eq:svf-taylor-conditions}
+\end{align}
+Since $\Omega_J^I(0)=1$ and the subtracted integral terms vanish at the
+origin, these value conditions imply
+\begin{equation}
+a_{D0}^{1/2}=a_{D0}^{3/2}
+=\widetilde a_{D1}^{1/2}=\widetilde a_{D1}^{3/2}=0.
+\label{eq:svf-taylor-constant-zeros}
+\end{equation}
+For the derivative condition,
+\begin{align}
+\mathcal D_0^{3/2}(x)
+&=\bigl[1+\Omega_0^{3/2\,\prime}(0)x+O(x^2)\bigr]
+  \bigl[a_{D0}^{3/2}+b_{D0}^{3/2}x+O(x^2)\bigr],
+\nonumber\\
+\mathcal D_0^{3/2\,\prime}(0)
+&=b_{D0}^{3/2}+\Omega_0^{3/2\,\prime}(0)a_{D0}^{3/2}
+=b_{D0}^{3/2}=0.
+\label{eq:svf-taylor-slope-zero}
+\end{align}
+The five fixed coefficients are therefore
+\begin{equation}
+\boxed{a_{D0}^{1/2}=a_{D0}^{3/2}=b_{D0}^{3/2}
+=\widetilde a_{D1}^{1/2}=\widetilde a_{D1}^{3/2}=0.}
+\label{eq:svf-five-fixed-coefficients}
+\end{equation}
+\begin{center}
+\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{llc}
+\hline
+SVF & Remaining polynomial & Coefficients \\
+\hline
+$\mathcal M_0$ & $a_0+b_0s+c_0s^2$ & 3 \\
+$\mathcal M_1$ & $a_1+b_1s$ & 2 \\
+$\widetilde{\mathcal M}_1$ & $\widetilde a_1+\widetilde b_1s+\widetilde c_1s^2$ & 3 \\
+\hline
+$\mathcal D_0^{1/2}$ & $b_{D0}^{1/2}x+c_{D0}^{1/2}x^2$ & 2 \\
+$\mathcal D_1^{1/2}$ & $a_{D1}^{1/2}$ & 1 \\
+$\widetilde{\mathcal D}_1^{1/2}$ & $\widetilde b_{D1}^{1/2}x$ & 1 \\
+\hline
+$\mathcal D_0^{3/2}$ & $0$ & 0 \\
+$\mathcal D_1^{3/2}$ & $0$ & 0 \\
+$\widetilde{\mathcal D}_1^{3/2}$ & $0$ & 0 \\
+\hline
+\end{tabular}
+\end{center}
+Thus the number of remaining coefficients is (temporarily)
+\begin{equation}
+17-5=12.
+\end{equation}
+The independence of the remaining twelve coefficients still requires
+checking any possible additional matching constraints.
+
+\section{Numerical Calculation}
+\subsection{Strategy}
+At each dispersive iteration, evaluate the crossed SVFs by their analytic
+representations and form the source-dependent angular moments specified
+in Section~\ref{sec:explicit-hat-contours}. Assemble the nine hats from
+Appendix C, then insert them into the Omn\`es equations.
+The angular-contour and pseudothreshold prescriptions must be kept
+consistent with the outer dispersive integration.
+\subsection{Hat Function and Angular Projection}
+The explicit moment expressions and their derivation are collected in
+Appendix C. The following section specifies the
+contours, their orientation, their numerical evaluation, and the checks
+needed before applying them in a fit.
+
+\allowdisplaybreaks[2]
+
+\section{Contour deformation and numerical angular integration}
+\label{sec:explicit-hat-contours}
+
+The explicit hat functions in Appendix C are linear combinations of
+moments of one crossed-channel SVF at a time. Their algebraic coefficients do
+not change under analytic continuation; the integration contour does. The
+angular averages must be continued from a nondecay region to the physical
+parent mass with
+\begin{equation}
+ M_{D_1}^2\longrightarrow M_{D_1}^2+i\epsilon,\qquad \epsilon>0.
+ \label{eq:hc-parent}
+\end{equation}
+The limit is taken after the required integrations. This is the usual
+Khuri--Treiman prescription; the associated pseudothreshold singularities
+are discussed, for example, by Gasser and Rusetsky,
+\textit{Eur. Phys. J. C} \textbf{78} (2018) 906,
+DOI: 10.1140/epjc/s10052-018-6378-8, Secs.~1 and 3.
+
+The supplied Stoffer example, Sec.~3.4, exploits analyticity inside an egg
+whose interior lies below the crossed threshold. In the present decay the
+egg intersects a crossed unitarity cut. Consequently, two paths with the
+same endpoints are equivalent only if one can be continuously deformed into
+the other without crossing that cut. In particular, a straight angular
+path and an arbitrary route along either side of the egg are not generally
+equivalent.
+
+\subsection{One formula for all crossed-source moments}
+We keep the masses, $\Sigma_0$, $\Delta_{D_1\pi}$ and
+$\Delta_{D\pi}$ defined earlier. Only the contour geometry needs short
+labels:
+\begin{align}
+ s_{\pi\pi}&=4m_\pi^2,&s_{D\pi}&=(M_D+m_\pi)^2,\notag\\
+ K_s(s)&=\frac{\lambda^{1/2}(s,M_{D_1}^2,M_D^2)
+                       \lambda^{1/2}(s,m_\pi^2,m_\pi^2)}{s},\notag\\
+ K_D(q)&=\frac{\lambda^{1/2}(q,M_{D_1}^2,m_\pi^2)
+                       \lambda^{1/2}(q,M_D^2,m_\pi^2)}{q}.
+ \label{eq:hc-notation}
+\end{align}
+Here $q$ denotes the direct-channel invariant, not a three-momentum, and
+$K_s=2\sqrt{s}X(s)\sigma_\pi(s)$ and $K_D=4p_tq_t$ in the earlier notation.
+Every crossed argument has the affine form
+\begin{equation}
+ x(q,z)=\frac{C_x(q)+\eta_x K_q(q)z}{2},\qquad
+ x_\pm(q)=\frac{C_x(q)\pm K_q(q)}2,\qquad
+ z_\eta(x)=\eta_x\frac{2x-C_x(q)}{K_q(q)}.
+ \label{eq:hc-affine}
+\end{equation}
+The signs on $x_\pm$ are algebraic endpoint labels, not labels for $z=\pm1$.
+These are geometric labels only; no new amplitude or fit parameter is
+introduced. The six crossed arguments are
+\begin{center}
+\small
+\begin{tabular}{ccccc}
+\hline
+Direct variable & Crossed argument & $C_x$ & $\eta_x$ & Threshold $x_{\rm th}$\\
+\hline
+$s$ & $t$ & $\Sigma_0-s$ & $-1$ & $s_{D\pi}$\\
+$s$ & $u$ & $\Sigma_0-s$ & $+1$ & $s_{D\pi}$\\
+$t$ & $s$ & $\Sigma_0-t-\Delta_{D_1\pi}\Delta_{D\pi}/t$ & $+1$ & $s_{\pi\pi}$\\
+$t$ & $u$ & $\Sigma_0-t+\Delta_{D_1\pi}\Delta_{D\pi}/t$ & $-1$ & $s_{D\pi}$\\
+$u$ & $s$ & $\Sigma_0-u-\Delta_{D_1\pi}\Delta_{D\pi}/u$ & $+1$ & $s_{\pi\pi}$\\
+$u$ & $t$ & $\Sigma_0-u+\Delta_{D_1\pi}\Delta_{D\pi}/u$ & $-1$ & $s_{D\pi}$\\
+\hline
+\end{tabular}
+\end{center}
+For any SVF $H$ and nonnegative integer $n$, use the same angular-bracket
+notation as in the appendix: the subscript $x_q$ specifies the crossed
+argument $x$ and the fixed direct variable $q$ (for example $t_s$). Its
+continued moment is
+\begin{equation}
+ \boxed{\displaystyle
+ \langle z^nH\rangle_{x_q}(q)
+ =\frac1{K_q(q)}\int_{\mathcal C_x(q)}
+       dx\,[z_\eta(x)]^n H(x),\qquad
+       \mathcal C_x:x_-\longrightarrow x_+.}
+ \label{eq:hc-moment}
+\end{equation}
+Before continuation this equals $\tfrac12\int_{-1}^1dz\,z^nH(x(q,z))$.
+For $\eta_x=-1$, reversing the endpoints cancels the minus sign in
+$dz/dx$; there is no extra overall minus sign in
+\eqref{eq:hc-moment}.
+
+\subsection{Sheet, endpoint migration, and deformation windows}
+For the parent-recoil square root the continued sheet is
+\begin{equation}
+ K_q(q)=
+ \begin{cases}
+ +|K_q(q)|,&q_{\rm th}<q<a_q,\\
+ +i|K_q(q)|,&a_q<q<b_q,\\
+ -|K_q(q)|,&q>b_q,
+ \end{cases}\qquad
+ \begin{array}{c|ccc}
+ q&q_{\rm th}&a_q&b_q\\\hline
+ s&s_{\pi\pi}&(M_{D_1}-M_D)^2&(M_{D_1}+M_D)^2\\
+ t,u&s_{D\pi}&(M_{D_1}-m_\pi)^2&(M_{D_1}+m_\pi)^2
+ \end{array}
+ \label{eq:hc-root-sheet}
+\end{equation}
+An unambiguous finite-$\epsilon$ implementation uses
+the explicit factorization
+\begin{align}
+ \lambda^{1/2}(q,M_{D_1}^2+i\epsilon,m_{\rm recoil}^2)
+ ={}&\sqrt{\bigl(\sqrt{M_{D_1}^2+i\epsilon}-m_{\rm recoil}\bigr)^2-q}\notag\\
+ &\times\sqrt{\bigl(\sqrt{M_{D_1}^2+i\epsilon}+m_{\rm recoil}\bigr)^2-q}.
+ \label{eq:hc-factor-root}
+\end{align}
+where $m_{\rm recoil}=M_D$ for $s$ and $m_\pi$ for $t,u$, and
+the individual square roots are principal roots. It gives
+\eqref{eq:hc-root-sheet} for real $q$; taking a principal square root of
+$\lambda$ afresh at each point would lose the sign above $b_q$.
+
+Below $a_q$, the upper algebraic endpoint stays on the upper rim.
+The lower endpoint touches the crossed threshold at $q_c$ and then moves
+onto the lower rim:
+\begin{equation}
+ x_+\in\hbox{upper rim},\qquad
+ x_-\in
+ \begin{cases}
+ \hbox{upper rim},&q<q_c,\\
+ \hbox{lower rim},&q_c<q<a_q.
+ \end{cases}
+ \label{eq:hc-rims}
+\end{equation}
+The rim change follows by expanding the same endpoint formula at fixed $q$,
+\begin{equation}
+ 2x_\pm(M_{D_1}^2+i\epsilon)
+ =2x_\pm(M_{D_1}^2)+i\epsilon
+ \left[\frac{\partial C_x}{\partial M_{D_1}^2}
+ \pm\frac{\partial K_q}{\partial M_{D_1}^2}\right]
+ +O(\epsilon^2).
+\end{equation}
+The coefficient for $x_-$ changes sign when $x_-=x_{\rm th}$.
+Solving this endpoint condition gives
+\begin{align}
+ s_c^{D}&=\frac{m_\pi(M_{D_1}^2-M_D^2)}{M_D+m_\pi},
+ &&x_-(s_c^D)=s_{D\pi},\notag\\
+ q_c^{\pi}&=\frac{M_{D_1}^2+M_D^2-2m_\pi^2}{2},
+ &&x_-(q_c^\pi)=s_{\pi\pi},\notag\\
+ q_c^{D}&=\frac{M_D\Delta_{D_1\pi}-m_\pi\Delta_{D\pi}}{M_D+m_\pi},
+ &&x_-(q_c^D)=s_{D\pi}\quad(q=t,u).
+ \label{eq:hc-critical-starts}
+\end{align}
+The first line concerns $s$-channel projections of $D\pi$ SVFs; the last
+two concern $t$- or $u$-channel projections of $\pi\pi$ and $D\pi$ SVFs,
+respectively. Thus deformation already starts below the direct
+pseudothreshold, while the algebraic endpoints are still real.
+
+\begin{samepage}
+In the egg region $a_q<q<b_q$, $x_-$ lies below and $x_+$ above the real
+axis. Their straight connecting segment intersects the cut as long as
+$C_x(q)/2\geq x_{\rm th}$. The endpoints of this interval are
+\begin{align}
+ s_d^D&=\Sigma_0-2s_{D\pi},\notag\\
+ q_d^\pi&=\frac{\Sigma_0-2s_{\pi\pi}+
+       \sqrt{(\Sigma_0-2s_{\pi\pi})^2-4\Delta_{D_1\pi}\Delta_{D\pi}}}2,\notag\\
+ q_d^D&=\frac{\Sigma_0-2s_{D\pi}+
+       \sqrt{(\Sigma_0-2s_{D\pi})^2+4\Delta_{D_1\pi}\Delta_{D\pi}}}2.
+ \label{eq:hc-critical-ends}
+\end{align}
+\end{samepage}
+The roots shown are the ones in the respective egg regions for the project
+masses. The other quadratic root for $q_d^\pi$ is outside that region.
+For $M_{D_1}=2.420$, $M_D=1.867$, $m_\pi=0.13957039$ in GeV, the resulting locations
+are
+\begin{center}
+\begin{tabular}{lrrrr}
+\hline
+Projection/source & $q_c$ & $a_q$ & $q_d$ & $b_q$\\
+\hline
+$s\leftarrow D\pi$ &0.164899&0.305809&1.328399&18.378369\\
+$t,u\leftarrow\pi\pi$&4.651565&5.200359&5.634435&6.551401\\
+$t,u\leftarrow D\pi$ &5.189825&5.200359&5.210973&6.551401\\
+\hline
+\end{tabular}
+\end{center}
+All entries have units GeV$^2$; $s_{\pi\pi}=0.0779196$ and
+$s_{D\pi}=4.0263247$ GeV$^2$. The deformation windows are $q_c<q\leq q_d$,
+with limiting prescriptions at $q_c$ and $a_q$. In particular the two
+crossed sources in a $D\pi$ hat have substantially different windows.
+
+Figure~\ref{fig:hc-endpoint-motion} follows both endpoints from the
+common starting point at $q_{\rm th}$, along the cut rims, around the
+complex arcs, and back to the real axis at $b_q$. The drawing is
+schematic. Outside $a_q<q<b_q$, the trajectories lie on the real axis
+in the $i0$ limit; small offsets only distinguish overlapping tracks.
+In particular, the initial turn of $x_+$ is a reversal along the upper
+rim, not a finite complex arc. Arrows indicate increasing $q$;
+they do not indicate the orientation of an angular-integration contour.
+The endpoint $x_+$ first moves right, turns on the upper rim, and returns
+towards $x_\pm(a_q)$. The endpoint $x_-$ moves left to the crossed
+threshold at $q_c$, passes onto the lower rim, and then moves right
+towards the same real coordinate at $a_q$.
+
+For $q_c<q<a_q$, the endpoints are on opposite rims of the cut, so the
+integration contour must pass around its branch point. At $a_q$ their
+real coordinates coincide, but this continued contour does not disappear.
+For $a_q<q\leq q_d$, the straight chord between the complex endpoints
+crosses or touches the cut. At $q_d$ it passes through the branch point;
+only for $q_d<q<b_q$ does it cross the real axis below threshold.
+Thus the full deformation interval remains $q_c<q\leq q_d$.
+
+Beyond $b_q$, $x_+$ moves towards $-\infty$. For the first two panels,
+$x_-$ moves right towards $0$ through negative real values. In the
+$D\pi\leftarrow D\pi$ case, $x_-$ first moves right to
+$(M_D-m_\pi)^2$, then turns left towards $0$ through positive real values. This extra turn lies below the crossed-channel cut and
+does not require another deformation.
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\textwidth]{hat_endpoint_reference.pdf}
+\caption{Schematic endpoint trajectories in the complex $x$ plane.
+Solid and dotted curves follow $x_+(q)$ and $x_-(q)$ as $q$ increases;
+the thick grey real-axis ray is the crossed-channel unitarity cut. Labels
+$q_{\rm th}$, $q_c$, $a_q$, $q_d$ and $b_q$ refer to values of the direct
+invariant, with $q_c$ marking the lower endpoint's threshold contact.
+The marked pair at $q_d$ is joined by a chord through the branch point.
+The two rim positions at $a_q$ have the same real coordinate.
+Outside $a_q<q<b_q$, the small separations distinguish real-axis tracks
+in the $i0$ limit; they do not represent finite imaginary parts.
+The sketches are not to scale. The critical values are given in the preceding table.}
+\label{fig:hc-endpoint-motion}
+\end{figure}
+\clearpage
+
+\subsection{Contours that avoid the cut}
+The following prescription implements the
+homotopy selected by \eqref{eq:hc-parent}.
+\begin{enumerate}
+\item For $q_{\rm th}<q<q_c$, join $x_-+i0$ to $x_++i0$ on the upper rim.
+With finite $\epsilon$ this is a path above the cut. In the boundary-value
+limit use the analytic upper-rim evaluator.
+\item For $q_c<q<a_q$, use a path from the lower-rim endpoint to the upper-rim
+endpoint around the \emph{left} side of $x_{\rm th}$. Its collapsed form is
+\begin{align}
+ \int_{\mathcal C_x}dx\,[z_\eta(x)]^nH(x)
+ ={}&\int_{x_-}^{x_{\rm th}}dx\,[z_\eta(x)]^nH(x-i0)\notag\\
+ &+\int_{x_{\rm th}}^{x_+}dx\,[z_\eta(x)]^nH(x+i0).
+ \label{eq:hc-two-rims}
+\end{align}
+The apparent threshold contact is only an improper-limit representation.
+Equivalently this is the ordinary upper-rim segment plus
+$\int_{x_{\rm th}}^{x_-}dx\,[z_\eta(x)]^n[H(x+i0)-H(x-i0)]$.
+That extra discontinuity contribution cannot be dropped.
+\item For $a_q<q\leq q_d$, the straight vertical segment is forbidden.
+Choose a real point $x_0<x_{\rm th}$ in an analytic neighborhood below
+threshold and use
+\begin{equation}
+ \mathcal C_x:\quad x_-\longrightarrow x_0\longrightarrow x_+.
+ \label{eq:hc-clearance-path}
+\end{equation}
+Both open segments remain in their respective half-planes and their join
+lies below the cut. The same path, with finite-$\epsilon$ endpoints, also
+implements item 2 without ever touching the threshold.
+\item For $q_d<q<b_q$, the straight segment crosses the real axis below
+threshold and is permitted. For $q>b_q$ the endpoints are real below the
+crossed cut; their reversed algebraic order is already handled by the
+negative $K_q$. Retain the analytic-continuation definition at all
+boundaries.
+\end{enumerate}
+These rules assume the SVFs have the stated right-hand cuts and no
+additional first-sheet singularity in the deformation domain. Any explicit
+pole or additional cut included in a future model must also be avoided.
+For the path \eqref{eq:hc-clearance-path}, an immediately usable quadrature is
+\begin{align}
+ \langle z^nH\rangle_{x_q}
+ ={}&\frac{x_0-x_-}{K_q}\int_0^1dr\,
+  \bigl[z_\eta(x_-+r(x_0-x_-))\bigr]^n
+  H(x_-+r(x_0-x_-))\notag\\
+ &+\frac{x_+-x_0}{K_q}\int_0^1dr\,
+  \bigl[z_\eta(x_0+r(x_+-x_0))\bigr]^n
+  H(x_0+r(x_+-x_0)).
+ \label{eq:hc-piecewise-quadrature}
+\end{align}
+Moving $x_0$ within the same below-threshold analytic region changes no
+exact result. It is therefore a useful numerical accuracy check, not a fit
+parameter. One may round the corner at $x_0$ without changing the integral.
+
+\begin{figure}[htbp]
+ \centering
+ \includegraphics[width=0.98\linewidth]{hat_contour_rims.pdf}
+ \caption{Two complementary pictures of the required deformation.
+ Left: after $q_c$ and below $a_q$, the endpoints lie on opposite rims.
+ The arrows follow the canonical orientation $x_-\to x_+$; imaginary
+ offsets are enlarged for visibility. Right: in the egg region before
+ $q_d$, the straight path crosses the cut (dashed), whereas a path through
+ $x_0<x_{\rm th}$ stays on the correct first sheet. The dotted route
+ denotes an equivalent deformation.}
+ \label{fig:hc-rims}
+\end{figure}
+
+\subsection{A reusable one-dimensional egg-border representation}
+The reference's idea of caching SVFs along an egg boundary can still be
+used, provided the chosen border route avoids the cut. For
+$a_q<q<b_q$, define
+\begin{equation}
+ x_\pm(\xi)=\frac{C_x(\xi)\pm K_q(\xi)}2,
+ \qquad q\leq\xi\leq b_q.
+\end{equation}
+For the present masses, the two border curves join at
+$x_b=C_x(b_q)/2<x_{\rm th}$. Thus the route
+$x_-(q)\to x_b\to x_+(q)$ is legal and gives
+\begin{align}
+ \langle z^nH\rangle_{x_q}(q)=\frac1{K_q(q)}\int_q^{b_q}d\xi\,
+ \Bigl\{&x_-'(\xi)[z_\eta(x_-(\xi))]^nH(x_-(\xi))\notag\\
+ &-x_+'(\xi)[z_\eta(x_+(\xi))]^nH(x_+(\xi))\Bigr\}.
+ \label{eq:hc-egg-integral}
+\end{align}
+The $z_\eta$ in this integrand is always the inverse map at the fixed
+external $q$, not at $\xi$. In particular
+\begin{equation}
+ z_\eta(x_\pm(\xi))
+ =\eta_x\frac{C_x(\xi)-C_x(q)\pm K_q(\xi)}{K_q(q)},\qquad
+ x_\pm'(\xi)=\tfrac12[C_x'(\xi)\pm K_q'(\xi)].
+ \label{eq:hc-egg-kernels}
+\end{equation}
+For implementation, $C'= -1$ for an $s$ projection and
+$C'=-1\pm \Delta_{D_1\pi}\Delta_{D\pi}/\xi^2$ for the $\pi\pi$/$D\pi$ source in a $D\pi$
+projection, respectively. Useful derivative forms are
+\begin{align}
+ \frac{K_s'}{K_s}
+ &=\frac{\xi-M_{D_1}^2-M_D^2}{\lambda(\xi,M_{D_1}^2,M_D^2)}
+   +\frac{2m_\pi^2}{\xi(\xi-4m_\pi^2)},\notag\\
+ \frac{K_D'}{K_D}
+ &=\frac{\xi-M_{D_1}^2-m_\pi^2}{\lambda(\xi,M_{D_1}^2,m_\pi^2)}
+   +\frac{\xi-M_D^2-m_\pi^2}{\lambda(\xi,M_D^2,m_\pi^2)}-\frac1\xi.
+\end{align}
+The square-root endpoint behavior of these derivatives is removed by
+\begin{equation}
+ \xi=a_q+(b_q-a_q)\sin^2\theta,\quad
+ \theta_q=\arcsin\sqrt{\frac{q-a_q}{b_q-a_q}},\quad
+ \theta_q\leq\theta\leq\frac\pi2.
+ \label{eq:hc-egg-parameter}
+\end{equation}
+Use $dx_\pm/d\theta$ in \eqref{eq:hc-egg-integral} after this substitution.
+One-dimensional interpolation can then be performed separately on the
+upper and lower border curves. No two-dimensional spline is required.
+
+The alternative route through $a_q$ joins at
+$x_a=C_x(a_q)/2>x_{\rm th}$ for all three source types. It crosses the cut
+and cannot replace \eqref{eq:hc-egg-integral} without adding the missing
+cut-wrapping contribution. This is the central difference from the supplied
+Stoffer example. Near $a_q$, the route via $b_q$ is long and the moment
+kernels contain large inverse powers of $K_q$; the shorter finite-clearance
+route is a useful initial numerical choice and an independent check.
+Neither route removes a genuine pseudothreshold singularity.
+
+\begin{figure}[htbp]
+ \centering
+ \includegraphics[width=0.98\linewidth]{hat_contour_eggs.pdf}
+ \caption{Actual endpoint loci for the project masses, in the crossed
+ invariant plane (GeV$^2$). The orange ray is the crossed unitarity cut.
+ The two endpoint branches join on the cut at $x_a$ and below the cut at
+ $x_b$. A representative value $q=(a_q+q_d)/2$ is used in each panel:
+ the dashed straight segment intersects the cut; the green path through
+ $x_0<x_{\rm th}$ avoids it. Following the blue border towards $x_b$
+ gives an equivalent integration path. In the last
+ panel only a short part of the egg overlaps the cut, corresponding to the
+ narrow $D\pi\leftarrow D\pi$ deformation window.}
+ \label{fig:hc-eggs}
+\end{figure}
+
+\subsection{Numerical evaluation and checks}
+The following sequence defines a calculation of the angular part before
+solving or fitting the dispersive system.
+\begin{enumerate}
+\item Split each hat into individual crossed-source moments before selecting
+a path. In a $D\pi$ hat, the $\pi\pi$ and $D\pi$ terms have different
+cuts and different $q_c,q_d$; imposing one arbitrary shifted $z$ contour on
+their unsplit sum does not implement the rule above.
+\item Evaluate each SVF at complex arguments and on both rims from the same
+analytic dispersion relation. The lower rim is obtained by the negative
+imaginary limit of that representation. Do not infer it by complex
+conjugating upper-rim samples: at fixed physical parent continuation the
+SVFs and subtraction constants need not obey Schwarz reflection.
+For the same reason the two egg-border integrals in
+\eqref{eq:hc-egg-integral} must be kept separately.
+For complex evaluation, use the Omn\`es representations with the Cauchy
+kernel $(y-z)^{-1}$ and the same parent-mass continuation. In the ordinary
+dispersion relations, the continued spectral density is
+\begin{equation}
+ \frac{\operatorname{Disc}H(y)}{2i}
+ =\frac{H(y+i0)-H(y-i0)}{2i},
+\end{equation}
+which replaces a literal numerical $\mathrm{Im}\,H(y)$ unless Schwarz
+reflection has been established. It may be complex at fixed physical
+$M_{D_1}^2+i0$. The spectral integrations, including their pseudothreshold
+singularities, inherit the same continuation prescription.
+\item Use Gauss--Legendre or adaptive quadrature on each smooth segment,
+including its complex Jacobian. Store the moments needed by the explicit
+hat expressions once per crossed SVF and direct grid point. For the required moments,
+the equivalent expression
+\begin{equation}
+ \langle z^nH\rangle_{x_q}
+ =\frac{\eta_x^n}{K_q^{n+1}}
+   \sum_{k=0}^n \binom{n}{k}2^k(-C_x)^{n-k}
+   \int_{\mathcal C_x}dx\,x^kH(x)
+ \label{eq:hc-raw-moments}
+\end{equation}
+allows common quadrature nodes for all weights. Away from small $K_q$ it
+is convenient; near small $K_q$ the expanded sum may lose precision, so
+use the unexpanded weight or a controlled local singular-part treatment.
+\item Separate the direct grid at $q_c,a_q,q_d,b_q$ and the two-body
+threshold. Compare the finite-clearance and egg-border contours where
+both apply; vary $x_0$ and the quadrature order. Compare both algebraic
+forms of the moments and check Bose-related $t/u$ projections.
+\item At $K_q=0$, do not assume that the hat has a finite limit. In the
+presence of a crossed cut, the contour can retain a nonzero cut-wrapping
+integral while its endpoint separation vanishes, yielding inverse powers
+of $K_q$. The outer dispersion integral must be defined with the same
+$M_{D_1}^2+i\epsilon$ prescription, with $\epsilon\to0^+$ taken after integration,
+or by an analytically equivalent subtraction/integration of its local
+singular part. Simply omitting a grid point, replacing the singularity by
+an ordinary principal value, or extrapolating the hat to a finite value is
+insufficient. Convergence in $\epsilon$, grid spacing, and quadrature order
+must be demonstrated together.
+\end{enumerate}
+
+The contour construction changes neither the number of SVFs nor the
+$n=2$ subtraction convention of the complete form factors. Its parameters
+($\epsilon$, quadrature order, and the below-threshold waypoint) are
+numerical controls, not additional subtraction constants or fit parameters.
+A convenient analytic test function is
+$H(x)=\log(1-x/x_{\rm th})$ on its first-sheet branch. Agreement between
+legal deformations for this function tests the discontinuity and endpoint
+orientation; a polynomial test alone would not detect a cut-crossing error.
+
+\section{Appendix A\\\\Derivation of the Reconstruction Theorem}
+\section{Appendix B\\\\
+Detailed Calculation of Isospin Decomposition}
+Convention of charge conjugation
+\begin{align*}
+&C|\pi ^{\pm}\rangle =|\pi ^{\mp}\rangle ,\quad C|\pi ^0\rangle =|\pi ^0\rangle ,\\
+&C|D^+\rangle =|D^-\rangle ,\quad C|D^0\rangle =|\bar{D}^0\rangle .
+\end{align*}
+
+
+
+
+
+\clearpage
+\section{Appendix C\\Explicit Angular Projections of the Hat Functions}
+\label{app:explicit-hats}
+This appendix gives the nine inhomogeneities used in the Omn\`es equations
+in the redefined single-variable basis of
+\eqref{eq:poly-basis-s} and \eqref{eq:poly-basis-dpi}. The hat on a
+redefined function means that exactly the same linear kinematic
+redefinition is applied to the corresponding reduced-helicity hat
+functions. In particular, both helicity projections contribute to
+$\widehat{\mathcal M}_1$ and $\widehat{\mathcal D}_1^I$.
+The angular coefficients below follow from the S/P-truncated reconstruction;
+they do not depend on the number of dispersive subtractions. Thus they
+apply directly to the adopted $n=2$ scheme and introduce no additional
+subtraction parameters.
+
+We follow the organization into angular moments illustrated in
+P.~Stoffer's supplied \emph{Hat Functions} excerpt, Appendix D.2,
+Eqs.~(D.8)--(D.10), printed p.~118. The masses, crossing coefficients,
+helicity projectors and single-variable basis here are those of this draft.
+All moments refer to the source-dependent contours of
+Section~\ref{sec:explicit-hat-contours}; a sum of moments with different
+crossed arguments is a sum of separately continued integrals.
+Only the right-hand-cut SVFs in the chosen pole-free representation are
+assumed below. Additional first-sheet poles or cuts, if introduced in a
+future model, must also be avoided in the continuation.
+
+\subsection{Explicit $s$-channel hat functions}
+\label{app:hat-s-explicit}
+The angular averages are written in the notation of the supplied example:
+\begin{equation}
+ \langle z^nH\rangle_{t_s}(s)
+ =\frac12\int dz\,z^nH\!\left(\frac{\Sigma_0-s}{2}
+             -\sqrt{s}X(s)\sigma_\pi(s)z\right).
+ \label{eq:hat-s-moment}
+\end{equation}
+Before continuation the integral runs from $-1$ to $1$. In the decay region
+it denotes the continued contour described in
+Sec.~\ref{sec:explicit-hat-contours}. Bose symmetry gives
+$\langle z^nH\rangle_{u_s}=(-1)^n\langle z^nH\rangle_{t_s}$,
+with both contours continued consistently. No complex conjugation is implied.
+Within an angular bracket a sum of SVFs means that all its terms are evaluated
+at the same crossed argument. To keep the expressions legible, the arguments
+$s$ of the already defined $X(s)$, $E_{D_1}(s)$ and $\sigma_\pi(s)$ are
+suppressed on the right-hand sides below.
+
+The isoscalar $S$-wave hat is
+\begin{align}
+\widehat{\mathcal M}_0(s)={}&\frac{2\sqrt6}{3}\Bigl\{\bigl\langle \bigl(\mathcal D_0^{1/2} +2\mathcal D_0^{3/2}\bigr)\bigr\rangle_{t_s}\notag\\
+&+\frac{E_{D_1}\sigma_\pi}{X}\bigl\langle z\bigl(\mathcal D_0^{1/2} +2\mathcal D_0^{3/2}\bigr)\bigr\rangle_{t_s}\notag\\
+&-\frac{3s^2-4s\Sigma_0+\Sigma_0^2-4\Delta_{D_1\pi}\Delta_{D\pi}}{4M_{D_1}^4}\bigl\langle \bigl(\mathcal D_1^{1/2} +2\mathcal D_1^{3/2}\bigr)\bigr\rangle_{t_s}\notag\\
+&-\frac{\sigma_\pi\bigl[E_{D_1}(3s^2-4s\Sigma_0+\Sigma_0^2-4\Delta_{D_1\pi}\Delta_{D\pi})+4s^{3/2}X^2\bigr]}{4M_{D_1}^4X}\bigl\langle z\bigl(\mathcal D_1^{1/2} +2\mathcal D_1^{3/2}\bigr)\bigr\rangle_{t_s}\notag\\
+&+\frac{s\sigma_\pi^2(X^2-\sqrt{s}E_{D_1})}{M_{D_1}^4}\bigl\langle z^{2}\bigl(\mathcal D_1^{1/2} +2\mathcal D_1^{3/2}\bigr)\bigr\rangle_{t_s}\notag\\
+&+\frac{sE_{D_1}X\sigma_\pi^3}{M_{D_1}^4}\bigl\langle z^{3}\bigl(\mathcal D_1^{1/2} +2\mathcal D_1^{3/2}\bigr)\bigr\rangle_{t_s}\notag\\
+&+\frac{3\Sigma_0-3s-2\Delta_{D\pi}}{4M_{D_1}^2}\bigl\langle \bigl(\widetilde{\mathcal D}_1^{1/2} +2\widetilde{\mathcal D}_1^{3/2}\bigr)\bigr\rangle_{t_s}\notag\\
+&-\frac{\sigma_\pi\bigl[E_{D_1}(2\Delta_{D\pi}+\Sigma_0-s)+6\sqrt{s}X^2\bigr]}{4M_{D_1}^2X}\bigl\langle z\bigl(\widetilde{\mathcal D}_1^{1/2} +2\widetilde{\mathcal D}_1^{3/2}\bigr)\bigr\rangle_{t_s}\notag\\
+&+\frac{E_{D_1}\sqrt{s}\sigma_\pi^2}{2M_{D_1}^2}\bigl\langle z^{2}\bigl(\widetilde{\mathcal D}_1^{1/2} +2\widetilde{\mathcal D}_1^{3/2}\bigr)\bigr\rangle_{t_s}\Bigr\}.\label{eq:hat-M0-explicit}
+\end{align}
+
+The longitudinal-transverse combination defining $\mathcal M_1$ gives
+\begin{align}
+\widehat{\mathcal M}_1(s)={}&\frac{M_{D_1}^2E_{D_1}}{\sqrt{s}X^2}\bigl\langle \bigl(\mathcal D_0^{1/2} -\mathcal D_0^{3/2}\bigr)\bigr\rangle_{t_s}\notag\\
+&-\frac{2M_{D_1}^2}{\sqrt{s}\sigma_\pi X}\bigl\langle z\bigl(\mathcal D_0^{1/2} -\mathcal D_0^{3/2}\bigr)\bigr\rangle_{t_s}\notag\\
+&-\frac{3M_{D_1}^2E_{D_1}}{\sqrt{s}X^2}\bigl\langle z^{2}\bigl(\mathcal D_0^{1/2} -\mathcal D_0^{3/2}\bigr)\bigr\rangle_{t_s}\notag\\
+&-\frac{E_{D_1}(3s^2-4s\Sigma_0+\Sigma_0^2-4\Delta_{D_1\pi}\Delta_{D\pi})}{4M_{D_1}^2\sqrt{s}X^2}\bigl\langle \bigl(\mathcal D_1^{1/2} -\mathcal D_1^{3/2}\bigr)\bigr\rangle_{t_s}\notag\\
+&+\frac{3s^2-4s\Sigma_0+\Sigma_0^2-4\Delta_{D_1\pi}\Delta_{D\pi}-2E_{D_1}s^{3/2}\sigma_\pi^2}{2M_{D_1}^2\sqrt{s}\sigma_\pi X}\bigl\langle z\bigl(\mathcal D_1^{1/2} -\mathcal D_1^{3/2}\bigr)\bigr\rangle_{t_s}\notag\\
+&+\left[\frac{3E_{D_1}(3s^2-4s\Sigma_0+\Sigma_0^2-4\Delta_{D_1\pi}\Delta_{D\pi})}{4M_{D_1}^2\sqrt{s}X^2}+\frac{2s+E_{D_1}\sqrt{s}\sigma_\pi^2}{M_{D_1}^2}\right]\bigl\langle z^{2}\bigl(\mathcal D_1^{1/2} -\mathcal D_1^{3/2}\bigr)\bigr\rangle_{t_s}\notag\\
+&+\frac{\sqrt{s}\sigma_\pi(3E_{D_1}\sqrt{s}-2X^2)}{M_{D_1}^2X}\bigl\langle z^{3}\bigl(\mathcal D_1^{1/2} -\mathcal D_1^{3/2}\bigr)\bigr\rangle_{t_s}\notag\\
+&-\frac{3E_{D_1}\sqrt{s}\sigma_\pi^2}{M_{D_1}^2}\bigl\langle z^{4}\bigl(\mathcal D_1^{1/2} -\mathcal D_1^{3/2}\bigr)\bigr\rangle_{t_s}\notag\\
+&-\frac{E_{D_1}(2\Delta_{D\pi}+\Sigma_0-s)}{4\sqrt{s}X^2}\bigl\langle \bigl(\widetilde{\mathcal D}_1^{1/2} -\widetilde{\mathcal D}_1^{3/2}\bigr)\bigr\rangle_{t_s}\notag\\
+&+\frac{2\Delta_{D\pi}+3s-3\Sigma_0+E_{D_1}\sqrt{s}\sigma_\pi^2}{2\sqrt{s}\sigma_\pi X}\bigl\langle z\bigl(\widetilde{\mathcal D}_1^{1/2} -\widetilde{\mathcal D}_1^{3/2}\bigr)\bigr\rangle_{t_s}\notag\\
+&+\left[3+\frac{3E_{D_1}(2\Delta_{D\pi}+\Sigma_0-s)}{4\sqrt{s}X^2}\right]\bigl\langle z^{2}\bigl(\widetilde{\mathcal D}_1^{1/2} -\widetilde{\mathcal D}_1^{3/2}\bigr)\bigr\rangle_{t_s}\notag\\
+&-\frac{3E_{D_1}\sigma_\pi}{2X}\bigl\langle z^{3}\bigl(\widetilde{\mathcal D}_1^{1/2} -\widetilde{\mathcal D}_1^{3/2}\bigr)\bigr\rangle_{t_s}.\label{eq:hat-M1-explicit}
+\end{align}
+
+The transverse $P$-wave hat is
+\begin{align}
+\widehat{\widetilde{\mathcal M}}_1(s)={}&2\bigl\langle \bigl(\mathcal D_0^{1/2} -\mathcal D_0^{3/2}\bigr)\bigr\rangle_{t_s}\notag\\
+&-2\bigl\langle z^{2}\bigl(\mathcal D_0^{1/2} -\mathcal D_0^{3/2}\bigr)\bigr\rangle_{t_s}\notag\\
+&-\frac{3s^2-4s\Sigma_0+\Sigma_0^2-4\Delta_{D_1\pi}\Delta_{D\pi}}{2M_{D_1}^4}\bigl\langle \bigl(\mathcal D_1^{1/2} -\mathcal D_1^{3/2}\bigr)\bigr\rangle_{t_s}\notag\\
+&-\frac{2s^{3/2}X\sigma_\pi}{M_{D_1}^4}\bigl\langle z\bigl(\mathcal D_1^{1/2} -\mathcal D_1^{3/2}\bigr)\bigr\rangle_{t_s}\notag\\
+&+\frac{3s^2-4s\Sigma_0+\Sigma_0^2-4\Delta_{D_1\pi}\Delta_{D\pi}+4sX^2\sigma_\pi^2}{2M_{D_1}^4}\bigl\langle z^{2}\bigl(\mathcal D_1^{1/2} -\mathcal D_1^{3/2}\bigr)\bigr\rangle_{t_s}\notag\\
+&+\frac{2s^{3/2}X\sigma_\pi}{M_{D_1}^4}\bigl\langle z^{3}\bigl(\mathcal D_1^{1/2} -\mathcal D_1^{3/2}\bigr)\bigr\rangle_{t_s}\notag\\
+&-\frac{2sX^2\sigma_\pi^2}{M_{D_1}^4}\bigl\langle z^{4}\bigl(\mathcal D_1^{1/2} -\mathcal D_1^{3/2}\bigr)\bigr\rangle_{t_s}\notag\\
+&-\frac{2\Delta_{D\pi}+\Sigma_0-s}{2M_{D_1}^2}\bigl\langle \bigl(\widetilde{\mathcal D}_1^{1/2} -\widetilde{\mathcal D}_1^{3/2}\bigr)\bigr\rangle_{t_s}\notag\\
+&+\frac{\sqrt{s}X\sigma_\pi}{M_{D_1}^2}\bigl\langle z\bigl(\widetilde{\mathcal D}_1^{1/2} -\widetilde{\mathcal D}_1^{3/2}\bigr)\bigr\rangle_{t_s}\notag\\
+&+\frac{2\Delta_{D\pi}+\Sigma_0-s}{2M_{D_1}^2}\bigl\langle z^{2}\bigl(\widetilde{\mathcal D}_1^{1/2} -\widetilde{\mathcal D}_1^{3/2}\bigr)\bigr\rangle_{t_s}\notag\\
+&-\frac{\sqrt{s}X\sigma_\pi}{M_{D_1}^2}\bigl\langle z^{3}\bigl(\widetilde{\mathcal D}_1^{1/2} -\widetilde{\mathcal D}_1^{3/2}\bigr)\bigr\rangle_{t_s}.\label{eq:hat-Mtilde-explicit}
+\end{align}
+
+These expressions follow by applying the helicity projectors to the crossed
+form factors and then applying the same redefinitions as in
+\eqref{eq:poly-basis-s}:
+\begin{align}
+ \widehat{\mathcal M}_0(s)
+ &=\frac12\int dz\,\left[
+ \mathcal F_{A,s}^{(0),\mathrm{cross}}
+ -\frac{E_{D_1}\sigma_\pi}{X}z\mathcal F_{B,s}^{(0),\mathrm{cross}}
+ \right],\notag\\
+ \widehat{\mathcal M}_1(s)
+ &=\frac{3M_{D_1}^2}{4\sqrt{s}X\sigma_\pi}
+   \int dz\,z\mathcal F_{A,s}^{(1),\mathrm{cross}}
+ +\frac{3M_{D_1}^2E_{D_1}}{8\sqrt{s}X^2}
+   \int dz\,(1-3z^2)\mathcal F_{B,s}^{(1),\mathrm{cross}},\notag\\
+ \widehat{\widetilde{\mathcal M}}_1(s)
+ &=\frac34\int dz\,(1-z^2)\mathcal F_{B,s}^{(1),\mathrm{cross}}.
+ \label{eq:hat-s-redefined-projectors}
+\end{align}
+Each crossed-source term has its own continued contour. For example,
+substitution of $t=(\Sigma_0-s)/2-\sqrt{s}X\sigma_\pi z$ gives
+\begin{align}
+ t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}
+ ={}&-\frac{3s^2-4s\Sigma_0+\Sigma_0^2
+                  -4\Delta_{D_1\pi}\Delta_{D\pi}}4\notag\\
+ &-s^{3/2}X\sigma_\pi z+sX^2\sigma_\pi^2z^2.
+\end{align}
+Inserting this polynomial and the two linear coefficients of
+$\widetilde{\mathcal D}_1$ into the projectors, using the crossing factors
+$(\sqrt6/3,2\sqrt6/3)$ and $(-2/3,2/3)$, and combining the Bose-related
+$t$ and $u$ integrals produces the expressions above.
+The fourth angular moments arise from the quadratic crossed-channel
+coefficient multiplied by $1-z^2$ or $1-3z^2$; they do not require
+retaining a $D$-wave discontinuity. At vanishing $X$ or $\sigma_\pi$,
+the complete analytically continued expression must be treated with the
+endpoint prescription, rather than evaluating its separate singular terms.
+
+
+\subsection{Explicit $D\pi$ hat functions}
+\label{app:explicit-dpi-hats}
+For a $t$-channel projection, the crossed arguments in the original
+kinematic notation are
+\begin{align}
+ s(t,z_t)&=\frac12\left(\Sigma_0-t-
+ \frac{\Delta_{D_1\pi}\Delta_{D\pi}}{t}\right)+2p_tq_tz_t,\notag\\
+ u(t,z_t)&=\frac12\left(\Sigma_0-t+
+ \frac{\Delta_{D_1\pi}\Delta_{D\pi}}{t}\right)-2p_tq_tz_t.
+\end{align}
+The angular moments used below are
+\begin{align}
+ \langle z^nH\rangle_{s_t}(t)
+ &=\frac12\int dz_t\,z_t^nH(s(t,z_t)),\notag\\
+ \langle z^nH\rangle_{u_t}(t)
+ &=\frac12\int dz_t\,z_t^nH(u(t,z_t)).
+ \label{eq:hat-dpi-simple-moments}
+\end{align}
+Before continuation each integral runs from $z_t=-1$ to $z_t=1$;
+after continuation it follows the contour for its crossed argument
+specified in Sec.~\ref{sec:explicit-hat-contours}.
+All moments and kinematic factors in each equation below are evaluated at
+the displayed target $t$. The existing crossing coefficients are
+\begin{equation}
+ C_{t\leftarrow s}=\begin{pmatrix}\sqrt6/6&-1\\\sqrt6/6&1/2\end{pmatrix},
+ \qquad
+ C_{t\leftarrow u}=\begin{pmatrix}-1/3&4/3\\2/3&1/3\end{pmatrix},
+\end{equation}
+with rows $I=\tfrac12,\tfrac32$, and columns $0,1$ and
+$I'=\tfrac12,\tfrac32$, respectively. Consequently each of the following
+three expressions gives two hats, one for each value of $I$.
+
+\begin{align}
+\widehat{\mathcal D}_0^I(t)={}&
+\frac{C_{t\leftarrow s}^{I0}}2\left[
+ \left(1-\frac{E_\pi^{(t)}}{\sqrt t}\right)\langle\mathcal M_0\rangle_{s_t}
+ -\frac{E_{D_1}^{(t)}q_t}{p_t\sqrt t}\langle z\mathcal M_0\rangle_{s_t}
+ \right]\notag\\
+&+\frac{C_{t\leftarrow s}^{I1}}2\Bigg\{
+ \frac{\Sigma_0-3t+\Delta_{D_1\pi}\Delta_{D\pi}/t}{2M_{D_1}^2}
+ \left[\left(1-\frac{E_\pi^{(t)}}{\sqrt t}\right)
+       \langle\mathcal M_1\rangle_{s_t}
+ -\frac{E_{D_1}^{(t)}q_t}{p_t\sqrt t}\langle z\mathcal M_1\rangle_{s_t}\right]
+ \notag\\
+&\qquad-\frac{2p_tq_t}{M_{D_1}^2}
+ \left[\left(1-\frac{E_\pi^{(t)}}{\sqrt t}\right)
+       \langle z\mathcal M_1\rangle_{s_t}
+ -\frac{E_{D_1}^{(t)}q_t}{p_t\sqrt t}\langle z^2\mathcal M_1\rangle_{s_t}\right]
+ \notag\\
+&\qquad-\left(1+\frac{E_\pi^{(t)}}{\sqrt t}\right)
+       \langle\widetilde{\mathcal M}_1\rangle_{s_t}
+ -\frac{E_{D_1}^{(t)}q_t}{p_t\sqrt t}
+       \langle z\widetilde{\mathcal M}_1\rangle_{s_t}\Bigg\}\notag\\
+&+\sum_{I'=1/2,3/2}C_{t\leftarrow u}^{II'}\Bigg\{
+ -\frac{E_\pi^{(t)}}{\sqrt t}\langle\mathcal D_0^{I'}\rangle_{u_t}
+ -\frac{E_{D_1}^{(t)}q_t}{p_t\sqrt t}\langle z\mathcal D_0^{I'}\rangle_{u_t}
+ \notag\\
+&\quad-\frac{(\Sigma_0-t)(\Sigma_0-3t)+2\Delta_{D_1\pi}\Delta_{D\pi}
+                    -(\Delta_{D_1\pi}\Delta_{D\pi})^2/t^2}{4M_{D_1}^4}
+ \notag\\
+&\qquad\times\left[\frac{E_\pi^{(t)}}{\sqrt t}\langle\mathcal D_1^{I'}\rangle_{u_t}
+ +\frac{E_{D_1}^{(t)}q_t}{p_t\sqrt t}\langle z\mathcal D_1^{I'}\rangle_{u_t}\right]
+ \notag\\
+&\quad-\frac{2p_tq_t(t+\Delta_{D_1\pi}\Delta_{D\pi}/t)}{M_{D_1}^4}
+ \left[\frac{E_\pi^{(t)}}{\sqrt t}\langle z\mathcal D_1^{I'}\rangle_{u_t}
+ +\frac{E_{D_1}^{(t)}q_t}{p_t\sqrt t}\langle z^2\mathcal D_1^{I'}\rangle_{u_t}\right]
+ \notag\\
+&\quad+\frac{4p_t^2q_t^2}{M_{D_1}^4}
+ \left[\frac{E_\pi^{(t)}}{\sqrt t}\langle z^2\mathcal D_1^{I'}\rangle_{u_t}
+ +\frac{E_{D_1}^{(t)}q_t}{p_t\sqrt t}\langle z^3\mathcal D_1^{I'}\rangle_{u_t}\right]
+ \notag\\
+&\quad+\frac{\Sigma_0-t+\Delta_{D_1\pi}\Delta_{D\pi}/t}{2M_{D_1}^2}
+          \langle\widetilde{\mathcal D}_1^{I'}\rangle_{u_t}
+ -\frac{2p_tq_t}{M_{D_1}^2}\langle z\widetilde{\mathcal D}_1^{I'}\rangle_{u_t}
+ \notag\\
+&\quad-\frac{\Sigma_0-t+\Delta_{D_1\pi}\Delta_{D\pi}/t-2\Delta_{D\pi}}{4M_{D_1}^2}
+ \left[\frac{E_\pi^{(t)}}{\sqrt t}\langle\widetilde{\mathcal D}_1^{I'}\rangle_{u_t}
+ +\frac{E_{D_1}^{(t)}q_t}{p_t\sqrt t}\langle z\widetilde{\mathcal D}_1^{I'}\rangle_{u_t}\right]
+ \notag\\
+&\quad+\frac{p_tq_t}{M_{D_1}^2}
+ \left[\frac{E_\pi^{(t)}}{\sqrt t}\langle z\widetilde{\mathcal D}_1^{I'}\rangle_{u_t}
+ +\frac{E_{D_1}^{(t)}q_t}{p_t\sqrt t}\langle z^2\widetilde{\mathcal D}_1^{I'}\rangle_{u_t}\right]
+ \Bigg\}.
+\label{eq:hat-dpi-simple-D0}
+\end{align}
+
+\begin{align}
+\widehat{\mathcal D}_1^I(t)={}&\frac{3M_{D_1}^4}{8t p_tq_t}\Bigg\{
+ C_{t\leftarrow s}^{I0}\Bigg[
+ \left(1-\frac{E_\pi^{(t)}}{\sqrt t}\right)\langle z\mathcal M_0\rangle_{s_t}
+ +\frac{E_{D_1}^{(t)}q_t}{2p_t\sqrt t}
+  \left(\langle\mathcal M_0\rangle_{s_t}-3\langle z^2\mathcal M_0\rangle_{s_t}\right)
+ \Bigg]\notag\\
+&+C_{t\leftarrow s}^{I1}\Bigg[
+ \frac{\Sigma_0-3t+\Delta_{D_1\pi}\Delta_{D\pi}/t}{2M_{D_1}^2}
+ \Bigg\{\left(1-\frac{E_\pi^{(t)}}{\sqrt t}\right)\langle z\mathcal M_1\rangle_{s_t}
+ \notag\\
+&\qquad\qquad+\frac{E_{D_1}^{(t)}q_t}{2p_t\sqrt t}
+ \left(\langle\mathcal M_1\rangle_{s_t}-3\langle z^2\mathcal M_1\rangle_{s_t}\right)\Bigg\}
+ \notag\\
+&\quad-\frac{2p_tq_t}{M_{D_1}^2}
+ \Bigg\{\left(1-\frac{E_\pi^{(t)}}{\sqrt t}\right)\langle z^2\mathcal M_1\rangle_{s_t}
+ +\frac{E_{D_1}^{(t)}q_t}{2p_t\sqrt t}
+ \left(\langle z\mathcal M_1\rangle_{s_t}-3\langle z^3\mathcal M_1\rangle_{s_t}\right)\Bigg\}
+ \notag\\
+&\quad-\left(1+\frac{E_\pi^{(t)}}{\sqrt t}\right)
+       \langle z\widetilde{\mathcal M}_1\rangle_{s_t}
+ +\frac{E_{D_1}^{(t)}q_t}{2p_t\sqrt t}
+ \left(\langle\widetilde{\mathcal M}_1\rangle_{s_t}
+       -3\langle z^2\widetilde{\mathcal M}_1\rangle_{s_t}\right)\Bigg]
+ \notag\\
+&+\sum_{I'=1/2,3/2}C_{t\leftarrow u}^{II'}\Bigg[
+ -\frac{2E_\pi^{(t)}}{\sqrt t}\langle z\mathcal D_0^{I'}\rangle_{u_t}
+ +\frac{E_{D_1}^{(t)}q_t}{p_t\sqrt t}
+ \left(\langle\mathcal D_0^{I'}\rangle_{u_t}-3\langle z^2\mathcal D_0^{I'}\rangle_{u_t}\right)
+ \notag\\
+&\quad+\frac{(\Sigma_0-t)(\Sigma_0-3t)+2\Delta_{D_1\pi}\Delta_{D\pi}
+                    -(\Delta_{D_1\pi}\Delta_{D\pi})^2/t^2}{4M_{D_1}^4}
+ \notag\\
+&\qquad\times\Bigg\{ -\frac{2E_\pi^{(t)}}{\sqrt t}\langle z\mathcal D_1^{I'}\rangle_{u_t}
+ +\frac{E_{D_1}^{(t)}q_t}{p_t\sqrt t}
+ \left(\langle\mathcal D_1^{I'}\rangle_{u_t}-3\langle z^2\mathcal D_1^{I'}\rangle_{u_t}\right)\Bigg\}
+ \notag\\
+&\quad+\frac{2p_tq_t(t+\Delta_{D_1\pi}\Delta_{D\pi}/t)}{M_{D_1}^4}
+ \Bigg\{ -\frac{2E_\pi^{(t)}}{\sqrt t}\langle z^2\mathcal D_1^{I'}\rangle_{u_t}
+ \notag\\
+&\qquad\qquad+\frac{E_{D_1}^{(t)}q_t}{p_t\sqrt t}
+ \left(\langle z\mathcal D_1^{I'}\rangle_{u_t}-3\langle z^3\mathcal D_1^{I'}\rangle_{u_t}\right)\Bigg\}
+ \notag\\
+&\quad-\frac{4p_t^2q_t^2}{M_{D_1}^4}
+ \Bigg\{ -\frac{2E_\pi^{(t)}}{\sqrt t}\langle z^3\mathcal D_1^{I'}\rangle_{u_t}
+ +\frac{E_{D_1}^{(t)}q_t}{p_t\sqrt t}
+ \left(\langle z^2\mathcal D_1^{I'}\rangle_{u_t}-3\langle z^4\mathcal D_1^{I'}\rangle_{u_t}\right)\Bigg\}
+ \notag\\
+&\quad+\frac{\Sigma_0-t+\Delta_{D_1\pi}\Delta_{D\pi}/t-2\Delta_{D\pi}}{2M_{D_1}^2}
+ \Bigg\{-\frac{E_\pi^{(t)}}{\sqrt t}\langle z\widetilde{\mathcal D}_1^{I'}\rangle_{u_t}
+ \notag\\
+&\qquad\qquad+\frac{E_{D_1}^{(t)}q_t}{2p_t\sqrt t}
+ \left(\langle\widetilde{\mathcal D}_1^{I'}\rangle_{u_t}
+ -3\langle z^2\widetilde{\mathcal D}_1^{I'}\rangle_{u_t}\right)\Bigg\}
+ \notag\\
+&\quad-\frac{2p_tq_t}{M_{D_1}^2}
+ \Bigg\{-\frac{E_\pi^{(t)}}{\sqrt t}\langle z^2\widetilde{\mathcal D}_1^{I'}\rangle_{u_t}
+ +\frac{E_{D_1}^{(t)}q_t}{2p_t\sqrt t}
+ \left(\langle z\widetilde{\mathcal D}_1^{I'}\rangle_{u_t}
+ -3\langle z^3\widetilde{\mathcal D}_1^{I'}\rangle_{u_t}\right)\Bigg\}
+ \notag\\
+&\quad+\frac{\Sigma_0-t+\Delta_{D_1\pi}\Delta_{D\pi}/t}{M_{D_1}^2}
+       \langle z\widetilde{\mathcal D}_1^{I'}\rangle_{u_t}
+ -\frac{4p_tq_t}{M_{D_1}^2}\langle z^2\widetilde{\mathcal D}_1^{I'}\rangle_{u_t}
+ \Bigg]\Bigg\}.
+\label{eq:hat-dpi-simple-D1}
+\end{align}
+
+\begin{align}
+\widehat{\widetilde{\mathcal D}}_1^I(t)={}&\frac{3M_{D_1}^2}{4t}\Bigg\{
+ C_{t\leftarrow s}^{I0}
+ \left(\langle\mathcal M_0\rangle_{s_t}-\langle z^2\mathcal M_0\rangle_{s_t}\right)
+ \notag\\
+&+C_{t\leftarrow s}^{I1}\Bigg[
+ \frac{\Sigma_0-3t+\Delta_{D_1\pi}\Delta_{D\pi}/t}{2M_{D_1}^2}
+ \left(\langle\mathcal M_1\rangle_{s_t}-\langle z^2\mathcal M_1\rangle_{s_t}\right)
+ \notag\\
+&\quad-\frac{2p_tq_t}{M_{D_1}^2}
+ \left(\langle z\mathcal M_1\rangle_{s_t}-\langle z^3\mathcal M_1\rangle_{s_t}\right)
+ +\langle\widetilde{\mathcal M}_1\rangle_{s_t}
+ -\langle z^2\widetilde{\mathcal M}_1\rangle_{s_t}\Bigg]\notag\\
+&+\sum_{I'=1/2,3/2}C_{t\leftarrow u}^{II'}\Bigg[
+ 2\left(\langle\mathcal D_0^{I'}\rangle_{u_t}-\langle z^2\mathcal D_0^{I'}\rangle_{u_t}\right)
+ \notag\\
+&\quad+\frac{(\Sigma_0-t)(\Sigma_0-3t)+2\Delta_{D_1\pi}\Delta_{D\pi}
+                    -(\Delta_{D_1\pi}\Delta_{D\pi})^2/t^2}{2M_{D_1}^4}
+ \left(\langle\mathcal D_1^{I'}\rangle_{u_t}-\langle z^2\mathcal D_1^{I'}\rangle_{u_t}\right)
+ \notag\\
+&\quad+\frac{4p_tq_t(t+\Delta_{D_1\pi}\Delta_{D\pi}/t)}{M_{D_1}^4}
+ \left(\langle z\mathcal D_1^{I'}\rangle_{u_t}-\langle z^3\mathcal D_1^{I'}\rangle_{u_t}\right)
+ \notag\\
+&\quad-\frac{8p_t^2q_t^2}{M_{D_1}^4}
+ \left(\langle z^2\mathcal D_1^{I'}\rangle_{u_t}-\langle z^4\mathcal D_1^{I'}\rangle_{u_t}\right)
+ \notag\\
+&\quad+\frac{\Sigma_0-t+\Delta_{D_1\pi}\Delta_{D\pi}/t-2\Delta_{D\pi}}{2M_{D_1}^2}
+ \left(\langle\widetilde{\mathcal D}_1^{I'}\rangle_{u_t}
+       -\langle z^2\widetilde{\mathcal D}_1^{I'}\rangle_{u_t}\right)
+ \notag\\
+&\quad-\frac{2p_tq_t}{M_{D_1}^2}
+ \left(\langle z\widetilde{\mathcal D}_1^{I'}\rangle_{u_t}
+       -\langle z^3\widetilde{\mathcal D}_1^{I'}\rangle_{u_t}\right)
+ \Bigg]\Bigg\}.
+\label{eq:hat-dpi-simple-Dtilde}
+\end{align}
+
+These results follow by applying the original helicity projections and
+then the same linear transformations as in \eqref{eq:poly-basis-dpi}.
+In particular, the longitudinal and transverse pieces both enter
+$\widehat{\mathcal D}_1^I$; its transverse contribution produces the
+combinations $\langle H\rangle-3\langle z^2H\rangle$ above. No moments
+higher than $z^4$ are needed, and no additional parameters were introduced.
+
+For a $u$-channel target, replace $t\to u$ and exchange the crossed labels
+$s_t\to s_u$, $u_t\to t_u$ in these same expressions.
+Under the pion exchange, $z_u=z_t$ while the crossed form factors satisfy
+$\mathcal F_{A,u}^{I,\mathrm{cross}}=\mathcal F_{A,t}^{I,\mathrm{cross}}$
+and $\mathcal F_{B,u}^{I,\mathrm{cross}}=-\mathcal F_{B,t}^{I,\mathrm{cross}}$
+after relabelling. This compensates the interchange of
+$\mathcal F_+$ and $\mathcal F_-$ in the $u$-channel helicity projections.
+Thus the Bose-identified $u$-channel hats are the same six scalar functions;
+there is no additional $(-1)^J$ factor. The contours must be relabelled with
+the same continuation, rather than chosen independently.
+
+\subsection{Checks of the explicit expressions}
+The displayed moment coefficients were checked by exact polynomial
+expansion against the reduced-helicity projectors: 40 symbolic identities
+vanish, including direct-channel normalization and the $t/u$ exchange.
+For complex polynomial-plus-logarithm test SVFs with independent rim
+values, 114 numerical comparisons with the original helicity-projector
+implementation across the contour regimes agree within
+$8.4\times10^{-15}$ in scaled difference.
+An independent test, using $H(x)=\log(1-x/x_{\rm th})$ and analytic
+antiderivatives for all moments $n=0,\ldots,4$, verifies the finite-clearance
+contours to $4.7\times10^{-12}$ over 48 regulator/waypoint/regime cases.
+The legal egg-border route agrees with the same primitives using extended
+precision; the forbidden straight chord does not. These tests verify the
+angular algebra and continuation, not convergence of the full iterated
+KT solution or a fit to data.
+\end{document}

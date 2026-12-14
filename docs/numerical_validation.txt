@@ -1,0 +1,143 @@
+KT BASIS RECOMPUTATION AND FITTING DIAGNOSTICS
+
+Angular API audit (18 November 2026)
+------------------------------------
+The active BasisSystem polynomial projectors match the explicit angular-average
+appendix. It already uses the parent mass squared + i epsilon, factorized roots,
+separate source contours, and analytic SVF evaluation. Its four targeted contour
+and projection tests passed in the audit.
+
+The older angular_averages.hat_s/t/u paths have separate known defects:
+* An automatic L'Hopital fallback near |lambda| <= 1e-3 assumes that a
+  pseudothreshold singularity is removable. A logarithmic crossed-cut test
+  instead has a genuine singularity; the fallback gives a relative error
+  about 0.9986 at |s-a_s| = 1e-5 GeV^2.
+* Exactly at q_c, source_contour_grid returns side 0 instead of the upper rim.
+  A logarithmic zeroth moment then loses an imaginary part of -pi.
+* Exactly at the s-channel q_d, an odd 81-point straight quadrature hits the
+  crossed threshold and produces a nonfinite logarithmic test value.
+
+Reproduce these diagnostics with
+  python docs/theory/angular_averages/audit_legacy_contours.py
+The active BasisSystem bypasses these older contours and basis transformations.
+The November 18 organization centralized crossing matrices and clarified module
+roles; it did not alter or repair those numerical algorithms. A later numerical
+change should correct these helpers if retained, add an independent explicit-
+moment comparison for the active finite-epsilon solver, and address the active
+solver's pseudothreshold convergence problem described below.
+
+The active I=1/2 Dpi P wave is the notebook D* model, with the common project
+D/pion masses. I=3/2 P remains zero. The mass convention is provisional;
+see dpi_pwave_input.txt. All nine SVFs and twelve retained subtraction
+directions are stored. A retained direction is not automatically a measured
+or algebraically independent physical parameter.
+
+Numerical changes
+-----------------
+* Contours use a straight segment when it is homotopic to the original V
+  without crossing the cut. Otherwise they pass below threshold, with
+  geometric subdivision near cut approaches and the D* structure.
+* The collocation grid now resolves the images of the D* resonance under
+  the crossed-channel endpoint maps. At epsilon=0.01 GeV^2 the s features
+  are near 0.14595 and 0.18592 GeV^2. Their widths follow both the parent
+  regulator and the phase-derived local resonance width.
+* Cauchy interval averages use a small-interval series, avoiding cancellation
+  for the very narrow phase rotation. Omnes functions integrate phase
+  increments. Sparse interpolation and the equal t/u s-channel projections
+  avoid repeated work without changing the equations.
+* New calculations default to analytic integration of a natural cubic spline
+  of the driving density. Linear interpolation remains selectable and is
+  restored for historical archives. This interpolates densities on the real
+  dispersion contour, not SVFs at complex angular arguments. Independent
+  quadrature tests cover complex arguments, principal values, and rim jumps.
+* Old archives retain their original sampling policy on load. New archives
+  capture physics-source hashes at module import, rather than after a run.
+
+Validation conventions
+----------------------
+compare-bases checks SVFs, continued form factors, and physical helicities
+for all six charge channels. The physical diagnostic uses real external
+kinematics and finite-epsilon SVFs. It samples the Dalitz interior and both
+D* bands, and checks coherent intensity mixtures. It does not perform an
+epsilon extrapolation. Full numerical reports are in
+output/kt_basis_dstar/comparisons/ and the basis archive JSON files.
+
+Measured convergence (2026-11-05)
+---------------------------------
+At epsilon=0.04 GeV^2 with linear densities, grid 128 -> 256 changes sampled
+basis helicities by at most 0.92% in the interior and 0.18% on the D* bands.
+Angular 24 -> 36, phase 1400 -> 2800, and contour-clearance changes have much
+smaller effects. This is the retained software-fitting benchmark.
+
+At epsilon=0.01 with cubic densities and mapped resonance grids, nominal
+grid 128 -> 256 still changes interior helicities by 6.61% (D* bands: 0.21%).
+At epsilon=0.005, nominal grid 64 -> 128 changes them by 350% (bands: 32%).
+These grid-size labels are base counts; additional clustered points increase
+the actual matrix size. Regulator comparisons using these unresolved grids
+cannot be interpreted as the physical epsilon dependence.
+At epsilon=0.01 and grid 128, angular points 12 -> 24 change interior
+helicities by only 4.6e-8 (D* bands: 3.2e-9). Angular quadrature is therefore
+well controlled in this comparison; it does not explain the grid sensitivity.
+
+The linear-system residuals are small, but that only tests the discretized
+equations. Sampled off-grid density defects below 1% also failed to guarantee
+stable reconstructed amplitudes. The physical epsilon limit remains open;
+no saved archive is marked ready for experimental fitting. Further progress
+requires controlling the near-pseudothreshold interpolation/cancellation,
+with the independently checked angular resolution retained.
+
+An isolated test density (a-x)^(-5/2), with
+a=(sqrt(M_D1^2+i epsilon)-M_D)^2, illustrates the difficulty. At epsilon=0.01
+on the finest saved grid, interpolating this density changes its Cauchy
+integral by 17.3%. Analytic spline integration agrees with independent
+32-point-per-interval Gauss quadrature of the same spline to 1.7e-11. The
+failure in this test is therefore the interpolation of the singular density,
+not the Cauchy-integration formula. This diagnostic does not measure the
+actual KT-amplitude error. Reproduce it with
+dpipi.validation.pseudothreshold_interpolation_probe(BasisResult.load(path)).
+The results are in pseudothreshold_interpolation_probe.json beside the bases.
+
+The next numerical step is to derive and isolate the leading pseudothreshold
+terms, integrate those terms analytically, and interpolate the regular
+remainder. Validate that treatment on known singular densities before a new
+coupled solve, then repeat fixed-epsilon grid checks and epsilon reduction.
+This singular-term treatment has not been implemented in the current solver.
+
+Finite-epsilon fitting diagnostic
+---------------------------------
+The toy_fit_validated directory uses the epsilon=0.04, grid-256 benchmark,
+one ideal unpolarized D10_to_D0_pip_pim sample, and 100000 events. It assumes
+real coefficients solely for this diagnostic. The overall shape scale/sign
+is fixed by reporting c[0]=1. Coefficient balancing is recorded in the report.
+
+The bin matrices store all interference terms and use ds dt quadrature
+resolving both D* bands. Reusing intensity_cache.npz requires no amplitude
+evaluation or KT solve. The fitter works in Gram-orthonormal amplitude
+coordinates and uses 32 independent starts. The noiseless Asimov test and
+three fluctuated multinomial samples test the numerical pipeline.
+
+The noiseless fit recovers the injected balanced real coefficients to relative
+error 1.5e-7 and bin probabilities to absolute error 2.1e-11. All three noisy
+fits converge to likelihoods better than the injected point. This tests the
+implementation, not physical completeness or unbiased parameter inference.
+
+Individual coefficients fluctuate strongly along weak directions, even
+when spectra agree. The weakest local Fisher direction is mainly a
+combination of the two D0_half subtraction coefficients, in the recorded
+balanced convention. Its eigenvalue changes by about 0.5% between the
+grid-128 and grid-256 benchmarks at epsilon=0.04. This is evidence of weak
+information in this particular test, not proof of an exact gauge relation.
+Local Fisher errors are not global confidence intervals in this nonlinear
+problem. No parameters have been deleted.
+
+This is not an experimental fit: no production polarization, acceptance,
+resolution, background, or D* veto is included. Real data fitting still
+requires these inputs and a controlled physical regulator limit.
+
+Historical calculations
+-----------------------
+output/kt_basis/ preserves the constant-pi P-wave calculation.
+The initial non-refined D* runs remain under output/kt_basis_dstar/ for
+comparison. Names stable_* denote the revised evaluator; they do not assert
+that the physical epsilon limit has been reached. See that directory's
+README.txt and summary.json for the final numerical status of this study.

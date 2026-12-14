@@ -1,0 +1,23 @@
+{
+  "checks": {
+    "Q expansion": true,
+    "R expansion": true,
+    "S expansion": true,
+    "hat0 source0 all polynomial coefficients": true,
+    "hat0 source1 all polynomial coefficients": true,
+    "hat0 source2 all polynomial coefficients": true,
+    "hat1 source0 all polynomial coefficients": true,
+    "hat1 source1 all polynomial coefficients": true,
+    "hat1 source2 all polynomial coefficients": true,
+    "hat2 source0 all polynomial coefficients": true,
+    "hat2 source1 all polynomial coefficients": true,
+    "hat2 source2 all polynomial coefficients": true,
+    "Mtilde transverse normalization": true,
+    "M1 mixed projector normalization": true,
+    "direct M0 identity": true,
+    "direct M1 identity": true,
+    "direct Mtilde identity": true
+  },
+  "passed": 17,
+  "failed": 0
+}

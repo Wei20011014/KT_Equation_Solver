@@ -1,0 +1,22 @@
+Revision completed 10 November 2026.
+Final PDF: 47 pages. Standalone LaTeX source matches the final PDF build.
+Requested masses, form-factor notation, and source-note kinematic symbols checked.
+Explicit original Section 4.4 S/P form-factor expansions precede imaginary-part truncations.
+Kinematic/isospin setup chapters removed; required coefficient algebra and crossing insertions retained.
+Original D1Dpipi.pdf SHA256 unchanged (see layout_check.json).
+
+Independent math checks passed:
+- Original Section 4.4 helicity expansions versus reconstructed channel spectra.
+- Numerical crossing signs and all 40 generated channel representations.
+- General-n kernel identities and exact signed polynomial remainders.
+- All 102 generated slice terms at each of n=2,3,4.
+- Four final LaTeX expressions versus generated common representations.
+- Bose parity and inverse map for the six subtraction coefficients.
+See algebra_audit.log and the two rerunnable check scripts.
+
+Visual review passed for every page. Pages 11-47 of the final revision are
+pixel-identical above the footer to the corresponding previously reviewed pages.
+Final pages 1-12 were additionally reviewed after the last pagination changes.
+No clipping, missing glyphs, equation-number overlap, or unresolved references found.
+Short split spectral definitions were kept together before final rendering.
+No overfull/underfull boxes or unresolved references in the final LaTeX log.

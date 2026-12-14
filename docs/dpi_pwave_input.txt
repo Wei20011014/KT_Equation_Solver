@@ -1,0 +1,62 @@
+D-pi P-wave input: notebook integration
+=====================================
+
+Source: notebooks/DPi_Pwave.ipynb, code cells 0-1. Its cell sources match the
+user-supplied DPi_Pwave.ipynb. Reference code is unchanged; stored notebook
+outputs are cleared for publication.
+Implementation: dpipi/phases/dpi_pwave.py, DStarPWave.
+
+Model and phase
+---------------
+The notebook supplies a dressed D* propagator and a positive real barrier
+factor. We use it as a resonance-dominance model of the elastic I=1/2 P-wave
+phase, not as a new determination of a complete D-pi scattering amplitude.
+
+  denominator(t) = t - m_star^2 + m_star*SigmaDstar(t)
+  SigmaDstar(t) = g^2 [3 Sigma1(t) - Re Sigma1(m_star^2)]/(2 m_star^2)
+  amplitude(t) = 1/[denominator(t) sqrt(1+q(t)^2/q0^2)]
+  delta(t) = arg[-amplitude(t)] = atan2(Im denominator, -Re denominator)
+
+The phase branch starts at zero and crosses pi/2 at the real zero of
+Re denominator. Adding pi to the notebook's plotted amplitude argument fixes
+this branch. The notebook's subtraction, factor of three, g=4.877, q0=0.5 GeV,
+m_star=2.008565 GeV, and loop prescription t+i*1e-9 GeV^2 are preserved.
+The phase crossing mass is therefore not exactly the parameter m_star.
+The loop prescription is distinct from the parent-mass KT regulator.
+
+The input is evaluated to 2.4 GeV, then smoothly continued to pi at 3.5 GeV,
+with a constant tail integrated to infinity. A sinh-spaced grid resolves the
+resonance, in addition to the ordinary phase grid. The resulting scalar Omnes
+function is normalized at zero and shared by both I=1/2 P-wave helicities.
+There is no first-sheet threshold pole from a constant-pi approximation.
+The notebook supplies no I=3/2 P wave; that phase remains zero and Omega=1.
+
+Mass choice: provisional, explicitly selected by the user
+---------------------------------------------------------
+Use the common KT masses m_D=1.867 GeV and m_pi=0.13957039 GeV so that the
+phase threshold and the angular/dispersive kinematics agree. Keep this choice
+on the discussion list; it has a substantial effect on the very narrow peak.
+The class defaults retain notebook masses so both conventions can be compared.
+
+                                  Notebook masses       Common KT masses
+m_D [GeV]                         1.86725               1.867
+m_pi [GeV]                        0.13804               0.13957039
+phase pi/2 crossing [GeV]          2.0087427301          2.0086718534
+local denominator width [keV]      20.2805               9.72291
+
+The last row is Im denominator/(sqrt(t)*|d Re denominator/dt|) at the phase
+crossing, not an experimental width measurement or a complex pole extraction.
+Revisit the mass convention and its effect on the phase/Omnes input before
+making a physical fit. The notebook mass-subtraction convention is also
+recorded explicitly above rather than silently replaced by a different one.
+
+Validation and scope
+--------------------
+Tests compare the complex amplitude directly to the original notebook code,
+including around the narrow resonance, for both mass conventions. They check
+the phase branch, threshold value, grid refinement, Omnes normalization and
+boundary phase, and integration into the nine-SVF factory.
+The active factory and plot-omnes command use this model. The older solver
+is preserved in Git history and local archives. Existing older KT bases retain
+their recorded constant-pi input; recomputing the Omnes plots does not update
+those basis solutions.

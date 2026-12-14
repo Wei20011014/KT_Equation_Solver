@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "method": "Actual delivered LaTeX RHS parsed, including powers and isospin weights; coefficients of all independent angular averages compared exactly with original audited projector polynomials.",
+  "checks": {
+    "eq:hat-M0-explicit": {
+      "all_independent_moment_coefficients_match": true,
+      "residuals": []
+    },
+    "eq:hat-M1-explicit": {
+      "all_independent_moment_coefficients_match": true,
+      "residuals": []
+    },
+    "eq:hat-Mtilde-explicit": {
+      "all_independent_moment_coefficients_match": true,
+      "residuals": []
+    }
+  }
+}

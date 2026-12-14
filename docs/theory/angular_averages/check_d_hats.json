@@ -1,0 +1,32 @@
+{
+  "checks": {
+    "L0": "0",
+    "L1": "0",
+    "L2": "0",
+    "P0": "0",
+    "P1": "0",
+    "P2": "0",
+    "R0": "0",
+    "R1": "0",
+    "R2": "0",
+    "helicity D0": "0",
+    "helicity D1": "0",
+    "helicity Dt": "0",
+    "direct D0": "0",
+    "direct D1": "0",
+    "direct Dt": "0",
+    "affine l": "0",
+    "affine q": "0",
+    "affine r": "0",
+    "affine v": "0",
+    "exchange FA": "0",
+    "exchange FB": "0",
+    "exchange u longitudinal": "0",
+    "exchange u transverse": "0"
+  },
+  "all_zero": true,
+  "count": 23,
+  "maximum_angular_moment": 4,
+  "six_Dpi_hats": true,
+  "u_target_hats_identical": true
+}

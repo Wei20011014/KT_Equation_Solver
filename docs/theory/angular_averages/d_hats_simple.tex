@@ -1,0 +1,208 @@
+\subsection{Explicit $D\pi$ hat functions}
+\label{app:explicit-dpi-hats}
+For a $t$-channel projection, the crossed arguments in the original
+kinematic notation are
+\begin{align}
+ s(t,z_t)&=\frac12\left(\Sigma_0-t-
+ \frac{\Delta_{D_1\pi}\Delta_{D\pi}}{t}\right)+2p_tq_tz_t,\notag\\
+ u(t,z_t)&=\frac12\left(\Sigma_0-t+
+ \frac{\Delta_{D_1\pi}\Delta_{D\pi}}{t}\right)-2p_tq_tz_t.
+\end{align}
+The angular moments used below are
+\begin{align}
+ \langle z^nH\rangle_{s_t}(t)
+ &=\frac12\int dz_t\,z_t^nH(s(t,z_t)),\notag\\
+ \langle z^nH\rangle_{u_t}(t)
+ &=\frac12\int dz_t\,z_t^nH(u(t,z_t)).
+ \label{eq:hat-dpi-simple-moments}
+\end{align}
+Before continuation each integral runs from $z_t=-1$ to $z_t=1$;
+after continuation it follows the contour for its crossed argument
+specified in Sec.~\ref{sec:explicit-hat-contours}.
+All moments and kinematic factors in each equation below are evaluated at
+the displayed target $t$. The existing crossing coefficients are
+\begin{equation}
+ C_{t\leftarrow s}=\begin{pmatrix}\sqrt6/6&-1\\\sqrt6/6&1/2\end{pmatrix},
+ \qquad
+ C_{t\leftarrow u}=\begin{pmatrix}-1/3&4/3\\2/3&1/3\end{pmatrix},
+\end{equation}
+with rows $I=\tfrac12,\tfrac32$, and columns $0,1$ and
+$I'=\tfrac12,\tfrac32$, respectively. Consequently each of the following
+three expressions gives two hats, one for each value of $I$.
+
+\begin{align}
+\widehat{\mathcal D}_0^I(t)={}&
+\frac{C_{t\leftarrow s}^{I0}}2\left[
+ \left(1-\frac{E_\pi^{(t)}}{\sqrt t}\right)\langle\mathcal M_0\rangle_{s_t}
+ -\frac{E_{D_1}^{(t)}q_t}{p_t\sqrt t}\langle z\mathcal M_0\rangle_{s_t}
+ \right]\notag\\
+&+\frac{C_{t\leftarrow s}^{I1}}2\Bigg\{
+ \frac{\Sigma_0-3t+\Delta_{D_1\pi}\Delta_{D\pi}/t}{2M_{D_1}^2}
+ \left[\left(1-\frac{E_\pi^{(t)}}{\sqrt t}\right)
+       \langle\mathcal M_1\rangle_{s_t}
+ -\frac{E_{D_1}^{(t)}q_t}{p_t\sqrt t}\langle z\mathcal M_1\rangle_{s_t}\right]
+ \notag\\
+&\qquad-\frac{2p_tq_t}{M_{D_1}^2}
+ \left[\left(1-\frac{E_\pi^{(t)}}{\sqrt t}\right)
+       \langle z\mathcal M_1\rangle_{s_t}
+ -\frac{E_{D_1}^{(t)}q_t}{p_t\sqrt t}\langle z^2\mathcal M_1\rangle_{s_t}\right]
+ \notag\\
+&\qquad-\left(1+\frac{E_\pi^{(t)}}{\sqrt t}\right)
+       \langle\widetilde{\mathcal M}_1\rangle_{s_t}
+ -\frac{E_{D_1}^{(t)}q_t}{p_t\sqrt t}
+       \langle z\widetilde{\mathcal M}_1\rangle_{s_t}\Bigg\}\notag\\
+&+\sum_{I'=1/2,3/2}C_{t\leftarrow u}^{II'}\Bigg\{
+ -\frac{E_\pi^{(t)}}{\sqrt t}\langle\mathcal D_0^{I'}\rangle_{u_t}
+ -\frac{E_{D_1}^{(t)}q_t}{p_t\sqrt t}\langle z\mathcal D_0^{I'}\rangle_{u_t}
+ \notag\\
+&\quad-\frac{(\Sigma_0-t)(\Sigma_0-3t)+2\Delta_{D_1\pi}\Delta_{D\pi}
+                    -(\Delta_{D_1\pi}\Delta_{D\pi})^2/t^2}{4M_{D_1}^4}
+ \notag\\
+&\qquad\times\left[\frac{E_\pi^{(t)}}{\sqrt t}\langle\mathcal D_1^{I'}\rangle_{u_t}
+ +\frac{E_{D_1}^{(t)}q_t}{p_t\sqrt t}\langle z\mathcal D_1^{I'}\rangle_{u_t}\right]
+ \notag\\
+&\quad-\frac{2p_tq_t(t+\Delta_{D_1\pi}\Delta_{D\pi}/t)}{M_{D_1}^4}
+ \left[\frac{E_\pi^{(t)}}{\sqrt t}\langle z\mathcal D_1^{I'}\rangle_{u_t}
+ +\frac{E_{D_1}^{(t)}q_t}{p_t\sqrt t}\langle z^2\mathcal D_1^{I'}\rangle_{u_t}\right]
+ \notag\\
+&\quad+\frac{4p_t^2q_t^2}{M_{D_1}^4}
+ \left[\frac{E_\pi^{(t)}}{\sqrt t}\langle z^2\mathcal D_1^{I'}\rangle_{u_t}
+ +\frac{E_{D_1}^{(t)}q_t}{p_t\sqrt t}\langle z^3\mathcal D_1^{I'}\rangle_{u_t}\right]
+ \notag\\
+&\quad+\frac{\Sigma_0-t+\Delta_{D_1\pi}\Delta_{D\pi}/t}{2M_{D_1}^2}
+          \langle\widetilde{\mathcal D}_1^{I'}\rangle_{u_t}
+ -\frac{2p_tq_t}{M_{D_1}^2}\langle z\widetilde{\mathcal D}_1^{I'}\rangle_{u_t}
+ \notag\\
+&\quad-\frac{\Sigma_0-t+\Delta_{D_1\pi}\Delta_{D\pi}/t-2\Delta_{D\pi}}{4M_{D_1}^2}
+ \left[\frac{E_\pi^{(t)}}{\sqrt t}\langle\widetilde{\mathcal D}_1^{I'}\rangle_{u_t}
+ +\frac{E_{D_1}^{(t)}q_t}{p_t\sqrt t}\langle z\widetilde{\mathcal D}_1^{I'}\rangle_{u_t}\right]
+ \notag\\
+&\quad+\frac{p_tq_t}{M_{D_1}^2}
+ \left[\frac{E_\pi^{(t)}}{\sqrt t}\langle z\widetilde{\mathcal D}_1^{I'}\rangle_{u_t}
+ +\frac{E_{D_1}^{(t)}q_t}{p_t\sqrt t}\langle z^2\widetilde{\mathcal D}_1^{I'}\rangle_{u_t}\right]
+ \Bigg\}.
+\label{eq:hat-dpi-simple-D0}
+\end{align}
+
+\begin{align}
+\widehat{\mathcal D}_1^I(t)={}&\frac{3M_{D_1}^4}{8t p_tq_t}\Bigg\{
+ C_{t\leftarrow s}^{I0}\Bigg[
+ \left(1-\frac{E_\pi^{(t)}}{\sqrt t}\right)\langle z\mathcal M_0\rangle_{s_t}
+ +\frac{E_{D_1}^{(t)}q_t}{2p_t\sqrt t}
+  \left(\langle\mathcal M_0\rangle_{s_t}-3\langle z^2\mathcal M_0\rangle_{s_t}\right)
+ \Bigg]\notag\\
+&+C_{t\leftarrow s}^{I1}\Bigg[
+ \frac{\Sigma_0-3t+\Delta_{D_1\pi}\Delta_{D\pi}/t}{2M_{D_1}^2}
+ \Bigg\{\left(1-\frac{E_\pi^{(t)}}{\sqrt t}\right)\langle z\mathcal M_1\rangle_{s_t}
+ \notag\\
+&\qquad\qquad+\frac{E_{D_1}^{(t)}q_t}{2p_t\sqrt t}
+ \left(\langle\mathcal M_1\rangle_{s_t}-3\langle z^2\mathcal M_1\rangle_{s_t}\right)\Bigg\}
+ \notag\\
+&\quad-\frac{2p_tq_t}{M_{D_1}^2}
+ \Bigg\{\left(1-\frac{E_\pi^{(t)}}{\sqrt t}\right)\langle z^2\mathcal M_1\rangle_{s_t}
+ +\frac{E_{D_1}^{(t)}q_t}{2p_t\sqrt t}
+ \left(\langle z\mathcal M_1\rangle_{s_t}-3\langle z^3\mathcal M_1\rangle_{s_t}\right)\Bigg\}
+ \notag\\
+&\quad-\left(1+\frac{E_\pi^{(t)}}{\sqrt t}\right)
+       \langle z\widetilde{\mathcal M}_1\rangle_{s_t}
+ +\frac{E_{D_1}^{(t)}q_t}{2p_t\sqrt t}
+ \left(\langle\widetilde{\mathcal M}_1\rangle_{s_t}
+       -3\langle z^2\widetilde{\mathcal M}_1\rangle_{s_t}\right)\Bigg]
+ \notag\\
+&+\sum_{I'=1/2,3/2}C_{t\leftarrow u}^{II'}\Bigg[
+ -\frac{2E_\pi^{(t)}}{\sqrt t}\langle z\mathcal D_0^{I'}\rangle_{u_t}
+ +\frac{E_{D_1}^{(t)}q_t}{p_t\sqrt t}
+ \left(\langle\mathcal D_0^{I'}\rangle_{u_t}-3\langle z^2\mathcal D_0^{I'}\rangle_{u_t}\right)
+ \notag\\
+&\quad+\frac{(\Sigma_0-t)(\Sigma_0-3t)+2\Delta_{D_1\pi}\Delta_{D\pi}
+                    -(\Delta_{D_1\pi}\Delta_{D\pi})^2/t^2}{4M_{D_1}^4}
+ \notag\\
+&\qquad\times\Bigg\{ -\frac{2E_\pi^{(t)}}{\sqrt t}\langle z\mathcal D_1^{I'}\rangle_{u_t}
+ +\frac{E_{D_1}^{(t)}q_t}{p_t\sqrt t}
+ \left(\langle\mathcal D_1^{I'}\rangle_{u_t}-3\langle z^2\mathcal D_1^{I'}\rangle_{u_t}\right)\Bigg\}
+ \notag\\
+&\quad+\frac{2p_tq_t(t+\Delta_{D_1\pi}\Delta_{D\pi}/t)}{M_{D_1}^4}
+ \Bigg\{ -\frac{2E_\pi^{(t)}}{\sqrt t}\langle z^2\mathcal D_1^{I'}\rangle_{u_t}
+ \notag\\
+&\qquad\qquad+\frac{E_{D_1}^{(t)}q_t}{p_t\sqrt t}
+ \left(\langle z\mathcal D_1^{I'}\rangle_{u_t}-3\langle z^3\mathcal D_1^{I'}\rangle_{u_t}\right)\Bigg\}
+ \notag\\
+&\quad-\frac{4p_t^2q_t^2}{M_{D_1}^4}
+ \Bigg\{ -\frac{2E_\pi^{(t)}}{\sqrt t}\langle z^3\mathcal D_1^{I'}\rangle_{u_t}
+ +\frac{E_{D_1}^{(t)}q_t}{p_t\sqrt t}
+ \left(\langle z^2\mathcal D_1^{I'}\rangle_{u_t}-3\langle z^4\mathcal D_1^{I'}\rangle_{u_t}\right)\Bigg\}
+ \notag\\
+&\quad+\frac{\Sigma_0-t+\Delta_{D_1\pi}\Delta_{D\pi}/t-2\Delta_{D\pi}}{2M_{D_1}^2}
+ \Bigg\{-\frac{E_\pi^{(t)}}{\sqrt t}\langle z\widetilde{\mathcal D}_1^{I'}\rangle_{u_t}
+ \notag\\
+&\qquad\qquad+\frac{E_{D_1}^{(t)}q_t}{2p_t\sqrt t}
+ \left(\langle\widetilde{\mathcal D}_1^{I'}\rangle_{u_t}
+ -3\langle z^2\widetilde{\mathcal D}_1^{I'}\rangle_{u_t}\right)\Bigg\}
+ \notag\\
+&\quad-\frac{2p_tq_t}{M_{D_1}^2}
+ \Bigg\{-\frac{E_\pi^{(t)}}{\sqrt t}\langle z^2\widetilde{\mathcal D}_1^{I'}\rangle_{u_t}
+ +\frac{E_{D_1}^{(t)}q_t}{2p_t\sqrt t}
+ \left(\langle z\widetilde{\mathcal D}_1^{I'}\rangle_{u_t}
+ -3\langle z^3\widetilde{\mathcal D}_1^{I'}\rangle_{u_t}\right)\Bigg\}
+ \notag\\
+&\quad+\frac{\Sigma_0-t+\Delta_{D_1\pi}\Delta_{D\pi}/t}{M_{D_1}^2}
+       \langle z\widetilde{\mathcal D}_1^{I'}\rangle_{u_t}
+ -\frac{4p_tq_t}{M_{D_1}^2}\langle z^2\widetilde{\mathcal D}_1^{I'}\rangle_{u_t}
+ \Bigg]\Bigg\}.
+\label{eq:hat-dpi-simple-D1}
+\end{align}
+
+\begin{align}
+\widehat{\widetilde{\mathcal D}}_1^I(t)={}&\frac{3M_{D_1}^2}{4t}\Bigg\{
+ C_{t\leftarrow s}^{I0}
+ \left(\langle\mathcal M_0\rangle_{s_t}-\langle z^2\mathcal M_0\rangle_{s_t}\right)
+ \notag\\
+&+C_{t\leftarrow s}^{I1}\Bigg[
+ \frac{\Sigma_0-3t+\Delta_{D_1\pi}\Delta_{D\pi}/t}{2M_{D_1}^2}
+ \left(\langle\mathcal M_1\rangle_{s_t}-\langle z^2\mathcal M_1\rangle_{s_t}\right)
+ \notag\\
+&\quad-\frac{2p_tq_t}{M_{D_1}^2}
+ \left(\langle z\mathcal M_1\rangle_{s_t}-\langle z^3\mathcal M_1\rangle_{s_t}\right)
+ +\langle\widetilde{\mathcal M}_1\rangle_{s_t}
+ -\langle z^2\widetilde{\mathcal M}_1\rangle_{s_t}\Bigg]\notag\\
+&+\sum_{I'=1/2,3/2}C_{t\leftarrow u}^{II'}\Bigg[
+ 2\left(\langle\mathcal D_0^{I'}\rangle_{u_t}-\langle z^2\mathcal D_0^{I'}\rangle_{u_t}\right)
+ \notag\\
+&\quad+\frac{(\Sigma_0-t)(\Sigma_0-3t)+2\Delta_{D_1\pi}\Delta_{D\pi}
+                    -(\Delta_{D_1\pi}\Delta_{D\pi})^2/t^2}{2M_{D_1}^4}
+ \left(\langle\mathcal D_1^{I'}\rangle_{u_t}-\langle z^2\mathcal D_1^{I'}\rangle_{u_t}\right)
+ \notag\\
+&\quad+\frac{4p_tq_t(t+\Delta_{D_1\pi}\Delta_{D\pi}/t)}{M_{D_1}^4}
+ \left(\langle z\mathcal D_1^{I'}\rangle_{u_t}-\langle z^3\mathcal D_1^{I'}\rangle_{u_t}\right)
+ \notag\\
+&\quad-\frac{8p_t^2q_t^2}{M_{D_1}^4}
+ \left(\langle z^2\mathcal D_1^{I'}\rangle_{u_t}-\langle z^4\mathcal D_1^{I'}\rangle_{u_t}\right)
+ \notag\\
+&\quad+\frac{\Sigma_0-t+\Delta_{D_1\pi}\Delta_{D\pi}/t-2\Delta_{D\pi}}{2M_{D_1}^2}
+ \left(\langle\widetilde{\mathcal D}_1^{I'}\rangle_{u_t}
+       -\langle z^2\widetilde{\mathcal D}_1^{I'}\rangle_{u_t}\right)
+ \notag\\
+&\quad-\frac{2p_tq_t}{M_{D_1}^2}
+ \left(\langle z\widetilde{\mathcal D}_1^{I'}\rangle_{u_t}
+       -\langle z^3\widetilde{\mathcal D}_1^{I'}\rangle_{u_t}\right)
+ \Bigg]\Bigg\}.
+\label{eq:hat-dpi-simple-Dtilde}
+\end{align}
+
+These results follow by applying the original helicity projections and
+then the same linear transformations as in \eqref{eq:poly-basis-dpi}.
+In particular, the longitudinal and transverse pieces both enter
+$\widehat{\mathcal D}_1^I$; its transverse contribution produces the
+combinations $\langle H\rangle-3\langle z^2H\rangle$ above. No moments
+higher than $z^4$ are needed, and no additional parameters were introduced.
+
+For a $u$-channel target, replace $t\to u$ and exchange the crossed labels
+$s_t\to s_u$, $u_t\to t_u$ in these same expressions.
+Under the pion exchange, $z_u=z_t$ while the crossed form factors satisfy
+$\mathcal F_{A,u}^{I,\mathrm{cross}}=\mathcal F_{A,t}^{I,\mathrm{cross}}$
+and $\mathcal F_{B,u}^{I,\mathrm{cross}}=-\mathcal F_{B,t}^{I,\mathrm{cross}}$
+after relabelling. This compensates the interchange of
+$\mathcal F_+$ and $\mathcal F_-$ in the $u$-channel helicity projections.
+Thus the Bose-identified $u$-channel hats are the same six scalar functions;
+there is no additional $(-1)^J$ factor. The contours must be relabelled with
+the same continuation, rather than chosen independently.

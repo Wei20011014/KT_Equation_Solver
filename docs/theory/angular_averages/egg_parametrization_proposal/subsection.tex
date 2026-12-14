@@ -1,0 +1,150 @@
+\subsection{Explicit parametrization of the egg contour}
+\label{sec:egg-parametrization}
+For fixed $a_q<q<b_q$, we use the egg boundary as an alternative to the
+contour through $x_0$. The endpoints are parametrized by a running invariant
+$\xi$, while $q$ in the angular weight is held fixed:
+\begin{equation}
+ x_\pm(\xi)=\frac12
+ \begin{cases}
+ \Sigma_0-\xi\pm K_s(\xi),&s\leftarrow D\pi,\\[2pt]
+ \Sigma_0-\xi-\dfrac{\Delta_{D_1\pi}\Delta_{D\pi}}{\xi}
+       \pm K_D(\xi),&t,u\leftarrow\pi\pi,\\[6pt]
+ \Sigma_0-\xi+\dfrac{\Delta_{D_1\pi}\Delta_{D\pi}}{\xi}
+       \pm K_D(\xi),&t,u\leftarrow D\pi,
+ \end{cases}
+ \qquad a_q\leq\xi\leq b_q.
+ \label{eq:egg-explicit-border}
+\end{equation}
+Here $x_-$ is the lower arc and $x_+$ the upper arc; the labels are those
+of Sec.~9.1, rather than labels for $z=\pm1$.
+For our masses, $x_b=C_x(b_q)/2<x_{\rm th}$, whereas
+$x_a=C_x(a_q)/2>x_{\rm th}$. We therefore follow
+\begin{equation}
+ x_-(q)\xrightarrow{\ \xi:q\to b_q\ }x_b
+        \xrightarrow{\ \xi:b_q\to q\ }x_+(q).
+ \label{eq:egg-oriented-route}
+\end{equation}
+The route through $x_a$ used as an alternative in Stoffer's example crosses
+our cut and cannot be substituted without a cut-discontinuity contribution.
+
+Splitting the canonical contour at $x_b$ gives
+\begin{align}
+ \langle z^nH\rangle_{x_q}(q)
+ &=\frac1{K_q(q)}\left\{
+  \int_{x_-(q)}^{x_b}dx\,[z_\eta(x)]^nH(x)
+  -\int_{x_+(q)}^{x_b}dx\,[z_\eta(x)]^nH(x)\right\}\notag\\
+ &=\frac1{K_q(q)}\int_q^{b_q}d\xi\,
+ \left\{\frac{dx_-}{d\xi}[z_\eta(x_-(\xi))]^nH(x_-(\xi))
+ -\frac{dx_+}{d\xi}[z_\eta(x_+(\xi))]^nH(x_+(\xi))\right\},
+ \label{eq:egg-derived-moment}
+\end{align}
+where each integral follows its corresponding arc and
+\begin{equation}
+ z_\eta(x_\pm(\xi))=
+ \frac{C_x(\xi)-C_x(q)\pm K_q(\xi)}{\eta_x K_q(q)}.
+ \label{eq:egg-fixed-q-weight}
+\end{equation}
+The minus sign between the two arc integrals comes from their opposite
+orientations; the $\eta_x$ dependence remains in the angular weight.
+
+To remove the square-root behavior of the $\xi$ Jacobian at the joins, set
+\begin{equation}
+ \xi(\theta)=a_q+(b_q-a_q)\sin^2\theta,\qquad
+ \theta_q=\arcsin\sqrt{\frac{q-a_q}{b_q-a_q}},\qquad
+ \theta_q\leq\theta\leq\frac\pi2.
+ \label{eq:egg-smooth-parameter}
+\end{equation}
+The continued parent-recoil root is
+$+i\sqrt{(\xi-a_q)(b_q-\xi)}
+=i(b_q-a_q)\sin\theta\cos\theta$. Hence
+\begin{align}
+ K_s(\xi(\theta))
+ &=\frac{i(b_q-a_q)}2\sin2\theta
+     \sqrt{1-\frac{s_{\pi\pi}}{\xi}},\notag\\
+ K_D(\xi(\theta))
+ &=\frac{i(b_q-a_q)}2\sin2\theta
+     \frac{\sqrt{\lambda(\xi,M_D^2,m_\pi^2)}}{\xi},
+ \label{eq:egg-smooth-K}
+\end{align}
+with the appropriate $(a_q,b_q)$ from Sec.~9.2 in each line, and
+$\xi=\xi(\theta)$ on the right-hand sides. Write
+$x_\pm(\theta)=x_\pm(\xi(\theta))$. The Jacobians are
+\begin{equation}
+ \frac{dx_\pm}{d\theta}=
+ \frac12\left[(b_q-a_q)\sin2\theta\,C_x'(\xi)
+                 \pm\frac{dK_q(\xi(\theta))}{d\theta}\right],
+ \label{eq:egg-smooth-jacobian}
+\end{equation}
+where
+\begin{equation}
+ C_x'(\xi)=
+ \begin{cases}
+ -1,&s\leftarrow D\pi,\\[2pt]
+ -1+\dfrac{\Delta_{D_1\pi}\Delta_{D\pi}}{\xi^2},
+       &t,u\leftarrow\pi\pi,\\[6pt]
+ -1-\dfrac{\Delta_{D_1\pi}\Delta_{D\pi}}{\xi^2},
+       &t,u\leftarrow D\pi,
+ \end{cases}
+ \label{eq:egg-C-derivatives}
+\end{equation}
+and differentiation of \eqref{eq:egg-smooth-K} yields
+\begin{align}
+ \frac{dK_s}{d\theta}
+ &=i(b_q-a_q)\sqrt{1-\frac{s_{\pi\pi}}{\xi}}\,
+ \left[\cos2\theta+
+ \frac{(b_q-a_q)s_{\pi\pi}\sin^22\theta}
+      {4\xi(\xi-s_{\pi\pi})}\right],\notag\\
+ \frac{dK_D}{d\theta}
+ &=i(b_q-a_q)\frac{\sqrt{\lambda(\xi,M_D^2,m_\pi^2)}}{\xi}
+ \left[\cos2\theta+\frac{b_q-a_q}{2}\sin^22\theta
+ \left(\frac{\xi-M_D^2-m_\pi^2}{\lambda(\xi,M_D^2,m_\pi^2)}
+              -\frac1\xi\right)\right].
+ \label{eq:egg-K-derivatives}
+\end{align}
+These expressions are finite at $\theta=0,\pi/2$. The final quadrature is
+\begin{align}
+ \langle z^nH\rangle_{x_q}(q)
+ =\frac1{K_q(q)}\int_{\theta_q}^{\pi/2}d\theta\,
+ \Bigg\{&\frac{dx_-}{d\theta}[z_\eta(x_-(\theta))]^nH(x_-(\theta))\notag\\
+ &-\frac{dx_+}{d\theta}[z_\eta(x_+(\theta))]^nH(x_+(\theta))\Bigg\}.
+ \label{eq:egg-theta-quadrature}
+\end{align}
+In the $i0$ limit, tabulating $H(x_\pm(\theta))$ for $0\leq\theta\leq\pi/2$ supplies one
+one-dimensional grid on each arc for all external $q$ in this interval.
+The two tables are kept independently: at fixed physical
+$M_{D_1}^2+i0$, Schwarz reflection of the SVFs has not been established.
+At $\theta=0$, the two values mean the separate upper and lower rim limits.
+
+The egg route is valid throughout $a_q<q<b_q$, including $q>q_d$, where
+the straight contour is also allowed. For $q_c<q<a_q$, the endpoints lie
+on opposite real-axis rims, so the prescription in Sec.~9.3 still applies.
+The $\theta$ substitution regularizes the contour Jacobian; it does not
+remove a genuine external pseudothreshold singularity as $q\to a_q$.
+
+Equations \eqref{eq:egg-explicit-border}--\eqref{eq:egg-theta-quadrature}
+describe the $i0$ boundary contour. A finite-$\epsilon$ implementation can
+retain the real $\xi$ grid and close the two arcs with a short connector.
+The subscript $\epsilon$ below denotes the same
+$M_{D_1}^2+i\epsilon$ continuation in all kinematics. At real $b_q$,
+\begin{equation}
+ x_{+,\epsilon}(b_q)-x_{-,\epsilon}(b_q)=K_{q,\epsilon}(b_q)\ne0.
+ \label{eq:egg-regulated-gap}
+\end{equation}
+For sufficiently small $\epsilon$, both points remain to the left of
+$x_{\rm th}$. Join them by
+\begin{equation}
+ x_\epsilon(r)=x_{-,\epsilon}(b_q)+rK_{q,\epsilon}(b_q),
+ \qquad 0\leq r\leq1.
+ \label{eq:egg-regulated-connector}
+\end{equation}
+To the continued two-arc expression \eqref{eq:egg-derived-moment}, add
+\begin{equation}
+ \frac{K_{q,\epsilon}(b_q)}{K_{q,\epsilon}(q)}
+ \int_0^1dr\,[z_\eta(x_\epsilon(r))]^nH(x_\epsilon(r)).
+ \label{eq:egg-connector-integral}
+\end{equation}
+Use the continued $K_q,C_x$ in all weights and Jacobians; the sine forms
+in \eqref{eq:egg-smooth-K} are $i0$ identities. The two arc grids and this
+connector are independent of the external $q$, so their SVF tables can be
+reused at each fixed $\epsilon$. The connector closes the contour exactly;
+retain it until the regulated integrals have been performed.

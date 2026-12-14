@@ -1,0 +1,1007 @@
+
+\section{Insertion of the partial-wave expansions, with crossing}
+\label{sec:insert}
+
+We now insert the imaginary parts derived above into each of the three
+dispersion relations. The numerical coefficients below are the isospin
+crossing coefficients, not adjustable parameters. In particular the
+$u$-channel sign of $\mathcal F_B$ and the $I_s=1$ crossing sign are both included.
+No sum over isospin is suppressed. Equalities in this and subsequent
+sections are within the stated $S/P$ approximation to the imaginary parts.
+
+For readability, in a fixed-$u$ equation $t$ always means $t^u(s)$;
+in a fixed-$t$ equation $u=u^t(s)$; in a fixed-$s$ equation $u=u^s(t)$.
+Inside each integral the corresponding relation must use the primed
+integration variable. In particular,
+\begin{align}
+u-t^u(s')&=2u-\Sigma_0+s',&u^t(s')-t&=\Sigma_0-2t-s',\\
+t'[s^u(t')-u]+\Delta_{D_1\pi}\Delta_{D\pi}
+ &=t'(\Sigma_0-2u-t')+\Delta_{D_1\pi}\Delta_{D\pi},\\
+u'[s^t(u')-t]+\Delta_{D_1\pi}\Delta_{D\pi}
+ &=u'(\Sigma_0-2t-u')+\Delta_{D_1\pi}\Delta_{D\pi},\\
+t'[s-u^s(t')]+\Delta_{D_1\pi}\Delta_{D\pi}
+ &=t'(2s-\Sigma_0+t')+\Delta_{D_1\pi}\Delta_{D\pi},\\
+u'[s-t^s(u')]+\Delta_{D_1\pi}\Delta_{D\pi}
+ &=u'(2s-\Sigma_0+u')+\Delta_{D_1\pi}\Delta_{D\pi}.
+\label{eq:insert-angular-factors}
+\end{align}
+These substitutions account for every primed kinematic factor in the
+twelve equations that follow.
+
+\subsection{Fixed $u$}
+
+\begin{align}
+\mathcal F_{A,s}^{(0),u}(s)&=P_{A,n-1}^{(0),u}(s)\nonumber\\*
+&\quad+\frac{s^n}{\pi}\int_{s_{\rm th}}^\infty\frac{M_{D_1}^2\operatorname{Im}f_{0,0}^{(0)}(s')}{\sqrt{s'}(s'-s-i0)s'^{n}}\,ds'\nonumber\\
+&\quad+\frac{\sqrt6}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(1/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad+\frac{\sqrt6}{3}\frac{t^n}{\pi M_{D_1}^4}\int_{t_{\rm th}}^\infty\frac{[t'(\Sigma_0-2u-t')+\Delta_{D_1\pi}\Delta_{D\pi}]}{(t'-t-i0)t'^{n}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(1/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad-\frac{\sqrt6}{3}\frac{t^n}{2\pi M_{D_1}^2}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3(\Delta_{D\pi}-3t')\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad+\frac{2\sqrt6}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(3/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad+\frac{2\sqrt6}{3}\frac{t^n}{\pi M_{D_1}^4}\int_{t_{\rm th}}^\infty\frac{[t'(\Sigma_0-2u-t')+\Delta_{D_1\pi}\Delta_{D\pi}]}{(t'-t-i0)t'^{n}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(3/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad-\frac{2\sqrt6}{3}\frac{t^n}{2\pi M_{D_1}^2}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3(\Delta_{D\pi}-3t')\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n}}\,dt'
+\label{insert-F0-u}
+\end{align}
+
+\begin{align}
+\mathcal F_{B,s}^{(0),u}(s)&=P_{B,n-1}^{(0),u}(s)\nonumber\\*
+&\quad-\frac{\sqrt6}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(1/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad-\frac{\sqrt6}{3}\frac{t^n}{\pi M_{D_1}^4}\int_{t_{\rm th}}^\infty\frac{[t'(\Sigma_0-2u-t')+\Delta_{D_1\pi}\Delta_{D\pi}]}{(t'-t-i0)t'^{n}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(1/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad+\frac{\sqrt6}{3}\frac{t^n}{2\pi M_{D_1}^2}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3(\Delta_{D\pi}+t')\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad-\frac{2\sqrt6}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(3/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad-\frac{2\sqrt6}{3}\frac{t^n}{\pi M_{D_1}^4}\int_{t_{\rm th}}^\infty\frac{[t'(\Sigma_0-2u-t')+\Delta_{D_1\pi}\Delta_{D\pi}]}{(t'-t-i0)t'^{n}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(3/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad+\frac{2\sqrt6}{3}\frac{t^n}{2\pi M_{D_1}^2}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3(\Delta_{D\pi}+t')\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n}}\,dt'
+\label{insert-G0-u}
+\end{align}
+
+\begin{align}
+\mathcal F_{A,s}^{(1),u}(s)&=P_{A,n-1}^{(1),u}(s)\nonumber\\*
+&\quad+\frac{s^n}{\pi M_{D_1}^2}\int_{s_{\rm th}}^\infty\frac{(s'+2u-\Sigma_0)}{(s'-s-i0)s'^{n}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&\frac{3M_{D_1}^2}{4\sqrt{s'}}\operatorname{Im}f_{1,0}^{(1)}(s')\\[2pt]&{}+\frac{3M_{D_1}^3(s'+M_{D_1}^2-M_D^2)}{\sqrt{s'}\,\sigma_\pi(s')\lambda(s',M_{D_1}^2,M_D^2)}\operatorname{Im}f_{1,\perp}^{(1)}(s')\end{aligned}\right]\,ds'\nonumber\\
+&\quad-\frac{2}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(1/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad-\frac{2}{3}\frac{t^n}{\pi M_{D_1}^4}\int_{t_{\rm th}}^\infty\frac{[t'(\Sigma_0-2u-t')+\Delta_{D_1\pi}\Delta_{D\pi}]}{(t'-t-i0)t'^{n}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(1/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad+\frac{2}{3}\frac{t^n}{2\pi M_{D_1}^2}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3(\Delta_{D\pi}-3t')\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad+\frac{2}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(3/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad+\frac{2}{3}\frac{t^n}{\pi M_{D_1}^4}\int_{t_{\rm th}}^\infty\frac{[t'(\Sigma_0-2u-t')+\Delta_{D_1\pi}\Delta_{D\pi}]}{(t'-t-i0)t'^{n}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(3/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad-\frac{2}{3}\frac{t^n}{2\pi M_{D_1}^2}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3(\Delta_{D\pi}-3t')\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n}}\,dt'
+\label{insert-F1-u}
+\end{align}
+
+\begin{align}
+\mathcal F_{B,s}^{(1),u}(s)&=P_{B,n-1}^{(1),u}(s)\nonumber\\*
+&\quad+\frac{s^n}{\pi}\int_{s_{\rm th}}^\infty\frac{3M_{D_1}\operatorname{Im}f_{1,\perp}^{(1)}(s')}{\sqrt{s'}\,\sigma_\pi(s')(s'-s-i0)s'^{n}}\,ds'\nonumber\\
+&\quad+\frac{2}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(1/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad+\frac{2}{3}\frac{t^n}{\pi M_{D_1}^4}\int_{t_{\rm th}}^\infty\frac{[t'(\Sigma_0-2u-t')+\Delta_{D_1\pi}\Delta_{D\pi}]}{(t'-t-i0)t'^{n}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(1/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad-\frac{2}{3}\frac{t^n}{2\pi M_{D_1}^2}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3(\Delta_{D\pi}+t')\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad-\frac{2}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(3/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad-\frac{2}{3}\frac{t^n}{\pi M_{D_1}^4}\int_{t_{\rm th}}^\infty\frac{[t'(\Sigma_0-2u-t')+\Delta_{D_1\pi}\Delta_{D\pi}]}{(t'-t-i0)t'^{n}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(3/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad+\frac{2}{3}\frac{t^n}{2\pi M_{D_1}^2}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3(\Delta_{D\pi}+t')\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n}}\,dt'
+\label{insert-G1-u}
+\end{align}
+
+\subsection{Fixed $t$}
+
+\begin{align}
+\mathcal F_{A,s}^{(0),t}(s)&=P_{A,n-1}^{(0),t}(s)\nonumber\\*
+&\quad+\frac{s^n}{\pi}\int_{s_{\rm th}}^\infty\frac{M_{D_1}^2\operatorname{Im}f_{0,0}^{(0)}(s')}{\sqrt{s'}(s'-s-i0)s'^{n}}\,ds'\nonumber\\
+&\quad+\frac{\sqrt6}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(1/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad+\frac{\sqrt6}{3}\frac{u^n}{\pi M_{D_1}^4}\int_{t_{\rm th}}^\infty\frac{[u'(\Sigma_0-2t-u')+\Delta_{D_1\pi}\Delta_{D\pi}]}{(u'-u-i0)u'^{n}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(1/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad-\frac{\sqrt6}{3}\frac{u^n}{2\pi M_{D_1}^2}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3(\Delta_{D\pi}-3u')\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad+\frac{2\sqrt6}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(3/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad+\frac{2\sqrt6}{3}\frac{u^n}{\pi M_{D_1}^4}\int_{t_{\rm th}}^\infty\frac{[u'(\Sigma_0-2t-u')+\Delta_{D_1\pi}\Delta_{D\pi}]}{(u'-u-i0)u'^{n}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(3/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad-\frac{2\sqrt6}{3}\frac{u^n}{2\pi M_{D_1}^2}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3(\Delta_{D\pi}-3u')\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n}}\,du'
+\label{insert-F0-t}
+\end{align}
+
+\begin{align}
+\mathcal F_{B,s}^{(0),t}(s)&=P_{B,n-1}^{(0),t}(s)\nonumber\\*
+&\quad+\frac{\sqrt6}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(1/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad+\frac{\sqrt6}{3}\frac{u^n}{\pi M_{D_1}^4}\int_{t_{\rm th}}^\infty\frac{[u'(\Sigma_0-2t-u')+\Delta_{D_1\pi}\Delta_{D\pi}]}{(u'-u-i0)u'^{n}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(1/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad-\frac{\sqrt6}{3}\frac{u^n}{2\pi M_{D_1}^2}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3(\Delta_{D\pi}+u')\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad+\frac{2\sqrt6}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(3/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad+\frac{2\sqrt6}{3}\frac{u^n}{\pi M_{D_1}^4}\int_{t_{\rm th}}^\infty\frac{[u'(\Sigma_0-2t-u')+\Delta_{D_1\pi}\Delta_{D\pi}]}{(u'-u-i0)u'^{n}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(3/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad-\frac{2\sqrt6}{3}\frac{u^n}{2\pi M_{D_1}^2}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3(\Delta_{D\pi}+u')\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n}}\,du'
+\label{insert-G0-t}
+\end{align}
+
+\begin{align}
+\mathcal F_{A,s}^{(1),t}(s)&=P_{A,n-1}^{(1),t}(s)\nonumber\\*
+&\quad+\frac{s^n}{\pi M_{D_1}^2}\int_{s_{\rm th}}^\infty\frac{(\Sigma_0-2t-s')}{(s'-s-i0)s'^{n}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&\frac{3M_{D_1}^2}{4\sqrt{s'}}\operatorname{Im}f_{1,0}^{(1)}(s')\\[2pt]&{}+\frac{3M_{D_1}^3(s'+M_{D_1}^2-M_D^2)}{\sqrt{s'}\,\sigma_\pi(s')\lambda(s',M_{D_1}^2,M_D^2)}\operatorname{Im}f_{1,\perp}^{(1)}(s')\end{aligned}\right]\,ds'\nonumber\\
+&\quad+\frac{2}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(1/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad+\frac{2}{3}\frac{u^n}{\pi M_{D_1}^4}\int_{t_{\rm th}}^\infty\frac{[u'(\Sigma_0-2t-u')+\Delta_{D_1\pi}\Delta_{D\pi}]}{(u'-u-i0)u'^{n}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(1/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad-\frac{2}{3}\frac{u^n}{2\pi M_{D_1}^2}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3(\Delta_{D\pi}-3u')\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad-\frac{2}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(3/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad-\frac{2}{3}\frac{u^n}{\pi M_{D_1}^4}\int_{t_{\rm th}}^\infty\frac{[u'(\Sigma_0-2t-u')+\Delta_{D_1\pi}\Delta_{D\pi}]}{(u'-u-i0)u'^{n}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(3/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad+\frac{2}{3}\frac{u^n}{2\pi M_{D_1}^2}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3(\Delta_{D\pi}-3u')\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n}}\,du'
+\label{insert-F1-t}
+\end{align}
+
+\begin{align}
+\mathcal F_{B,s}^{(1),t}(s)&=P_{B,n-1}^{(1),t}(s)\nonumber\\*
+&\quad+\frac{s^n}{\pi}\int_{s_{\rm th}}^\infty\frac{3M_{D_1}\operatorname{Im}f_{1,\perp}^{(1)}(s')}{\sqrt{s'}\,\sigma_\pi(s')(s'-s-i0)s'^{n}}\,ds'\nonumber\\
+&\quad+\frac{2}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(1/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad+\frac{2}{3}\frac{u^n}{\pi M_{D_1}^4}\int_{t_{\rm th}}^\infty\frac{[u'(\Sigma_0-2t-u')+\Delta_{D_1\pi}\Delta_{D\pi}]}{(u'-u-i0)u'^{n}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(1/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad-\frac{2}{3}\frac{u^n}{2\pi M_{D_1}^2}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3(\Delta_{D\pi}+u')\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad-\frac{2}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(3/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad-\frac{2}{3}\frac{u^n}{\pi M_{D_1}^4}\int_{t_{\rm th}}^\infty\frac{[u'(\Sigma_0-2t-u')+\Delta_{D_1\pi}\Delta_{D\pi}]}{(u'-u-i0)u'^{n}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(3/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad+\frac{2}{3}\frac{u^n}{2\pi M_{D_1}^2}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3(\Delta_{D\pi}+u')\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n}}\,du'
+\label{insert-G1-t}
+\end{align}
+
+\subsection{Fixed $s$}
+
+\begin{align}
+\mathcal F_{A,t}^{(0),s}(t)&=P_{A,n-1}^{(0),s}(t)\nonumber\\*
+&\quad+\frac{\sqrt6}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(1/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad+\frac{\sqrt6}{3}\frac{t^n}{\pi M_{D_1}^4}\int_{t_{\rm th}}^\infty\frac{[t'(2s-\Sigma_0+t')+\Delta_{D_1\pi}\Delta_{D\pi}]}{(t'-t-i0)t'^{n}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(1/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad-\frac{\sqrt6}{3}\frac{t^n}{2\pi M_{D_1}^2}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3(\Delta_{D\pi}-3t')\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad+\frac{2\sqrt6}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(3/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad+\frac{2\sqrt6}{3}\frac{t^n}{\pi M_{D_1}^4}\int_{t_{\rm th}}^\infty\frac{[t'(2s-\Sigma_0+t')+\Delta_{D_1\pi}\Delta_{D\pi}]}{(t'-t-i0)t'^{n}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(3/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad-\frac{2\sqrt6}{3}\frac{t^n}{2\pi M_{D_1}^2}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3(\Delta_{D\pi}-3t')\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad+\frac{\sqrt6}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(1/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad+\frac{\sqrt6}{3}\frac{u^n}{\pi M_{D_1}^4}\int_{t_{\rm th}}^\infty\frac{[u'(2s-\Sigma_0+u')+\Delta_{D_1\pi}\Delta_{D\pi}]}{(u'-u-i0)u'^{n}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(1/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad-\frac{\sqrt6}{3}\frac{u^n}{2\pi M_{D_1}^2}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3(\Delta_{D\pi}-3u')\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad+\frac{2\sqrt6}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(3/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad+\frac{2\sqrt6}{3}\frac{u^n}{\pi M_{D_1}^4}\int_{t_{\rm th}}^\infty\frac{[u'(2s-\Sigma_0+u')+\Delta_{D_1\pi}\Delta_{D\pi}]}{(u'-u-i0)u'^{n}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(3/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad-\frac{2\sqrt6}{3}\frac{u^n}{2\pi M_{D_1}^2}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3(\Delta_{D\pi}-3u')\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n}}\,du'
+\label{insert-F0-s}
+\end{align}
+
+\begin{align}
+\mathcal F_{B,t}^{(0),s}(t)&=P_{B,n-1}^{(0),s}(t)\nonumber\\*
+&\quad-\frac{\sqrt6}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(1/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad-\frac{\sqrt6}{3}\frac{t^n}{\pi M_{D_1}^4}\int_{t_{\rm th}}^\infty\frac{[t'(2s-\Sigma_0+t')+\Delta_{D_1\pi}\Delta_{D\pi}]}{(t'-t-i0)t'^{n}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(1/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad+\frac{\sqrt6}{3}\frac{t^n}{2\pi M_{D_1}^2}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3(\Delta_{D\pi}+t')\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad-\frac{2\sqrt6}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(3/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad-\frac{2\sqrt6}{3}\frac{t^n}{\pi M_{D_1}^4}\int_{t_{\rm th}}^\infty\frac{[t'(2s-\Sigma_0+t')+\Delta_{D_1\pi}\Delta_{D\pi}]}{(t'-t-i0)t'^{n}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(3/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad+\frac{2\sqrt6}{3}\frac{t^n}{2\pi M_{D_1}^2}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3(\Delta_{D\pi}+t')\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad+\frac{\sqrt6}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(1/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad+\frac{\sqrt6}{3}\frac{u^n}{\pi M_{D_1}^4}\int_{t_{\rm th}}^\infty\frac{[u'(2s-\Sigma_0+u')+\Delta_{D_1\pi}\Delta_{D\pi}]}{(u'-u-i0)u'^{n}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(1/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad-\frac{\sqrt6}{3}\frac{u^n}{2\pi M_{D_1}^2}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3(\Delta_{D\pi}+u')\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad+\frac{2\sqrt6}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(3/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad+\frac{2\sqrt6}{3}\frac{u^n}{\pi M_{D_1}^4}\int_{t_{\rm th}}^\infty\frac{[u'(2s-\Sigma_0+u')+\Delta_{D_1\pi}\Delta_{D\pi}]}{(u'-u-i0)u'^{n}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(3/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad-\frac{2\sqrt6}{3}\frac{u^n}{2\pi M_{D_1}^2}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3(\Delta_{D\pi}+u')\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n}}\,du'
+\label{insert-G0-s}
+\end{align}
+
+\begin{align}
+\mathcal F_{A,t}^{(1),s}(t)&=P_{A,n-1}^{(1),s}(t)\nonumber\\*
+&\quad-\frac{2}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(1/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad-\frac{2}{3}\frac{t^n}{\pi M_{D_1}^4}\int_{t_{\rm th}}^\infty\frac{[t'(2s-\Sigma_0+t')+\Delta_{D_1\pi}\Delta_{D\pi}]}{(t'-t-i0)t'^{n}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(1/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad+\frac{2}{3}\frac{t^n}{2\pi M_{D_1}^2}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3(\Delta_{D\pi}-3t')\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad+\frac{2}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(3/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad+\frac{2}{3}\frac{t^n}{\pi M_{D_1}^4}\int_{t_{\rm th}}^\infty\frac{[t'(2s-\Sigma_0+t')+\Delta_{D_1\pi}\Delta_{D\pi}]}{(t'-t-i0)t'^{n}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(3/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad-\frac{2}{3}\frac{t^n}{2\pi M_{D_1}^2}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3(\Delta_{D\pi}-3t')\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad+\frac{2}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(1/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad+\frac{2}{3}\frac{u^n}{\pi M_{D_1}^4}\int_{t_{\rm th}}^\infty\frac{[u'(2s-\Sigma_0+u')+\Delta_{D_1\pi}\Delta_{D\pi}]}{(u'-u-i0)u'^{n}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(1/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad-\frac{2}{3}\frac{u^n}{2\pi M_{D_1}^2}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3(\Delta_{D\pi}-3u')\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad-\frac{2}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(3/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad-\frac{2}{3}\frac{u^n}{\pi M_{D_1}^4}\int_{t_{\rm th}}^\infty\frac{[u'(2s-\Sigma_0+u')+\Delta_{D_1\pi}\Delta_{D\pi}]}{(u'-u-i0)u'^{n}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(3/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad+\frac{2}{3}\frac{u^n}{2\pi M_{D_1}^2}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3(\Delta_{D\pi}-3u')\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n}}\,du'
+\label{insert-F1-s}
+\end{align}
+
+\begin{align}
+\mathcal F_{B,t}^{(1),s}(t)&=P_{B,n-1}^{(1),s}(t)\nonumber\\*
+&\quad+\frac{2}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(1/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad+\frac{2}{3}\frac{t^n}{\pi M_{D_1}^4}\int_{t_{\rm th}}^\infty\frac{[t'(2s-\Sigma_0+t')+\Delta_{D_1\pi}\Delta_{D\pi}]}{(t'-t-i0)t'^{n}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(1/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad-\frac{2}{3}\frac{t^n}{2\pi M_{D_1}^2}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3(\Delta_{D\pi}+t')\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad-\frac{2}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(3/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad-\frac{2}{3}\frac{t^n}{\pi M_{D_1}^4}\int_{t_{\rm th}}^\infty\frac{[t'(2s-\Sigma_0+t')+\Delta_{D_1\pi}\Delta_{D\pi}]}{(t'-t-i0)t'^{n}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(3/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad+\frac{2}{3}\frac{t^n}{2\pi M_{D_1}^2}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3(\Delta_{D\pi}+t')\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad+\frac{2}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(1/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad+\frac{2}{3}\frac{u^n}{\pi M_{D_1}^4}\int_{t_{\rm th}}^\infty\frac{[u'(2s-\Sigma_0+u')+\Delta_{D_1\pi}\Delta_{D\pi}]}{(u'-u-i0)u'^{n}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(1/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad-\frac{2}{3}\frac{u^n}{2\pi M_{D_1}^2}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3(\Delta_{D\pi}+u')\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad-\frac{2}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(3/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad-\frac{2}{3}\frac{u^n}{\pi M_{D_1}^4}\int_{t_{\rm th}}^\infty\frac{[u'(2s-\Sigma_0+u')+\Delta_{D_1\pi}\Delta_{D\pi}]}{(u'-u-i0)u'^{n}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(3/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad+\frac{2}{3}\frac{u^n}{2\pi M_{D_1}^2}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3(\Delta_{D\pi}+u')\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n}}\,du'
+\label{insert-G1-s}
+\end{align}
+
+\section{Extracting the kinematic factors: every polynomial remainder}
+\label{sec:kernels}
+
+We perform these manipulations off the cuts, suppressing $i0$ in this
+section only. The ordinary integral identities require convergence
+of the displayed integrals and moments. If a common regulator is
+used, it is retained until each integral and its polynomial remainder
+have been combined. These are assumptions of the dispersive construction.
+
+\subsection{The elementary identity and its iteration}
+
+The starting identity is the same as Eq.~(C.25) of the reference:
+\begin{equation}
+\frac{x}{(x'-x)x'}=\frac{1}{x'-x}-\frac{1}{x'}.
+\end{equation}
+Multiplication by $x^{n-1}/x'^{n-1}$ gives
+\begin{equation}
+\frac{x^n}{(x'-x)x'^n}
+=\frac{x^{n-1}}{(x'-x)x'^{n-1}}-\frac{x^{n-1}}{x'^n}.
+\label{eq:kernel-one}
+\end{equation}
+Applying the same identity once more to the first term yields
+\begin{equation}
+\frac{x^n}{(x'-x)x'^n}
+=\frac{x^{n-2}}{(x'-x)x'^{n-2}}
+-\frac{x^{n-2}}{x'^{n-1}}-\frac{x^{n-1}}{x'^n}.
+\label{eq:kernel-two}
+\end{equation}
+For constants $a,b,c$ with respect to $x,x'$, the linear numerator
+can now be treated term by term:
+\begin{align}
+\frac{x^n(a+bx')}{(x'-x)x'^n}
+&=a\left[\frac{x^{n-1}}{(x'-x)x'^{n-1}}
+-\frac{x^{n-1}}{x'^n}\right]
++\frac{bx^n}{(x'-x)x'^{n-1}}
+\nonumber\\
+&=(a+bx)\frac{x^{n-1}}{(x'-x)x'^{n-1}}
+-a\frac{x^{n-1}}{x'^n}.
+\label{eq:kernel-linear}
+\end{align}
+For the quadratic numerator all three contributions are
+\begin{align}
+\frac{x^n(a+bx'+cx'^2)}{(x'-x)x'^n}
+&=a\left[\frac{x^{n-2}}{(x'-x)x'^{n-2}}
+-\frac{x^{n-2}}{x'^{n-1}}-\frac{x^{n-1}}{x'^n}\right]
+\nonumber\\
+&\quad+bx\left[\frac{x^{n-2}}{(x'-x)x'^{n-2}}
+-\frac{x^{n-2}}{x'^{n-1}}\right]
++\frac{cx^n}{(x'-x)x'^{n-2}}
+\nonumber\\
+&=(a+bx+cx^2)\frac{x^{n-2}}{(x'-x)x'^{n-2}}
+\nonumber\\
+&\quad-(a+bx)\frac{x^{n-2}}{x'^{n-1}}
+-a\frac{x^{n-1}}{x'^n}.
+\label{eq:kernel-quadratic}
+\end{align}
+The remainder in either formula has degree at most $n-1$ in $x$.
+Every worked integral below retains the original reduced partial waves
+explicitly. At this stage no single-variable function has been named
+or assigned a subtraction polynomial.
+
+\subsection{The $s$-channel $P$-wave factor at fixed $u$}
+
+Here $a=2u-\Sigma_0$, $b=1$ and $x=s$. We display the numerator split, the reduced kernel, and every moment:
+\begin{align}
+&\frac{s^{n}}{\pi}\int_{s_{\rm th}}^\infty\frac{(s'+2u-\Sigma_0)}{(s'-s)s'^{n}}\nonumber\\*
+&\quad\times \left[\begin{aligned} &\frac{3M_{D_1}^2}{4\sqrt{s'}}\operatorname{Im}f_{1,0}^{(1)}(s')\\ &+\frac{3M_{D_1}^3(s'+M_{D_1}^2-M_D^2)}{\sqrt{s'}\sigma_\pi(s')\lambda(s',M_{D_1}^2,M_D^2)}\operatorname{Im}f_{1,\perp}^{(1)}(s')\end{aligned}\right]\,ds'\nonumber\\
+&=\frac{(2u-\Sigma_0)s^{n}}{\pi}\int_{s_{\rm th}}^\infty\frac{1}{(s'-s)s'^{n}}\nonumber\\*
+&\quad\times \left[\begin{aligned} &\frac{3M_{D_1}^2}{4\sqrt{s'}}\operatorname{Im}f_{1,0}^{(1)}(s')\\ &+\frac{3M_{D_1}^3(s'+M_{D_1}^2-M_D^2)}{\sqrt{s'}\sigma_\pi(s')\lambda(s',M_{D_1}^2,M_D^2)}\operatorname{Im}f_{1,\perp}^{(1)}(s')\end{aligned}\right]\,ds'\nonumber\\
+&+\frac{s^{n}}{\pi}\int_{s_{\rm th}}^\infty\frac{1}{(s'-s)s'^{n-1}}\nonumber\\*
+&\quad\times \left[\begin{aligned} &\frac{3M_{D_1}^2}{4\sqrt{s'}}\operatorname{Im}f_{1,0}^{(1)}(s')\\ &+\frac{3M_{D_1}^3(s'+M_{D_1}^2-M_D^2)}{\sqrt{s'}\sigma_\pi(s')\lambda(s',M_{D_1}^2,M_D^2)}\operatorname{Im}f_{1,\perp}^{(1)}(s')\end{aligned}\right]\,ds'\nonumber\\
+&=\frac{(2u-\Sigma_0)s^{n-1}}{\pi}\int_{s_{\rm th}}^\infty\frac{1}{(s'-s)s'^{n-1}}\nonumber\\*
+&\quad\times \left[\begin{aligned} &\frac{3M_{D_1}^2}{4\sqrt{s'}}\operatorname{Im}f_{1,0}^{(1)}(s')\\ &+\frac{3M_{D_1}^3(s'+M_{D_1}^2-M_D^2)}{\sqrt{s'}\sigma_\pi(s')\lambda(s',M_{D_1}^2,M_D^2)}\operatorname{Im}f_{1,\perp}^{(1)}(s')\end{aligned}\right]\,ds'\nonumber\\
+&-\frac{(2u-\Sigma_0)s^{n-1}}{\pi}\int_{s_{\rm th}}^\infty\frac{1}{s'^{n}}\nonumber\\*
+&\quad\times \left[\begin{aligned} &\frac{3M_{D_1}^2}{4\sqrt{s'}}\operatorname{Im}f_{1,0}^{(1)}(s')\\ &+\frac{3M_{D_1}^3(s'+M_{D_1}^2-M_D^2)}{\sqrt{s'}\sigma_\pi(s')\lambda(s',M_{D_1}^2,M_D^2)}\operatorname{Im}f_{1,\perp}^{(1)}(s')\end{aligned}\right]\,ds'\nonumber\\
+&+\frac{s^{n}}{\pi}\int_{s_{\rm th}}^\infty\frac{1}{(s'-s)s'^{n-1}}\nonumber\\*
+&\quad\times \left[\begin{aligned} &\frac{3M_{D_1}^2}{4\sqrt{s'}}\operatorname{Im}f_{1,0}^{(1)}(s')\\ &+\frac{3M_{D_1}^3(s'+M_{D_1}^2-M_D^2)}{\sqrt{s'}\sigma_\pi(s')\lambda(s',M_{D_1}^2,M_D^2)}\operatorname{Im}f_{1,\perp}^{(1)}(s')\end{aligned}\right]\,ds'\nonumber\\
+&=\frac{(u-t)s^{n-1}}{\pi}\int_{s_{\rm th}}^\infty\frac{1}{(s'-s)s'^{n-1}}\nonumber\\*
+&\quad\times \left[\begin{aligned} &\frac{3M_{D_1}^2}{4\sqrt{s'}}\operatorname{Im}f_{1,0}^{(1)}(s')\\ &+\frac{3M_{D_1}^3(s'+M_{D_1}^2-M_D^2)}{\sqrt{s'}\sigma_\pi(s')\lambda(s',M_{D_1}^2,M_D^2)}\operatorname{Im}f_{1,\perp}^{(1)}(s')\end{aligned}\right]\,ds'\nonumber\\
+&-\frac{(2u-\Sigma_0)s^{n-1}}{\pi}\int_{s_{\rm th}}^\infty\frac{1}{s'^{n}}\nonumber\\*
+&\quad\times \left[\begin{aligned} &\frac{3M_{D_1}^2}{4\sqrt{s'}}\operatorname{Im}f_{1,0}^{(1)}(s')\\ &+\frac{3M_{D_1}^3(s'+M_{D_1}^2-M_D^2)}{\sqrt{s'}\sigma_\pi(s')\lambda(s',M_{D_1}^2,M_D^2)}\operatorname{Im}f_{1,\perp}^{(1)}(s')\end{aligned}\right]\,ds'.
+\label{eq:kernel-s-u}
+\end{align}
+The last equality uses $s+2u-\Sigma_0=u-t$.
+The final moment is a polynomial of degree $n-1$ in $s$ on this
+fixed-variable line. Its coefficient is allowed to depend on the
+invariant held fixed.
+
+\subsection{The $s$-channel $P$-wave factor at fixed $t$}
+
+Here $a=\Sigma_0-2t$, $b=-1$ and $x=s$. We display the numerator split, the reduced kernel, and every moment:
+\begin{align}
+&\frac{s^{n}}{\pi}\int_{s_{\rm th}}^\infty\frac{(\Sigma_0-2t-s')}{(s'-s)s'^{n}}\nonumber\\*
+&\quad\times \left[\begin{aligned} &\frac{3M_{D_1}^2}{4\sqrt{s'}}\operatorname{Im}f_{1,0}^{(1)}(s')\\ &+\frac{3M_{D_1}^3(s'+M_{D_1}^2-M_D^2)}{\sqrt{s'}\sigma_\pi(s')\lambda(s',M_{D_1}^2,M_D^2)}\operatorname{Im}f_{1,\perp}^{(1)}(s')\end{aligned}\right]\,ds'\nonumber\\
+&=\frac{(\Sigma_0-2t)s^{n}}{\pi}\int_{s_{\rm th}}^\infty\frac{1}{(s'-s)s'^{n}}\nonumber\\*
+&\quad\times \left[\begin{aligned} &\frac{3M_{D_1}^2}{4\sqrt{s'}}\operatorname{Im}f_{1,0}^{(1)}(s')\\ &+\frac{3M_{D_1}^3(s'+M_{D_1}^2-M_D^2)}{\sqrt{s'}\sigma_\pi(s')\lambda(s',M_{D_1}^2,M_D^2)}\operatorname{Im}f_{1,\perp}^{(1)}(s')\end{aligned}\right]\,ds'\nonumber\\
+&-\frac{s^{n}}{\pi}\int_{s_{\rm th}}^\infty\frac{1}{(s'-s)s'^{n-1}}\nonumber\\*
+&\quad\times \left[\begin{aligned} &\frac{3M_{D_1}^2}{4\sqrt{s'}}\operatorname{Im}f_{1,0}^{(1)}(s')\\ &+\frac{3M_{D_1}^3(s'+M_{D_1}^2-M_D^2)}{\sqrt{s'}\sigma_\pi(s')\lambda(s',M_{D_1}^2,M_D^2)}\operatorname{Im}f_{1,\perp}^{(1)}(s')\end{aligned}\right]\,ds'\nonumber\\
+&=\frac{(\Sigma_0-2t)s^{n-1}}{\pi}\int_{s_{\rm th}}^\infty\frac{1}{(s'-s)s'^{n-1}}\nonumber\\*
+&\quad\times \left[\begin{aligned} &\frac{3M_{D_1}^2}{4\sqrt{s'}}\operatorname{Im}f_{1,0}^{(1)}(s')\\ &+\frac{3M_{D_1}^3(s'+M_{D_1}^2-M_D^2)}{\sqrt{s'}\sigma_\pi(s')\lambda(s',M_{D_1}^2,M_D^2)}\operatorname{Im}f_{1,\perp}^{(1)}(s')\end{aligned}\right]\,ds'\nonumber\\
+&-\frac{(\Sigma_0-2t)s^{n-1}}{\pi}\int_{s_{\rm th}}^\infty\frac{1}{s'^{n}}\nonumber\\*
+&\quad\times \left[\begin{aligned} &\frac{3M_{D_1}^2}{4\sqrt{s'}}\operatorname{Im}f_{1,0}^{(1)}(s')\\ &+\frac{3M_{D_1}^3(s'+M_{D_1}^2-M_D^2)}{\sqrt{s'}\sigma_\pi(s')\lambda(s',M_{D_1}^2,M_D^2)}\operatorname{Im}f_{1,\perp}^{(1)}(s')\end{aligned}\right]\,ds'\nonumber\\
+&-\frac{s^{n}}{\pi}\int_{s_{\rm th}}^\infty\frac{1}{(s'-s)s'^{n-1}}\nonumber\\*
+&\quad\times \left[\begin{aligned} &\frac{3M_{D_1}^2}{4\sqrt{s'}}\operatorname{Im}f_{1,0}^{(1)}(s')\\ &+\frac{3M_{D_1}^3(s'+M_{D_1}^2-M_D^2)}{\sqrt{s'}\sigma_\pi(s')\lambda(s',M_{D_1}^2,M_D^2)}\operatorname{Im}f_{1,\perp}^{(1)}(s')\end{aligned}\right]\,ds'\nonumber\\
+&=\frac{(u-t)s^{n-1}}{\pi}\int_{s_{\rm th}}^\infty\frac{1}{(s'-s)s'^{n-1}}\nonumber\\*
+&\quad\times \left[\begin{aligned} &\frac{3M_{D_1}^2}{4\sqrt{s'}}\operatorname{Im}f_{1,0}^{(1)}(s')\\ &+\frac{3M_{D_1}^3(s'+M_{D_1}^2-M_D^2)}{\sqrt{s'}\sigma_\pi(s')\lambda(s',M_{D_1}^2,M_D^2)}\operatorname{Im}f_{1,\perp}^{(1)}(s')\end{aligned}\right]\,ds'\nonumber\\
+&-\frac{(\Sigma_0-2t)s^{n-1}}{\pi}\int_{s_{\rm th}}^\infty\frac{1}{s'^{n}}\nonumber\\*
+&\quad\times \left[\begin{aligned} &\frac{3M_{D_1}^2}{4\sqrt{s'}}\operatorname{Im}f_{1,0}^{(1)}(s')\\ &+\frac{3M_{D_1}^3(s'+M_{D_1}^2-M_D^2)}{\sqrt{s'}\sigma_\pi(s')\lambda(s',M_{D_1}^2,M_D^2)}\operatorname{Im}f_{1,\perp}^{(1)}(s')\end{aligned}\right]\,ds'.
+\label{eq:kernel-s-t}
+\end{align}
+The last equality uses $\Sigma_0-2t-s=u-t$.
+The final moment is a polynomial of degree $n-1$ in $s$ on this
+fixed-variable line. Its coefficient is allowed to depend on the
+invariant held fixed.
+
+The nonpolynomial terms in \eqref{eq:kernel-s-u} and
+\eqref{eq:kernel-s-t} agree; their polynomial remainders differ.
+Multiplication by $1/M_{D_1}^2$ supplies the complete
+$\mathcal F_A^{(1)}$ contribution. Both original helicity components
+have been retained in every displayed integral.
+
+\subsection{The crossed quadratic factor at fixed $u$}
+
+Expand the numerator:
+\begin{equation}
+t'(\Sigma_0-2u-t')+\Delta_{D_1\pi}\Delta_{D\pi}
+=\Delta_{D_1\pi}\Delta_{D\pi}+(\Sigma_0-2u)t'-t'^2.
+\end{equation}
+Apply the two-step kernel identity to its constant term, the one-step
+identity to its linear term, and no further reduction to its quadratic
+term. Expanding the resulting products gives all six terms:
+\begin{align}
+&\frac{t^{n}}{\pi}\int_{t_{\rm th}}^\infty\frac{[t'(\Sigma_0-2u-t')+\Delta_{D_1\pi}\Delta_{D\pi}]}{(t'-t)t'^{n}}\nonumber\\*
+&\quad\times \left[\begin{aligned} &-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(I)}(t')\\ &+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(I)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&=\frac{\Delta_{D_1\pi}\Delta_{D\pi}t^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(t'-t)t'^{n-2}}\nonumber\\*
+&\quad\times \left[\begin{aligned} &-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(I)}(t')\\ &+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(I)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&-\frac{\Delta_{D_1\pi}\Delta_{D\pi}t^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{t'^{n-1}}\nonumber\\*
+&\quad\times \left[\begin{aligned} &-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(I)}(t')\\ &+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(I)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&-\frac{\Delta_{D_1\pi}\Delta_{D\pi}t^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{t'^{n}}\nonumber\\*
+&\quad\times \left[\begin{aligned} &-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(I)}(t')\\ &+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(I)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&+\frac{(\Sigma_0-2u)t^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(t'-t)t'^{n-2}}\nonumber\\*
+&\quad\times \left[\begin{aligned} &-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(I)}(t')\\ &+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(I)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&-\frac{(\Sigma_0-2u)t^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{t'^{n-1}}\nonumber\\*
+&\quad\times \left[\begin{aligned} &-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(I)}(t')\\ &+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(I)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&-\frac{t^{n}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(t'-t)t'^{n-2}}\nonumber\\*
+&\quad\times \left[\begin{aligned} &-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(I)}(t')\\ &+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(I)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&=\frac{[\Delta_{D_1\pi}\Delta_{D\pi}+(\Sigma_0-2u)t-t^2]t^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(t'-t)t'^{n-2}}\nonumber\\*
+&\quad\times \left[\begin{aligned} &-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(I)}(t')\\ &+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(I)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&-\frac{[\Delta_{D_1\pi}\Delta_{D\pi}+(\Sigma_0-2u)t]t^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{t'^{n-1}}\nonumber\\*
+&\quad\times \left[\begin{aligned} &-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(I)}(t')\\ &+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(I)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&-\frac{\Delta_{D_1\pi}\Delta_{D\pi}t^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{t'^{n}}\nonumber\\*
+&\quad\times \left[\begin{aligned} &-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(I)}(t')\\ &+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(I)}(t')\end{aligned}\right]\,dt'.
+\label{eq:kernel-t-u-expand}
+\end{align}
+Since $\Sigma_0-2u-t=s-u$, the first external coefficient is
+$t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}$. Both remaining moments
+have polynomial coefficients of degree at most $n-1$ in $t$, hence
+also in $s$ at fixed $u$. The two helicity terms are kept within each
+integral and its prescribed common regulator.
+
+\subsection{The other three crossed quadratic factors}
+
+For the fixed-$t$ $u$ integral, use
+$a=\Delta_{D_1\pi}\Delta_{D\pi}$, $b=\Sigma_0-2t$, and $c=-1$
+in \eqref{eq:kernel-quadratic}. The original $u$-channel wave labels
+are retained throughout:
+\begin{align}
+&\frac{u^{n}}{\pi}\int_{t_{\rm th}}^\infty\frac{[u'(\Sigma_0-2t-u')+\Delta_{D_1\pi}\Delta_{D\pi}]}{(u'-u)u'^{n}}\nonumber\\*
+&\quad\times \left[\begin{aligned} &-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(I)}(u')\\ &+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(I)}(u')\end{aligned}\right]\,du'\nonumber\\
+&=\frac{[u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}]u^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(u'-u)u'^{n-2}}\nonumber\\*
+&\quad\times \left[\begin{aligned} &-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(I)}(u')\\ &+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(I)}(u')\end{aligned}\right]\,du'\nonumber\\
+&-\frac{[\Delta_{D_1\pi}\Delta_{D\pi}+(\Sigma_0-2t)u]u^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{u'^{n-1}}\nonumber\\*
+&\quad\times \left[\begin{aligned} &-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(I)}(u')\\ &+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(I)}(u')\end{aligned}\right]\,du'\nonumber\\
+&-\frac{\Delta_{D_1\pi}\Delta_{D\pi}u^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{u'^{n}}\nonumber\\*
+&\quad\times \left[\begin{aligned} &-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(I)}(u')\\ &+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(I)}(u')\end{aligned}\right]\,du'.
+\label{eq:kernel-u-t}
+\end{align}
+At fixed $s$, the quadratic terms instead have positive sign:
+\begin{align}
+t'(2s-\Sigma_0+t')+\Delta_{D_1\pi}\Delta_{D\pi}
+ &=\Delta_{D_1\pi}\Delta_{D\pi}+(2s-\Sigma_0)t'+t'^2,\\
+u'(2s-\Sigma_0+u')+\Delta_{D_1\pi}\Delta_{D\pi}
+ &=\Delta_{D_1\pi}\Delta_{D\pi}+(2s-\Sigma_0)u'+u'^2.
+\end{align}
+Thus $a=\Delta_{D_1\pi}\Delta_{D\pi}$, $b=2s-\Sigma_0$ and $c=+1$.
+For the $t$ integral this gives
+\begin{align}
+&\frac{t^{n}}{\pi}\int_{t_{\rm th}}^\infty\frac{[t'(2s-\Sigma_0+t')+\Delta_{D_1\pi}\Delta_{D\pi}]}{(t'-t)t'^{n}}\nonumber\\*
+&\quad\times \left[\begin{aligned} &-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(I)}(t')\\ &+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(I)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&=\frac{[t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}]t^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(t'-t)t'^{n-2}}\nonumber\\*
+&\quad\times \left[\begin{aligned} &-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(I)}(t')\\ &+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(I)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&-\frac{[\Delta_{D_1\pi}\Delta_{D\pi}+(2s-\Sigma_0)t]t^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{t'^{n-1}}\nonumber\\*
+&\quad\times \left[\begin{aligned} &-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(I)}(t')\\ &+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(I)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&-\frac{\Delta_{D_1\pi}\Delta_{D\pi}t^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{t'^{n}}\nonumber\\*
+&\quad\times \left[\begin{aligned} &-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(I)}(t')\\ &+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(I)}(t')\end{aligned}\right]\,dt'.
+\label{eq:kernel-t-s}
+\end{align}
+For the $u$ integral it gives
+\begin{align}
+&\frac{u^{n}}{\pi}\int_{t_{\rm th}}^\infty\frac{[u'(2s-\Sigma_0+u')+\Delta_{D_1\pi}\Delta_{D\pi}]}{(u'-u)u'^{n}}\nonumber\\*
+&\quad\times \left[\begin{aligned} &-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(I)}(u')\\ &+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(I)}(u')\end{aligned}\right]\,du'\nonumber\\
+&=\frac{[u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}]u^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(u'-u)u'^{n-2}}\nonumber\\*
+&\quad\times \left[\begin{aligned} &-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(I)}(u')\\ &+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(I)}(u')\end{aligned}\right]\,du'\nonumber\\
+&-\frac{[\Delta_{D_1\pi}\Delta_{D\pi}+(2s-\Sigma_0)u]u^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{u'^{n-1}}\nonumber\\*
+&\quad\times \left[\begin{aligned} &-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(I)}(u')\\ &+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(I)}(u')\end{aligned}\right]\,du'\nonumber\\
+&-\frac{\Delta_{D_1\pi}\Delta_{D\pi}u^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{u'^{n}}\nonumber\\*
+&\quad\times \left[\begin{aligned} &-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(I)}(u')\\ &+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(I)}(u')\end{aligned}\right]\,du'.
+\label{eq:kernel-u-s}
+\end{align}
+Each of the four crossed quadratic identities applies separately
+to $I=1/2$ and $I=3/2$. Multiply by $1/M_{D_1}^4$ and by the
+isospin coefficient and sign present in the corresponding
+$\mathcal F_A$ or $\mathcal F_B$ equation. The only changes to the
+ordinary dispersive terms are the displayed polynomial moments; no
+original partial wave or mass-dependent coefficient has been omitted.
+
+\subsection{The crossed transverse factors}
+
+The remaining numerator is linear. Its coefficients are
+$(a,b)=(\Delta_{D\pi},-3)$ for $\mathcal F_A$ and
+$(a,b)=(\Delta_{D\pi},1)$ for $\mathcal F_B$.
+We give both channels explicitly, including the original transverse
+wave and its momentum normalization.
+
+\paragraph{The $t$ channel.}
+For the coefficient in $\mathcal F_A$,
+\begin{align}
+&\frac{t^{n}}{\pi}\int_{t_{\rm th}}^\infty\frac{(\Delta_{D\pi}-3t')}{(t'-t)t'^{n}}\nonumber\\*
+&\quad\times \frac{3M_{D_1}^3}{2t'q_{D\pi}(t')}\operatorname{Im}f_{1,\perp;t}^{(I)}(t')\,dt'\nonumber\\
+&=\frac{\Delta_{D\pi}t^{n}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(t'-t)t'^{n}}\nonumber\\*
+&\quad\times \frac{3M_{D_1}^3}{2t'q_{D\pi}(t')}\operatorname{Im}f_{1,\perp;t}^{(I)}(t')\,dt'\nonumber\\
+&-\frac{3t^{n}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(t'-t)t'^{n-1}}\nonumber\\*
+&\quad\times \frac{3M_{D_1}^3}{2t'q_{D\pi}(t')}\operatorname{Im}f_{1,\perp;t}^{(I)}(t')\,dt'\nonumber\\
+&=\frac{(\Delta_{D\pi}-3t)t^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(t'-t)t'^{n-1}}\nonumber\\*
+&\quad\times \frac{3M_{D_1}^3}{2t'q_{D\pi}(t')}\operatorname{Im}f_{1,\perp;t}^{(I)}(t')\,dt'\nonumber\\
+&-\frac{\Delta_{D\pi}t^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{t'^{n}}\nonumber\\*
+&\quad\times \frac{3M_{D_1}^3}{2t'q_{D\pi}(t')}\operatorname{Im}f_{1,\perp;t}^{(I)}(t')\,dt'.
+\label{eq:kernel-trans-F}
+\end{align}
+For the coefficient in $\mathcal F_B$,
+\begin{align}
+&\frac{t^{n}}{\pi}\int_{t_{\rm th}}^\infty\frac{(\Delta_{D\pi}+t')}{(t'-t)t'^{n}}\nonumber\\*
+&\quad\times \frac{3M_{D_1}^3}{2t'q_{D\pi}(t')}\operatorname{Im}f_{1,\perp;t}^{(I)}(t')\,dt'\nonumber\\
+&=\frac{\Delta_{D\pi}t^{n}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(t'-t)t'^{n}}\nonumber\\*
+&\quad\times \frac{3M_{D_1}^3}{2t'q_{D\pi}(t')}\operatorname{Im}f_{1,\perp;t}^{(I)}(t')\,dt'\nonumber\\
+&+\frac{t^{n}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(t'-t)t'^{n-1}}\nonumber\\*
+&\quad\times \frac{3M_{D_1}^3}{2t'q_{D\pi}(t')}\operatorname{Im}f_{1,\perp;t}^{(I)}(t')\,dt'\nonumber\\
+&=\frac{(\Delta_{D\pi}+t)t^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(t'-t)t'^{n-1}}\nonumber\\*
+&\quad\times \frac{3M_{D_1}^3}{2t'q_{D\pi}(t')}\operatorname{Im}f_{1,\perp;t}^{(I)}(t')\,dt'\nonumber\\
+&-\frac{\Delta_{D\pi}t^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{t'^{n}}\nonumber\\*
+&\quad\times \frac{3M_{D_1}^3}{2t'q_{D\pi}(t')}\operatorname{Im}f_{1,\perp;t}^{(I)}(t')\,dt'.
+\label{eq:kernel-trans-G}
+\end{align}
+\paragraph{The $u$ channel.}
+For the coefficient in $\mathcal F_A$,
+\begin{align}
+&\frac{u^{n}}{\pi}\int_{t_{\rm th}}^\infty\frac{(\Delta_{D\pi}-3u')}{(u'-u)u'^{n}}\nonumber\\*
+&\quad\times \frac{3M_{D_1}^3}{2u'q_{D\pi}(u')}\operatorname{Im}f_{1,\perp;u}^{(I)}(u')\,du'\nonumber\\
+&=\frac{\Delta_{D\pi}u^{n}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(u'-u)u'^{n}}\nonumber\\*
+&\quad\times \frac{3M_{D_1}^3}{2u'q_{D\pi}(u')}\operatorname{Im}f_{1,\perp;u}^{(I)}(u')\,du'\nonumber\\
+&-\frac{3u^{n}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(u'-u)u'^{n-1}}\nonumber\\*
+&\quad\times \frac{3M_{D_1}^3}{2u'q_{D\pi}(u')}\operatorname{Im}f_{1,\perp;u}^{(I)}(u')\,du'\nonumber\\
+&=\frac{(\Delta_{D\pi}-3u)u^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(u'-u)u'^{n-1}}\nonumber\\*
+&\quad\times \frac{3M_{D_1}^3}{2u'q_{D\pi}(u')}\operatorname{Im}f_{1,\perp;u}^{(I)}(u')\,du'\nonumber\\
+&-\frac{\Delta_{D\pi}u^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{u'^{n}}\nonumber\\*
+&\quad\times \frac{3M_{D_1}^3}{2u'q_{D\pi}(u')}\operatorname{Im}f_{1,\perp;u}^{(I)}(u')\,du'.
+\label{eq:kernel-trans-F-u}
+\end{align}
+For the coefficient in $\mathcal F_B$,
+\begin{align}
+&\frac{u^{n}}{\pi}\int_{t_{\rm th}}^\infty\frac{(\Delta_{D\pi}+u')}{(u'-u)u'^{n}}\nonumber\\*
+&\quad\times \frac{3M_{D_1}^3}{2u'q_{D\pi}(u')}\operatorname{Im}f_{1,\perp;u}^{(I)}(u')\,du'\nonumber\\
+&=\frac{\Delta_{D\pi}u^{n}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(u'-u)u'^{n}}\nonumber\\*
+&\quad\times \frac{3M_{D_1}^3}{2u'q_{D\pi}(u')}\operatorname{Im}f_{1,\perp;u}^{(I)}(u')\,du'\nonumber\\
+&+\frac{u^{n}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(u'-u)u'^{n-1}}\nonumber\\*
+&\quad\times \frac{3M_{D_1}^3}{2u'q_{D\pi}(u')}\operatorname{Im}f_{1,\perp;u}^{(I)}(u')\,du'\nonumber\\
+&=\frac{(\Delta_{D\pi}+u)u^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(u'-u)u'^{n-1}}\nonumber\\*
+&\quad\times \frac{3M_{D_1}^3}{2u'q_{D\pi}(u')}\operatorname{Im}f_{1,\perp;u}^{(I)}(u')\,du'\nonumber\\
+&-\frac{\Delta_{D\pi}u^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{u'^{n}}\nonumber\\*
+&\quad\times \frac{3M_{D_1}^3}{2u'q_{D\pi}(u')}\operatorname{Im}f_{1,\perp;u}^{(I)}(u')\,du'.
+\label{eq:kernel-trans-G-u}
+\end{align}
+These identities hold for each $I=1/2,3/2$. Restore the factor
+$1/(2M_{D_1}^2)$ and the sign appearing in the relevant
+$\mathcal F_A$ or $\mathcal F_B$ expression. In particular, the
+$u$-channel $\mathcal F_B$ term has the sign inherited from its
+original partial-wave expansion. Every remainder above has degree at
+most $n-1$ in the active variable, because $t$ and $u$ are affine
+functions of that variable on their respective fixed-variable lines.
+This establishes the required polynomial degree using only the
+original reduced partial waves.
+
+
+\section{The three rearranged representations}
+\label{sec:rearranged}
+
+Apply the preceding identities separately to every term in
+Section~\ref{sec:insert}. The integrals of the remainders are included
+in the subtraction polynomials, whose names are retained. The longitudinal $S$-wave integrals and the transverse $s$-channel
+integral in $\mathcal F_B^{(1)}$ remain $n$-subtracted. The factor $u-t$ lowers its integral order to $n-1$;
+the crossed quadratic factors lower theirs to $n-2$; the crossed
+linear factors lower theirs to $n-1$. The explicit results are:
+
+\subsection{Fixed $u$ after rearrangement}
+
+\begin{align}
+\mathcal F_{A,s}^{(0),u}(s)&=P_{A,n-1}^{(0),u}(s)\nonumber\\*
+&\quad+\frac{s^n}{\pi}\int_{s_{\rm th}}^\infty\frac{M_{D_1}^2\operatorname{Im}f_{0,0}^{(0)}(s')}{\sqrt{s'}(s'-s-i0)s'^{n}}\,ds'\nonumber\\
+&\quad+\frac{\sqrt6}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(1/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad+\frac{\sqrt6}{3}\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{t^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(t'-t-i0)t'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(1/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad-\frac{\sqrt6}{3}\frac{\Delta_{D\pi}-3t}{2M_{D_1}^2}\frac{t^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n-1}}\,dt'\nonumber\\
+&\quad+\frac{2\sqrt6}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(3/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad+\frac{2\sqrt6}{3}\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{t^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(t'-t-i0)t'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(3/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad-\frac{2\sqrt6}{3}\frac{\Delta_{D\pi}-3t}{2M_{D_1}^2}\frac{t^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n-1}}\,dt'
+\label{rearranged-F0-u}
+\end{align}
+
+\begin{align}
+\mathcal F_{B,s}^{(0),u}(s)&=P_{B,n-1}^{(0),u}(s)\nonumber\\*
+&\quad-\frac{\sqrt6}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(1/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad-\frac{\sqrt6}{3}\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{t^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(t'-t-i0)t'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(1/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad+\frac{\sqrt6}{3}\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}\frac{t^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n-1}}\,dt'\nonumber\\
+&\quad-\frac{2\sqrt6}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(3/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad-\frac{2\sqrt6}{3}\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{t^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(t'-t-i0)t'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(3/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad+\frac{2\sqrt6}{3}\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}\frac{t^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n-1}}\,dt'
+\label{rearranged-G0-u}
+\end{align}
+
+\begin{align}
+\mathcal F_{A,s}^{(1),u}(s)&=P_{A,n-1}^{(1),u}(s)\nonumber\\*
+&\quad+\frac{u-t}{M_{D_1}^2}\frac{s^{n-1}}{\pi}\int_{s_{\rm th}}^\infty\frac{1}{(s'-s-i0)s'^{n-1}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&\frac{3M_{D_1}^2}{4\sqrt{s'}}\operatorname{Im}f_{1,0}^{(1)}(s')\\[2pt]&{}+\frac{3M_{D_1}^3(s'+M_{D_1}^2-M_D^2)}{\sqrt{s'}\,\sigma_\pi(s')\lambda(s',M_{D_1}^2,M_D^2)}\operatorname{Im}f_{1,\perp}^{(1)}(s')\end{aligned}\right]\,ds'\nonumber\\
+&\quad-\frac{2}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(1/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad-\frac{2}{3}\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{t^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(t'-t-i0)t'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(1/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad+\frac{2}{3}\frac{\Delta_{D\pi}-3t}{2M_{D_1}^2}\frac{t^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n-1}}\,dt'\nonumber\\
+&\quad+\frac{2}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(3/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad+\frac{2}{3}\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{t^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(t'-t-i0)t'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(3/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad-\frac{2}{3}\frac{\Delta_{D\pi}-3t}{2M_{D_1}^2}\frac{t^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n-1}}\,dt'
+\label{rearranged-F1-u}
+\end{align}
+
+\begin{align}
+\mathcal F_{B,s}^{(1),u}(s)&=P_{B,n-1}^{(1),u}(s)\nonumber\\*
+&\quad+\frac{s^n}{\pi}\int_{s_{\rm th}}^\infty\frac{3M_{D_1}\operatorname{Im}f_{1,\perp}^{(1)}(s')}{\sqrt{s'}\,\sigma_\pi(s')(s'-s-i0)s'^{n}}\,ds'\nonumber\\
+&\quad+\frac{2}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(1/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad+\frac{2}{3}\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{t^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(t'-t-i0)t'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(1/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad-\frac{2}{3}\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}\frac{t^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n-1}}\,dt'\nonumber\\
+&\quad-\frac{2}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(3/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad-\frac{2}{3}\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{t^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(t'-t-i0)t'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(3/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad+\frac{2}{3}\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}\frac{t^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n-1}}\,dt'
+\label{rearranged-G1-u}
+\end{align}
+
+\subsection{Fixed $t$ after rearrangement}
+
+\begin{align}
+\mathcal F_{A,s}^{(0),t}(s)&=P_{A,n-1}^{(0),t}(s)\nonumber\\*
+&\quad+\frac{s^n}{\pi}\int_{s_{\rm th}}^\infty\frac{M_{D_1}^2\operatorname{Im}f_{0,0}^{(0)}(s')}{\sqrt{s'}(s'-s-i0)s'^{n}}\,ds'\nonumber\\
+&\quad+\frac{\sqrt6}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(1/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad+\frac{\sqrt6}{3}\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{u^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(u'-u-i0)u'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(1/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad-\frac{\sqrt6}{3}\frac{\Delta_{D\pi}-3u}{2M_{D_1}^2}\frac{u^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n-1}}\,du'\nonumber\\
+&\quad+\frac{2\sqrt6}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(3/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad+\frac{2\sqrt6}{3}\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{u^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(u'-u-i0)u'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(3/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad-\frac{2\sqrt6}{3}\frac{\Delta_{D\pi}-3u}{2M_{D_1}^2}\frac{u^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n-1}}\,du'
+\label{rearranged-F0-t}
+\end{align}
+
+\begin{align}
+\mathcal F_{B,s}^{(0),t}(s)&=P_{B,n-1}^{(0),t}(s)\nonumber\\*
+&\quad+\frac{\sqrt6}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(1/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad+\frac{\sqrt6}{3}\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{u^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(u'-u-i0)u'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(1/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad-\frac{\sqrt6}{3}\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}\frac{u^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n-1}}\,du'\nonumber\\
+&\quad+\frac{2\sqrt6}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(3/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad+\frac{2\sqrt6}{3}\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{u^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(u'-u-i0)u'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(3/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad-\frac{2\sqrt6}{3}\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}\frac{u^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n-1}}\,du'
+\label{rearranged-G0-t}
+\end{align}
+
+\begin{align}
+\mathcal F_{A,s}^{(1),t}(s)&=P_{A,n-1}^{(1),t}(s)\nonumber\\*
+&\quad+\frac{u-t}{M_{D_1}^2}\frac{s^{n-1}}{\pi}\int_{s_{\rm th}}^\infty\frac{1}{(s'-s-i0)s'^{n-1}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&\frac{3M_{D_1}^2}{4\sqrt{s'}}\operatorname{Im}f_{1,0}^{(1)}(s')\\[2pt]&{}+\frac{3M_{D_1}^3(s'+M_{D_1}^2-M_D^2)}{\sqrt{s'}\,\sigma_\pi(s')\lambda(s',M_{D_1}^2,M_D^2)}\operatorname{Im}f_{1,\perp}^{(1)}(s')\end{aligned}\right]\,ds'\nonumber\\
+&\quad+\frac{2}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(1/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad+\frac{2}{3}\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{u^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(u'-u-i0)u'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(1/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad-\frac{2}{3}\frac{\Delta_{D\pi}-3u}{2M_{D_1}^2}\frac{u^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n-1}}\,du'\nonumber\\
+&\quad-\frac{2}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(3/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad-\frac{2}{3}\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{u^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(u'-u-i0)u'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(3/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad+\frac{2}{3}\frac{\Delta_{D\pi}-3u}{2M_{D_1}^2}\frac{u^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n-1}}\,du'
+\label{rearranged-F1-t}
+\end{align}
+
+\begin{align}
+\mathcal F_{B,s}^{(1),t}(s)&=P_{B,n-1}^{(1),t}(s)\nonumber\\*
+&\quad+\frac{s^n}{\pi}\int_{s_{\rm th}}^\infty\frac{3M_{D_1}\operatorname{Im}f_{1,\perp}^{(1)}(s')}{\sqrt{s'}\,\sigma_\pi(s')(s'-s-i0)s'^{n}}\,ds'\nonumber\\
+&\quad+\frac{2}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(1/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad+\frac{2}{3}\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{u^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(u'-u-i0)u'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(1/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad-\frac{2}{3}\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}\frac{u^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n-1}}\,du'\nonumber\\
+&\quad-\frac{2}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(3/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad-\frac{2}{3}\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{u^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(u'-u-i0)u'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(3/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad+\frac{2}{3}\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}\frac{u^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n-1}}\,du'
+\label{rearranged-G1-t}
+\end{align}
+
+\subsection{Fixed $s$ after rearrangement}
+
+\begin{align}
+\mathcal F_{A,t}^{(0),s}(t)&=P_{A,n-1}^{(0),s}(t)\nonumber\\*
+&\quad+\frac{\sqrt6}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(1/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad+\frac{\sqrt6}{3}\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{t^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(t'-t-i0)t'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(1/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad-\frac{\sqrt6}{3}\frac{\Delta_{D\pi}-3t}{2M_{D_1}^2}\frac{t^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n-1}}\,dt'\nonumber\\
+&\quad+\frac{2\sqrt6}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(3/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad+\frac{2\sqrt6}{3}\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{t^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(t'-t-i0)t'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(3/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad-\frac{2\sqrt6}{3}\frac{\Delta_{D\pi}-3t}{2M_{D_1}^2}\frac{t^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n-1}}\,dt'\nonumber\\
+&\quad+\frac{\sqrt6}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(1/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad+\frac{\sqrt6}{3}\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{u^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(u'-u-i0)u'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(1/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad-\frac{\sqrt6}{3}\frac{\Delta_{D\pi}-3u}{2M_{D_1}^2}\frac{u^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n-1}}\,du'\nonumber\\
+&\quad+\frac{2\sqrt6}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(3/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad+\frac{2\sqrt6}{3}\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{u^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(u'-u-i0)u'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(3/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad-\frac{2\sqrt6}{3}\frac{\Delta_{D\pi}-3u}{2M_{D_1}^2}\frac{u^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n-1}}\,du'
+\label{rearranged-F0-s}
+\end{align}
+
+\begin{align}
+\mathcal F_{B,t}^{(0),s}(t)&=P_{B,n-1}^{(0),s}(t)\nonumber\\*
+&\quad-\frac{\sqrt6}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(1/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad-\frac{\sqrt6}{3}\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{t^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(t'-t-i0)t'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(1/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad+\frac{\sqrt6}{3}\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}\frac{t^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n-1}}\,dt'\nonumber\\
+&\quad-\frac{2\sqrt6}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(3/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad-\frac{2\sqrt6}{3}\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{t^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(t'-t-i0)t'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(3/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad+\frac{2\sqrt6}{3}\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}\frac{t^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n-1}}\,dt'\nonumber\\
+&\quad+\frac{\sqrt6}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(1/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad+\frac{\sqrt6}{3}\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{u^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(u'-u-i0)u'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(1/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad-\frac{\sqrt6}{3}\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}\frac{u^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n-1}}\,du'\nonumber\\
+&\quad+\frac{2\sqrt6}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(3/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad+\frac{2\sqrt6}{3}\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{u^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(u'-u-i0)u'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(3/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad-\frac{2\sqrt6}{3}\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}\frac{u^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n-1}}\,du'
+\label{rearranged-G0-s}
+\end{align}
+
+\begin{align}
+\mathcal F_{A,t}^{(1),s}(t)&=P_{A,n-1}^{(1),s}(t)\nonumber\\*
+&\quad-\frac{2}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(1/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad-\frac{2}{3}\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{t^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(t'-t-i0)t'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(1/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad+\frac{2}{3}\frac{\Delta_{D\pi}-3t}{2M_{D_1}^2}\frac{t^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n-1}}\,dt'\nonumber\\
+&\quad+\frac{2}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(3/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad+\frac{2}{3}\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{t^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(t'-t-i0)t'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(3/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad-\frac{2}{3}\frac{\Delta_{D\pi}-3t}{2M_{D_1}^2}\frac{t^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n-1}}\,dt'\nonumber\\
+&\quad+\frac{2}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(1/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad+\frac{2}{3}\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{u^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(u'-u-i0)u'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(1/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad-\frac{2}{3}\frac{\Delta_{D\pi}-3u}{2M_{D_1}^2}\frac{u^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n-1}}\,du'\nonumber\\
+&\quad-\frac{2}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(3/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad-\frac{2}{3}\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{u^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(u'-u-i0)u'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(3/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad+\frac{2}{3}\frac{\Delta_{D\pi}-3u}{2M_{D_1}^2}\frac{u^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n-1}}\,du'
+\label{rearranged-F1-s}
+\end{align}
+
+\begin{align}
+\mathcal F_{B,t}^{(1),s}(t)&=P_{B,n-1}^{(1),s}(t)\nonumber\\*
+&\quad+\frac{2}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(1/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad+\frac{2}{3}\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{t^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(t'-t-i0)t'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(1/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad-\frac{2}{3}\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}\frac{t^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n-1}}\,dt'\nonumber\\
+&\quad-\frac{2}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(3/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad-\frac{2}{3}\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{t^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(t'-t-i0)t'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(3/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad+\frac{2}{3}\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}\frac{t^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n-1}}\,dt'\nonumber\\
+&\quad+\frac{2}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(1/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad+\frac{2}{3}\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{u^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(u'-u-i0)u'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(1/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad-\frac{2}{3}\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}\frac{u^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n-1}}\,du'\nonumber\\
+&\quad-\frac{2}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(3/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad-\frac{2}{3}\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{u^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(u'-u-i0)u'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(3/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad+\frac{2}{3}\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}\frac{u^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n-1}}\,du'
+\label{rearranged-G1-s}
+\end{align}
+
+
+\section{Restoring the third channel and matching the representations}
+\label{sec:restore}
+
+Each rearranged expression contains two channels explicitly. The third
+channel is contained in its subtraction functions. To see this
+without making an additional ansatz, hold $u$ fixed. The $u$-channel
+integrals are then functions of the fixed number $u$, and their only
+remaining $s$ dependence is through
+\begin{equation}
+u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}
+=2us+u(u-\Sigma_0)+\Delta_{D_1\pi}\Delta_{D\pi}.
+\end{equation}
+This is affine in $s$. At fixed $t$, the missing $t$-channel factor is
+\begin{equation}
+t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}
+=2ts+t(t-\Sigma_0)+\Delta_{D_1\pi}\Delta_{D\pi},
+\end{equation}
+again affine in $s$. At fixed $s$, the only nonconstant factor of the
+missing $s$ channel is
+\begin{equation}
+u-t=\Sigma_0-s-2t,
+\end{equation}
+which is affine in $t$. All other coefficients in a missing channel
+are constant in the active variable. Hence every missing-channel
+expression is an allowed part of the polynomial for $n\geq2$.
+
+For this paragraph only, denote the polynomial in the preceding section
+by $\overline P$, and the residual polynomial after extracting the
+third channel by $P$. The complete extraction is written out below.
+This merely adds and subtracts the displayed expression; it leaves
+each fixed-variable identity unchanged.
+
+\subsection{Polynomial change at fixed $u$}
+
+\begin{align}
+\overline P_{A,n-1}^{(0),u}(s)&=P_{A,n-1}^{(0),u}(s)\nonumber\\*
+&\quad+\frac{\sqrt6}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(1/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad+\frac{\sqrt6}{3}\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{u^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(u'-u-i0)u'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(1/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad-\frac{\sqrt6}{3}\frac{\Delta_{D\pi}-3u}{2M_{D_1}^2}\frac{u^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n-1}}\,du'\nonumber\\
+&\quad+\frac{2\sqrt6}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(3/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad+\frac{2\sqrt6}{3}\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{u^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(u'-u-i0)u'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(3/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad-\frac{2\sqrt6}{3}\frac{\Delta_{D\pi}-3u}{2M_{D_1}^2}\frac{u^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n-1}}\,du'
+\label{restore-F0-u}
+\end{align}
+
+\begin{align}
+\overline P_{B,n-1}^{(0),u}(s)&=P_{B,n-1}^{(0),u}(s)\nonumber\\*
+&\quad+\frac{\sqrt6}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(1/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad+\frac{\sqrt6}{3}\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{u^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(u'-u-i0)u'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(1/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad-\frac{\sqrt6}{3}\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}\frac{u^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n-1}}\,du'\nonumber\\
+&\quad+\frac{2\sqrt6}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(3/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad+\frac{2\sqrt6}{3}\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{u^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(u'-u-i0)u'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(3/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad-\frac{2\sqrt6}{3}\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}\frac{u^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n-1}}\,du'
+\label{restore-G0-u}
+\end{align}
+
+\begin{align}
+\overline P_{A,n-1}^{(1),u}(s)&=P_{A,n-1}^{(1),u}(s)\nonumber\\*
+&\quad+\frac{2}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(1/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad+\frac{2}{3}\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{u^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(u'-u-i0)u'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(1/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad-\frac{2}{3}\frac{\Delta_{D\pi}-3u}{2M_{D_1}^2}\frac{u^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n-1}}\,du'\nonumber\\
+&\quad-\frac{2}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(3/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad-\frac{2}{3}\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{u^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(u'-u-i0)u'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(3/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad+\frac{2}{3}\frac{\Delta_{D\pi}-3u}{2M_{D_1}^2}\frac{u^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n-1}}\,du'
+\label{restore-F1-u}
+\end{align}
+
+\begin{align}
+\overline P_{B,n-1}^{(1),u}(s)&=P_{B,n-1}^{(1),u}(s)\nonumber\\*
+&\quad+\frac{2}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(1/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad+\frac{2}{3}\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{u^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(u'-u-i0)u'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(1/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad-\frac{2}{3}\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}\frac{u^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n-1}}\,du'\nonumber\\
+&\quad-\frac{2}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(3/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad-\frac{2}{3}\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{u^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(u'-u-i0)u'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(3/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad+\frac{2}{3}\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}\frac{u^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n-1}}\,du'
+\label{restore-G1-u}
+\end{align}
+
+\subsection{Polynomial change at fixed $t$}
+
+\begin{align}
+\overline P_{A,n-1}^{(0),t}(s)&=P_{A,n-1}^{(0),t}(s)\nonumber\\*
+&\quad+\frac{\sqrt6}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(1/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad+\frac{\sqrt6}{3}\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{t^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(t'-t-i0)t'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(1/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad-\frac{\sqrt6}{3}\frac{\Delta_{D\pi}-3t}{2M_{D_1}^2}\frac{t^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n-1}}\,dt'\nonumber\\
+&\quad+\frac{2\sqrt6}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(3/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad+\frac{2\sqrt6}{3}\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{t^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(t'-t-i0)t'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(3/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad-\frac{2\sqrt6}{3}\frac{\Delta_{D\pi}-3t}{2M_{D_1}^2}\frac{t^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n-1}}\,dt'
+\label{restore-F0-t}
+\end{align}
+
+\begin{align}
+\overline P_{B,n-1}^{(0),t}(s)&=P_{B,n-1}^{(0),t}(s)\nonumber\\*
+&\quad-\frac{\sqrt6}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(1/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad-\frac{\sqrt6}{3}\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{t^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(t'-t-i0)t'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(1/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad+\frac{\sqrt6}{3}\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}\frac{t^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n-1}}\,dt'\nonumber\\
+&\quad-\frac{2\sqrt6}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(3/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad-\frac{2\sqrt6}{3}\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{t^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(t'-t-i0)t'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(3/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad+\frac{2\sqrt6}{3}\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}\frac{t^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n-1}}\,dt'
+\label{restore-G0-t}
+\end{align}
+
+\begin{align}
+\overline P_{A,n-1}^{(1),t}(s)&=P_{A,n-1}^{(1),t}(s)\nonumber\\*
+&\quad-\frac{2}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(1/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad-\frac{2}{3}\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{t^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(t'-t-i0)t'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(1/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad+\frac{2}{3}\frac{\Delta_{D\pi}-3t}{2M_{D_1}^2}\frac{t^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n-1}}\,dt'\nonumber\\
+&\quad+\frac{2}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(3/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad+\frac{2}{3}\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{t^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(t'-t-i0)t'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(3/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad-\frac{2}{3}\frac{\Delta_{D\pi}-3t}{2M_{D_1}^2}\frac{t^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n-1}}\,dt'
+\label{restore-F1-t}
+\end{align}
+
+\begin{align}
+\overline P_{B,n-1}^{(1),t}(s)&=P_{B,n-1}^{(1),t}(s)\nonumber\\*
+&\quad+\frac{2}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(1/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad+\frac{2}{3}\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{t^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(t'-t-i0)t'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(1/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad-\frac{2}{3}\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}\frac{t^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n-1}}\,dt'\nonumber\\
+&\quad-\frac{2}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(3/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad-\frac{2}{3}\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{t^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(t'-t-i0)t'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(3/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad+\frac{2}{3}\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}\frac{t^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n-1}}\,dt'
+\label{restore-G1-t}
+\end{align}
+
+\subsection{Polynomial change at fixed $s$}
+
+\begin{align}
+\overline P_{A,n-1}^{(0),s}(t)&=P_{A,n-1}^{(0),s}(t)\nonumber\\*
+&\quad+\frac{s^n}{\pi}\int_{s_{\rm th}}^\infty\frac{M_{D_1}^2\operatorname{Im}f_{0,0}^{(0)}(s')}{\sqrt{s'}(s'-s-i0)s'^{n}}\,ds'
+\label{restore-F0-s}
+\end{align}
+
+\begin{align}
+\overline P_{B,n-1}^{(0),s}(t)&=P_{B,n-1}^{(0),s}(t)
+\label{restore-G0-s}
+\end{align}
+
+\begin{align}
+\overline P_{A,n-1}^{(1),s}(t)&=P_{A,n-1}^{(1),s}(t)\nonumber\\*
+&\quad+\frac{u-t}{M_{D_1}^2}\frac{s^{n-1}}{\pi}\int_{s_{\rm th}}^\infty\frac{1}{(s'-s-i0)s'^{n-1}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&\frac{3M_{D_1}^2}{4\sqrt{s'}}\operatorname{Im}f_{1,0}^{(1)}(s')\\[2pt]&{}+\frac{3M_{D_1}^3(s'+M_{D_1}^2-M_D^2)}{\sqrt{s'}\,\sigma_\pi(s')\lambda(s',M_{D_1}^2,M_D^2)}\operatorname{Im}f_{1,\perp}^{(1)}(s')\end{aligned}\right]\,ds'
+\label{restore-F1-s}
+\end{align}
+
+\begin{align}
+\overline P_{B,n-1}^{(1),s}(t)&=P_{B,n-1}^{(1),s}(t)\nonumber\\*
+&\quad+\frac{s^n}{\pi}\int_{s_{\rm th}}^\infty\frac{3M_{D_1}\operatorname{Im}f_{1,\perp}^{(1)}(s')}{\sqrt{s'}\,\sigma_\pi(s')(s'-s-i0)s'^{n}}\,ds'
+\label{restore-G1-s}
+\end{align}
+
+
+\subsection{Common three-channel expressions}
+
+After the preceding substitutions the nonpolynomial parts of all three
+representations agree term by term. Their residual polynomials must
+therefore satisfy, separately for $X=A,B$ and $I=0,1$,
+\begin{equation}
+P_{X,n-1}^{(I),u}(s)=P_{X,n-1}^{(I),t}(s)
+=P_{X,n-1}^{(I),s}(t),\qquad u=\Sigma_0-s-t.
+\label{eq:restore-match}
+\end{equation}
+Call this common residual $P_{X,n-1}^{(I)}(s,t,u)$. Before assigning
+its coefficients to single-variable functions, the four full
+dispersive expressions are as follows. Here $s,t,u$ are free subject
+only to their sum constraint.
+
+\begin{align}
+\mathcal F_{A}^{(0)}(s,t,u)&=P_{A,n-1}^{(0)}(s,t,u)\nonumber\\*
+&\quad+\frac{s^n}{\pi}\int_{s_{\rm th}}^\infty\frac{M_{D_1}^2\operatorname{Im}f_{0,0}^{(0)}(s')}{\sqrt{s'}(s'-s-i0)s'^{n}}\,ds'\nonumber\\
+&\quad+\frac{\sqrt6}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(1/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad+\frac{\sqrt6}{3}\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{t^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(t'-t-i0)t'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(1/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad-\frac{\sqrt6}{3}\frac{\Delta_{D\pi}-3t}{2M_{D_1}^2}\frac{t^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n-1}}\,dt'\nonumber\\
+&\quad+\frac{2\sqrt6}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(3/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad+\frac{2\sqrt6}{3}\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{t^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(t'-t-i0)t'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(3/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad-\frac{2\sqrt6}{3}\frac{\Delta_{D\pi}-3t}{2M_{D_1}^2}\frac{t^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n-1}}\,dt'\nonumber\\
+&\quad+\frac{\sqrt6}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(1/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad+\frac{\sqrt6}{3}\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{u^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(u'-u-i0)u'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(1/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad-\frac{\sqrt6}{3}\frac{\Delta_{D\pi}-3u}{2M_{D_1}^2}\frac{u^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n-1}}\,du'\nonumber\\
+&\quad+\frac{2\sqrt6}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(3/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad+\frac{2\sqrt6}{3}\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{u^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(u'-u-i0)u'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(3/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad-\frac{2\sqrt6}{3}\frac{\Delta_{D\pi}-3u}{2M_{D_1}^2}\frac{u^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n-1}}\,du'
+\label{common-F0}
+\end{align}
+
+\begin{align}
+\mathcal F_{B}^{(0)}(s,t,u)&=P_{B,n-1}^{(0)}(s,t,u)\nonumber\\*
+&\quad-\frac{\sqrt6}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(1/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad-\frac{\sqrt6}{3}\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{t^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(t'-t-i0)t'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(1/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad+\frac{\sqrt6}{3}\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}\frac{t^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n-1}}\,dt'\nonumber\\
+&\quad-\frac{2\sqrt6}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(3/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad-\frac{2\sqrt6}{3}\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{t^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(t'-t-i0)t'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(3/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad+\frac{2\sqrt6}{3}\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}\frac{t^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n-1}}\,dt'\nonumber\\
+&\quad+\frac{\sqrt6}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(1/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad+\frac{\sqrt6}{3}\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{u^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(u'-u-i0)u'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(1/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad-\frac{\sqrt6}{3}\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}\frac{u^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n-1}}\,du'\nonumber\\
+&\quad+\frac{2\sqrt6}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(3/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad+\frac{2\sqrt6}{3}\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{u^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(u'-u-i0)u'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(3/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad-\frac{2\sqrt6}{3}\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}\frac{u^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n-1}}\,du'
+\label{common-G0}
+\end{align}
+
+\begin{align}
+\mathcal F_{A}^{(1)}(s,t,u)&=P_{A,n-1}^{(1)}(s,t,u)\nonumber\\*
+&\quad+\frac{u-t}{M_{D_1}^2}\frac{s^{n-1}}{\pi}\int_{s_{\rm th}}^\infty\frac{1}{(s'-s-i0)s'^{n-1}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&\frac{3M_{D_1}^2}{4\sqrt{s'}}\operatorname{Im}f_{1,0}^{(1)}(s')\\[2pt]&{}+\frac{3M_{D_1}^3(s'+M_{D_1}^2-M_D^2)}{\sqrt{s'}\,\sigma_\pi(s')\lambda(s',M_{D_1}^2,M_D^2)}\operatorname{Im}f_{1,\perp}^{(1)}(s')\end{aligned}\right]\,ds'\nonumber\\
+&\quad-\frac{2}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(1/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad-\frac{2}{3}\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{t^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(t'-t-i0)t'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(1/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad+\frac{2}{3}\frac{\Delta_{D\pi}-3t}{2M_{D_1}^2}\frac{t^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n-1}}\,dt'\nonumber\\
+&\quad+\frac{2}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(3/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad+\frac{2}{3}\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{t^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(t'-t-i0)t'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(3/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad-\frac{2}{3}\frac{\Delta_{D\pi}-3t}{2M_{D_1}^2}\frac{t^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n-1}}\,dt'\nonumber\\
+&\quad+\frac{2}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(1/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad+\frac{2}{3}\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{u^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(u'-u-i0)u'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(1/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad-\frac{2}{3}\frac{\Delta_{D\pi}-3u}{2M_{D_1}^2}\frac{u^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n-1}}\,du'\nonumber\\
+&\quad-\frac{2}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(3/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad-\frac{2}{3}\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{u^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(u'-u-i0)u'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(3/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad+\frac{2}{3}\frac{\Delta_{D\pi}-3u}{2M_{D_1}^2}\frac{u^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n-1}}\,du'
+\label{common-F1}
+\end{align}
+
+\begin{align}
+\mathcal F_{B}^{(1)}(s,t,u)&=P_{B,n-1}^{(1)}(s,t,u)\nonumber\\*
+&\quad+\frac{s^n}{\pi}\int_{s_{\rm th}}^\infty\frac{3M_{D_1}\operatorname{Im}f_{1,\perp}^{(1)}(s')}{\sqrt{s'}\,\sigma_\pi(s')(s'-s-i0)s'^{n}}\,ds'\nonumber\\
+&\quad+\frac{2}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(1/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad+\frac{2}{3}\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{t^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(t'-t-i0)t'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(1/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad-\frac{2}{3}\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}\frac{t^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;t}^{(1/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n-1}}\,dt'\nonumber\\
+&\quad-\frac{2}{3}\frac{t^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;t}^{(3/2)}(t')}{2\sqrt{t'}(t'-t-i0)t'^{n}}\,dt'\nonumber\\
+&\quad-\frac{2}{3}\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{t^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(t'-t-i0)t'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8t'\sqrt{t'}}\operatorname{Im}f_{1,0;t}^{(3/2)}(t')\\[2pt]&{}+\frac{3M_{D_1}^5(t'+\Delta_{D_1\pi})}{4t'q_{D\pi}(t')\lambda(t',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')\end{aligned}\right]\,dt'\nonumber\\
+&\quad+\frac{2}{3}\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}\frac{t^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;t}^{(3/2)}(t')}{2t'q_{D\pi}(t')(t'-t-i0)t'^{n-1}}\,dt'\nonumber\\
+&\quad+\frac{2}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(1/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad+\frac{2}{3}\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{u^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(u'-u-i0)u'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(1/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad-\frac{2}{3}\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}\frac{u^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;u}^{(1/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n-1}}\,du'\nonumber\\
+&\quad-\frac{2}{3}\frac{u^n}{\pi}\int_{t_{\rm th}}^\infty\frac{-M_{D_1}^2\operatorname{Im}f_{0,0;u}^{(3/2)}(u')}{2\sqrt{u'}(u'-u-i0)u'^{n}}\,du'\nonumber\\
+&\quad-\frac{2}{3}\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\frac{u^{n-2}}{\pi}\int_{t_{\rm th}}^\infty\frac{1}{(u'-u-i0)u'^{n-2}}\nonumber\\*
+&\quad\qquad\times\left[\begin{aligned}&-\frac{3M_{D_1}^4}{8u'\sqrt{u'}}\operatorname{Im}f_{1,0;u}^{(3/2)}(u')\\[2pt]&{}+\frac{3M_{D_1}^5(u'+\Delta_{D_1\pi})}{4u'q_{D\pi}(u')\lambda(u',M_{D_1}^2,M_\pi^2)}\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')\end{aligned}\right]\,du'\nonumber\\
+&\quad+\frac{2}{3}\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}\frac{u^{n-1}}{\pi}\int_{t_{\rm th}}^\infty\frac{3M_{D_1}^3\operatorname{Im}f_{1,\perp;u}^{(3/2)}(u')}{2u'q_{D\pi}(u')(u'-u-i0)u'^{n-1}}\,du'
+\label{common-G1}
+\end{align}

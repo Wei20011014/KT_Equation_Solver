@@ -1,0 +1,429 @@
+\section{Imaginary parts of the truncated form-factor expansions}
+\label{disc:truncated}
+
+We now apply the imaginary-part operation to the $S$- and $P$-wave
+expressions obtained directly from Sec.~4.4 of the supplied note. We
+assume $\operatorname{disc}=2i\operatorname{Im}$ on the channel cuts
+under consideration, and neglect the imaginary parts of partial waves
+with $J\geq2$. All equalities between imaginary parts in what follows
+are understood within this approximation. This does not set the real
+parts of all higher partial waves to zero.
+
+The subscripts on $\operatorname{Im}_s$, $\operatorname{Im}_t$, and
+$\operatorname{Im}_u$ identify the channel cut. Kinematic coefficients
+are evaluated with the same real boundary-value convention as in the
+supplied expansions. We retain the original reduced waves
+$f_{J,0}^{(I)}$, $f_{J,\perp}^{(I)}$,
+$f_{J,0;t}^{(I_t)}$, $f_{J,\perp;t}^{(I_t)}$, and their $u$-channel
+counterparts.
+
+\subsection{The four $s$-channel isospin expressions}
+
+The selection rule $I_s+J$ even leaves one longitudinal $S$ wave for
+$I_s=0$ and two $P$ waves for $I_s=1$. Taking imaginary parts of the
+truncated form-factor expansions gives
+\begin{align}
+ \operatorname{Im}_s\mathcal F_A^{(0)}(s,t,u)
+ &=\frac{M_{D_1}^2}{\sqrt s}
+   \operatorname{Im}f_{0,0}^{(0)}(s),
+ \label{disc:s-A0}\\[1mm]
+ \operatorname{Im}_s\mathcal F_B^{(0)}(s,t,u)
+ &=0,
+ \label{disc:s-B0}\\[1mm]
+ \operatorname{Im}_s\mathcal F_A^{(1)}(s,t,u)
+ &=\frac{3M_{D_1}^2}{\sqrt s}\kappa(s)z_s
+   \operatorname{Im}f_{1,0}^{(1)}(s)\notag\\*
+ &\quad+\frac{3M_{D_1}E_{D_1}(s)z_s}{\sqrt s\,X(s)}
+   \operatorname{Im}f_{1,\perp}^{(1)}(s),
+ \label{disc:s-A1}\\[1mm]
+ \operatorname{Im}_s\mathcal F_B^{(1)}(s,t,u)
+ &=\frac{3M_{D_1}}{\sqrt s\,\sigma_\pi(s)}
+   \operatorname{Im}f_{1,\perp}^{(1)}(s).
+ \label{disc:s-B1}
+\end{align}
+In particular, the transverse $P$ wave contributes to both invariant
+form factors in the isospin-one channel. It cannot be dropped from
+$\mathcal F_A^{(1)}$ when taking its imaginary part.
+
+\subsection{The $t$- and $u$-channel expressions}
+
+For compactness we use the same $\alpha_t$ as Eq.~(6.2.1) of the
+supplied note, together with its $u$-channel counterpart:
+\begin{align}
+ \alpha_t(t,z_t)
+ &=\frac{p_tE_\pi^{(t)}+E_{D_1}^{(t)}q_tz_t}{p_t\sqrt t},
+ \notag\\*
+ \alpha_u(u,z_u)
+ &=\frac{p_uE_\pi^{(u)}+E_{D_1}^{(u)}q_uz_u}{p_u\sqrt u}.
+ \label{disc:alpha-original}
+\end{align}
+These are existing kinematic coefficients, not additional functions to
+be reconstructed. For each $I_t=1/2,3/2$, taking imaginary parts of
+the truncated Eq.~(4.4.5) gives
+\begin{align}
+ \operatorname{Im}_t\mathcal F_A^{(I_t)}(s,t,u)
+ &=-\frac{M_{D_1}^2}{2\sqrt t}
+     \operatorname{Im}f_{0,0;t}^{(I_t)}(t)\notag\\*
+ &\quad-\frac{3M_{D_1}^2}{2\sqrt t}\kappa_t(t)z_t
+     \operatorname{Im}f_{1,0;t}^{(I_t)}(t)\notag\\*
+ &\quad+\frac{3M_{D_1}}{2q_t}[1+\alpha_t(t,z_t)]
+     \operatorname{Im}f_{1,\perp;t}^{(I_t)}(t),
+ \label{disc:t-A}\\[1mm]
+ \operatorname{Im}_t\mathcal F_B^{(I_t)}(s,t,u)
+ &=+\frac{M_{D_1}^2}{2\sqrt t}
+     \operatorname{Im}f_{0,0;t}^{(I_t)}(t)\notag\\*
+ &\quad+\frac{3M_{D_1}^2}{2\sqrt t}\kappa_t(t)z_t
+     \operatorname{Im}f_{1,0;t}^{(I_t)}(t)\notag\\*
+ &\quad+\frac{3M_{D_1}}{2q_t}[1-\alpha_t(t,z_t)]
+     \operatorname{Im}f_{1,\perp;t}^{(I_t)}(t).
+ \label{disc:t-B}
+\end{align}
+For each $I_u=1/2,3/2$, the same operation on Eq.~(4.4.6) gives
+\begin{align}
+ \operatorname{Im}_u\mathcal F_A^{(I_u)}(s,t,u)
+ &=-\frac{M_{D_1}^2}{2\sqrt u}
+     \operatorname{Im}f_{0,0;u}^{(I_u)}(u)\notag\\*
+ &\quad-\frac{3M_{D_1}^2}{2\sqrt u}\kappa_u(u)z_u
+     \operatorname{Im}f_{1,0;u}^{(I_u)}(u)\notag\\*
+ &\quad+\frac{3M_{D_1}}{2q_u}[1+\alpha_u(u,z_u)]
+     \operatorname{Im}f_{1,\perp;u}^{(I_u)}(u),
+ \label{disc:u-A}\\[1mm]
+ \operatorname{Im}_u\mathcal F_B^{(I_u)}(s,t,u)
+ &=-\frac{M_{D_1}^2}{2\sqrt u}
+     \operatorname{Im}f_{0,0;u}^{(I_u)}(u)\notag\\*
+ &\quad-\frac{3M_{D_1}^2}{2\sqrt u}\kappa_u(u)z_u
+     \operatorname{Im}f_{1,0;u}^{(I_u)}(u)\notag\\*
+ &\quad+\frac{3M_{D_1}}{2q_u}[\alpha_u(u,z_u)-1]
+     \operatorname{Im}f_{1,\perp;u}^{(I_u)}(u).
+ \label{disc:u-B}
+\end{align}
+The signs in \eqref{disc:u-B} are fixed by the original $u$-channel
+expansion: its longitudinal terms have minus signs and its transverse
+coefficient is $\alpha_u-1$. No additional crossing sign is inserted at
+this step.
+
+\section{Separating polynomial angular factors from the original waves}
+\label{disc:factorization}
+
+Only a few consequences of the kinematics in Secs.~3--4 of the supplied
+note are needed for the dispersion argument. Using its definitions of
+$\kappa$, $\kappa_t$, $\kappa_u$ and $z_s,z_t,z_u$, their products are
+\begin{align}
+ \kappa(s)z_s
+ &=\frac{X(s)q(s)}{M_{D_1}^2}\,
+   \frac{u-t}{4X(s)q(s)}
+ =\frac{u-t}{4M_{D_1}^2},
+ \label{disc:kappa-s}\\
+ \kappa_t(t)z_t
+ &=\frac{p_tq_t}{M_{D_1}^2}\,
+   \frac{s-u+\Delta_{D_1\pi}\Delta_{D\pi}/t}{4p_tq_t}
+ =\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}
+        {4tM_{D_1}^2},
+ \label{disc:kappa-t}\\
+ \kappa_u(u)z_u
+ &=\frac{p_uq_u}{M_{D_1}^2}\,
+   \frac{s-t+\Delta_{D_1\pi}\Delta_{D\pi}/u}{4p_uq_u}
+ =\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}
+        {4uM_{D_1}^2}.
+ \label{disc:kappa-u}
+\end{align}
+For the second term of \eqref{disc:s-A1}, the quoted relations
+$q(s)=\sqrt s\,\sigma_\pi(s)/2$,
+$X(s)^2=\lambda(s,M_{D_1}^2,M_D^2)/(4s)$, and
+$E_{D_1}(s)=(s+M_{D_1}^2-M_D^2)/(2\sqrt s)$ give
+\begin{align}
+ \frac{3M_{D_1}E_{D_1}(s)z_s}{\sqrt s\,X(s)}
+ &=\frac{3M_{D_1}E_{D_1}(s)(u-t)}
+         {2s\,\sigma_\pi(s)X(s)^2}\notag\\*
+ &=\frac{u-t}{M_{D_1}^2}\,
+   \frac{3M_{D_1}^3(s+M_{D_1}^2-M_D^2)}
+   {\sqrt s\,\sigma_\pi(s)\lambda(s,M_{D_1}^2,M_D^2)}.
+ \label{disc:s-transverse-factor}
+\end{align}
+Multiplication of \eqref{disc:kappa-s} by the longitudinal coefficient
+$3M_{D_1}^2/\sqrt s$ gives
+\begin{equation}
+ \frac{3M_{D_1}^2}{\sqrt s}\kappa(s)z_s
+ =\frac{u-t}{M_{D_1}^2}\,
+   \frac{3M_{D_1}^2}{4\sqrt s}.
+ \label{disc:s-longitudinal-factor}
+\end{equation}
+Thus both terms of $\operatorname{Im}_s\mathcal F_A^{(1)}$ have the
+same external polynomial factor $(u-t)/M_{D_1}^2$.
+
+For the crossed coefficients, the supplied momenta and energies imply
+\begin{align}
+ \frac{q_tz_t}{p_t}
+ &=\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}
+        {\lambda(t,M_{D_1}^2,M_\pi^2)},
+ &\frac{E_\pi^{(t)}}{\sqrt t}&=\frac{t-\Delta_{D\pi}}{2t},
+ \notag\\*
+ \frac{q_uz_u}{p_u}
+ &=\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}
+        {\lambda(u,M_{D_1}^2,M_\pi^2)},
+ &\frac{E_\pi^{(u)}}{\sqrt u}&=\frac{u-\Delta_{D\pi}}{2u}.
+ \label{disc:crossed-coefficient-identities}
+\end{align}
+Together with $E_{D_1}^{(t)}/\sqrt t=(t+\Delta_{D_1\pi})/(2t)$
+and its $u$ analogue, this yields
+\begin{align}
+ \alpha_t
+ &=\frac{t-\Delta_{D\pi}}{2t}
+ +\frac{t+\Delta_{D_1\pi}}{2t}\,
+  \frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}
+       {\lambda(t,M_{D_1}^2,M_\pi^2)},\notag\\*
+ \alpha_u
+ &=\frac{u-\Delta_{D\pi}}{2u}
+ +\frac{u+\Delta_{D_1\pi}}{2u}\,
+  \frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}
+       {\lambda(u,M_{D_1}^2,M_\pi^2)}.
+ \label{disc:alphas-expanded}
+\end{align}
+The transverse coefficient of $\mathcal F_A$ consequently separates as
+\begin{align}
+ \frac{3M_{D_1}}{2q_t}(1+\alpha_t)
+ &=-\frac{\Delta_{D\pi}-3t}{2M_{D_1}^2}\,
+       \frac{3M_{D_1}^3}{2tq_t}\notag\\*
+ &\quad+\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\,
+ \frac{3M_{D_1}^5(t+\Delta_{D_1\pi})}
+      {4tq_t\lambda(t,M_{D_1}^2,M_\pi^2)},
+ \label{disc:t-transverse-A}\\
+ \frac{3M_{D_1}}{2q_u}(1+\alpha_u)
+ &=-\frac{\Delta_{D\pi}-3u}{2M_{D_1}^2}\,
+       \frac{3M_{D_1}^3}{2uq_u}\notag\\*
+ &\quad+\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\,
+ \frac{3M_{D_1}^5(u+\Delta_{D_1\pi})}
+      {4uq_u\lambda(u,M_{D_1}^2,M_\pi^2)}.
+ \label{disc:u-transverse-A}
+\end{align}
+The corresponding coefficients of $\mathcal F_B$ are
+\begin{align}
+ \frac{3M_{D_1}}{2q_t}(1-\alpha_t)
+ &=\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}\,
+       \frac{3M_{D_1}^3}{2tq_t}\notag\\*
+ &\quad-\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\,
+ \frac{3M_{D_1}^5(t+\Delta_{D_1\pi})}
+      {4tq_t\lambda(t,M_{D_1}^2,M_\pi^2)},
+ \label{disc:t-transverse-B}\\
+ \frac{3M_{D_1}}{2q_u}(\alpha_u-1)
+ &=-\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}\,
+       \frac{3M_{D_1}^3}{2uq_u}\notag\\*
+ &\quad+\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\,
+ \frac{3M_{D_1}^5(u+\Delta_{D_1\pi})}
+      {4uq_u\lambda(u,M_{D_1}^2,M_\pi^2)}.
+ \label{disc:u-transverse-B}
+\end{align}
+Finally, the crossed longitudinal $P$-wave coefficients are
+\begin{align}
+ -\frac{3M_{D_1}^2}{2\sqrt t}\kappa_t(t)z_t
+ &=\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\,
+   \left[-\frac{3M_{D_1}^4}{8t\sqrt t}\right],\notag\\*
+ -\frac{3M_{D_1}^2}{2\sqrt u}\kappa_u(u)z_u
+ &=\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\,
+   \left[-\frac{3M_{D_1}^4}{8u\sqrt u}\right].
+ \label{disc:crossed-longitudinal-factors}
+\end{align}
+The longitudinal and transverse contributions multiplying the same
+quadratic angular factor can therefore be displayed together while
+keeping both original partial waves explicit.
+
+\section{Channel imaginary parts in polynomial form}
+\label{disc:polynomial-form}
+
+The factors derived above can now be substituted into the channel
+imaginary parts without introducing or naming any single-variable
+function. Every partial wave below is the original reduced wave of
+Sec.~4.4 of the supplied note.
+
+\subsection{Bose identification of the crossed-channel partial waves}
+
+Before comparing the two crossed channels, fix their common convention.
+Interchanging the pion labels maps the $t$-channel expansion to the
+$u$-channel expansion. The $\mathcal F_A$ coefficient is unchanged,
+whereas the $\mathcal F_B$ coefficient changes sign. With the helicity
+conventions of the supplied note, the corresponding longitudinal and
+transverse reduced partial waves have the same imaginary parts. For
+the retained waves and each $I=1/2,3/2$,
+\begin{align}
+ \operatorname{Im}f_{0,0;t}^{(I)}(x)
+ &=\operatorname{Im}f_{0,0;u}^{(I)}(x),\notag\\*
+ \operatorname{Im}f_{1,0;t}^{(I)}(x)
+ &=\operatorname{Im}f_{1,0;u}^{(I)}(x),\notag\\*
+ \operatorname{Im}f_{1,\perp;t}^{(I)}(x)
+ &=\operatorname{Im}f_{1,\perp;u}^{(I)}(x).
+ \label{disc:bose-wave-identification}
+\end{align}
+Here $x$ denotes the same value of the direct-channel invariant after
+interchanging the pion labels. This identifies the corresponding
+channel cuts, not the values of two functions at different invariants.
+The minus sign associated with $\mathcal F_B$ remains in its explicit
+$u$-channel formula; it is not an extra sign in the partial waves.
+For the momentum evaluated at a primed integration variable, we use the
+source note's existing common notation $q_{D\pi}(x)$:
+\begin{equation}
+ q_{D\pi}(t)=q_t,\qquad q_{D\pi}(u)=q_u.
+ \label{disc:common-momentum}
+\end{equation}
+Thus the same kinematic momentum is written $q_{D\pi}(t')$ or
+$q_{D\pi}(u')$ inside the corresponding integral.
+
+\subsection{The four $s$-channel cuts}
+
+Substituting \eqref{disc:kappa-s},
+\eqref{disc:s-transverse-factor}, and
+\eqref{disc:s-longitudinal-factor} gives
+\begin{align}
+ \operatorname{Im}_s\mathcal F_A^{(0)}(s,t,u)
+ &=\frac{M_{D_1}^2}{\sqrt s}
+   \operatorname{Im}f_{0,0}^{(0)}(s),\notag\\*
+ \operatorname{Im}_s\mathcal F_B^{(0)}(s,t,u)&=0,
+ \label{disc:s-polynomial-zero}\\[1mm]
+ \operatorname{Im}_s\mathcal F_A^{(1)}(s,t,u)
+ &=\frac{u-t}{M_{D_1}^2}\Biggl[
+   \frac{3M_{D_1}^2}{4\sqrt s}
+     \operatorname{Im}f_{1,0}^{(1)}(s)\notag\\*
+ &\hspace{22mm}
+   +\frac{3M_{D_1}^3(s+M_{D_1}^2-M_D^2)}
+   {\sqrt s\,\sigma_\pi(s)\lambda(s,M_{D_1}^2,M_D^2)}
+     \operatorname{Im}f_{1,\perp}^{(1)}(s)\Biggr],
+ \label{disc:s-polynomial}\\[1mm]
+ \operatorname{Im}_s\mathcal F_B^{(1)}(s,t,u)
+ &=\frac{3M_{D_1}}{\sqrt s\,\sigma_\pi(s)}
+   \operatorname{Im}f_{1,\perp}^{(1)}(s).
+ \label{disc:s-polynomial-B}
+\end{align}
+The factor $u-t$ is now outside the explicit pair of original P-wave
+contributions. Their normalization and relative coefficient have not
+been changed.
+
+\subsection{The $t$-channel cuts}
+
+For $I=1/2,3/2$, substitution of the crossed kinematic identities gives
+\begin{align}
+ \operatorname{Im}_t\mathcal F_A^{(I)}(s,t,u)
+ &=-\frac{M_{D_1}^2}{2\sqrt t}
+       \operatorname{Im}f_{0,0;t}^{(I)}(t)\notag\\*
+ &\quad+\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}
+       \Biggl[-\frac{3M_{D_1}^4}{8t\sqrt t}
+         \operatorname{Im}f_{1,0;t}^{(I)}(t)\notag\\*
+ &\hspace{25mm}
+       +\frac{3M_{D_1}^5(t+\Delta_{D_1\pi})}
+       {4tq_t\lambda(t,M_{D_1}^2,M_\pi^2)}
+         \operatorname{Im}f_{1,\perp;t}^{(I)}(t)\Biggr]\notag\\*
+ &\quad-\frac{\Delta_{D\pi}-3t}{2M_{D_1}^2}
+       \frac{3M_{D_1}^3}{2tq_t}
+         \operatorname{Im}f_{1,\perp;t}^{(I)}(t),
+ \label{disc:t-A-polynomial}\\[2mm]
+ \operatorname{Im}_t\mathcal F_B^{(I)}(s,t,u)
+ &=+\frac{M_{D_1}^2}{2\sqrt t}
+       \operatorname{Im}f_{0,0;t}^{(I)}(t)\notag\\*
+ &\quad-\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}
+       \Biggl[-\frac{3M_{D_1}^4}{8t\sqrt t}
+         \operatorname{Im}f_{1,0;t}^{(I)}(t)\notag\\*
+ &\hspace{25mm}
+       +\frac{3M_{D_1}^5(t+\Delta_{D_1\pi})}
+       {4tq_t\lambda(t,M_{D_1}^2,M_\pi^2)}
+         \operatorname{Im}f_{1,\perp;t}^{(I)}(t)\Biggr]\notag\\*
+ &\quad+\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}
+       \frac{3M_{D_1}^3}{2tq_t}
+         \operatorname{Im}f_{1,\perp;t}^{(I)}(t).
+ \label{disc:t-B-polynomial}
+\end{align}
+The relative minus sign in front of the bracket for
+$\mathcal F_B$ reverses both terms inside it. In particular its
+longitudinal P-wave term has the positive sign required by
+\eqref{disc:t-B}.
+
+\subsection{The $u$-channel cuts}
+
+For the same two crossed isospins, the explicit $u$-channel expressions
+are
+\begin{align}
+ \operatorname{Im}_u\mathcal F_A^{(I)}(s,t,u)
+ &=-\frac{M_{D_1}^2}{2\sqrt u}
+       \operatorname{Im}f_{0,0;u}^{(I)}(u)\notag\\*
+ &\quad+\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}
+       \Biggl[-\frac{3M_{D_1}^4}{8u\sqrt u}
+         \operatorname{Im}f_{1,0;u}^{(I)}(u)\notag\\*
+ &\hspace{25mm}
+       +\frac{3M_{D_1}^5(u+\Delta_{D_1\pi})}
+       {4uq_u\lambda(u,M_{D_1}^2,M_\pi^2)}
+         \operatorname{Im}f_{1,\perp;u}^{(I)}(u)\Biggr]\notag\\*
+ &\quad-\frac{\Delta_{D\pi}-3u}{2M_{D_1}^2}
+       \frac{3M_{D_1}^3}{2uq_u}
+         \operatorname{Im}f_{1,\perp;u}^{(I)}(u),
+ \label{disc:u-A-polynomial}\\[2mm]
+ \operatorname{Im}_u\mathcal F_B^{(I)}(s,t,u)
+ &=-\frac{M_{D_1}^2}{2\sqrt u}
+       \operatorname{Im}f_{0,0;u}^{(I)}(u)\notag\\*
+ &\quad+\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}
+       \Biggl[-\frac{3M_{D_1}^4}{8u\sqrt u}
+         \operatorname{Im}f_{1,0;u}^{(I)}(u)\notag\\*
+ &\hspace{25mm}
+       +\frac{3M_{D_1}^5(u+\Delta_{D_1\pi})}
+       {4uq_u\lambda(u,M_{D_1}^2,M_\pi^2)}
+         \operatorname{Im}f_{1,\perp;u}^{(I)}(u)\Biggr]\notag\\*
+ &\quad-\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}
+       \frac{3M_{D_1}^3}{2uq_u}
+         \operatorname{Im}f_{1,\perp;u}^{(I)}(u).
+ \label{disc:u-B-polynomial}
+\end{align}
+The original waves remain explicit in every term. Their angular
+coefficients are polynomials in the Mandelstam variables, while the
+remaining mass, momentum, and K\"all\'en factors depend only on the
+corresponding direct-channel invariant. These are the factors to be
+kept inside the integrals during the fixed-variable decomposition.
+
+\subsection{The crossed cuts in the fixed $s$-channel isospin basis}
+
+The fixed-variable dispersion relations below reconstruct
+$\mathcal F_A^{(0)},\mathcal F_B^{(0)},\mathcal F_A^{(1)},
+\mathcal F_B^{(1)}$ in the $s$-channel isospin basis. Their crossed-cut
+imaginary parts therefore use the already established numerical
+coefficients in Eq.~(5.1.7) of the supplied note. We list the required
+relations explicitly; no new isospin decomposition is needed.
+In each equation, all form factors have the same arguments $(s,t,u)$.
+For the $t$ cut,
+\begin{align}
+ \operatorname{Im}_t\mathcal F_A^{(0)}
+ &=\frac{\sqrt6}{3}\operatorname{Im}_t\mathcal F_A^{(1/2)}
+  +\frac{2\sqrt6}{3}\operatorname{Im}_t\mathcal F_A^{(3/2)},
+ \label{disc:cross-t-A0}\\
+ \operatorname{Im}_t\mathcal F_B^{(0)}
+ &=\frac{\sqrt6}{3}\operatorname{Im}_t\mathcal F_B^{(1/2)}
+  +\frac{2\sqrt6}{3}\operatorname{Im}_t\mathcal F_B^{(3/2)},
+ \label{disc:cross-t-B0}\\
+ \operatorname{Im}_t\mathcal F_A^{(1)}
+ &=-\frac23\operatorname{Im}_t\mathcal F_A^{(1/2)}
+  +\frac23\operatorname{Im}_t\mathcal F_A^{(3/2)},
+ \label{disc:cross-t-A1}\\
+ \operatorname{Im}_t\mathcal F_B^{(1)}
+ &=-\frac23\operatorname{Im}_t\mathcal F_B^{(1/2)}
+  +\frac23\operatorname{Im}_t\mathcal F_B^{(3/2)}.
+ \label{disc:cross-t-B1}
+\end{align}
+For the $u$ cut,
+\begin{align}
+ \operatorname{Im}_u\mathcal F_A^{(0)}
+ &=\frac{\sqrt6}{3}\operatorname{Im}_u\mathcal F_A^{(1/2)}
+  +\frac{2\sqrt6}{3}\operatorname{Im}_u\mathcal F_A^{(3/2)},
+ \label{disc:cross-u-A0}\\
+ \operatorname{Im}_u\mathcal F_B^{(0)}
+ &=\frac{\sqrt6}{3}\operatorname{Im}_u\mathcal F_B^{(1/2)}
+  +\frac{2\sqrt6}{3}\operatorname{Im}_u\mathcal F_B^{(3/2)},
+ \label{disc:cross-u-B0}\\
+ \operatorname{Im}_u\mathcal F_A^{(1)}
+ &=\frac23\operatorname{Im}_u\mathcal F_A^{(1/2)}
+  -\frac23\operatorname{Im}_u\mathcal F_A^{(3/2)},
+ \label{disc:cross-u-A1}\\
+ \operatorname{Im}_u\mathcal F_B^{(1)}
+ &=\frac23\operatorname{Im}_u\mathcal F_B^{(1/2)}
+  -\frac23\operatorname{Im}_u\mathcal F_B^{(3/2)}.
+ \label{disc:cross-u-B1}
+\end{align}
+On the right-hand sides, the half-integer superscripts specify the
+corresponding $D\pi$ isospin basis, whose imaginary parts are given in
+\eqref{disc:t-A-polynomial}--\eqref{disc:u-B-polynomial}. Thus the
+different $u$-channel signs of the $\mathcal F_B$ coefficients and of
+the isospin-one crossing weights are both retained when inserting the
+original partial waves into the dispersion relations.

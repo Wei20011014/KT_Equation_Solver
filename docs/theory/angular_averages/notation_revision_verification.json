@@ -1,0 +1,62 @@
+{
+  "task": "simplify notation without changing hats",
+  "source_sha256": "d9177b99d9cf6a6a7a53ef515590de11ba5fecbbad9ed578a9bfec274865f8c1",
+  "s_hat_actual_tex": {
+    "passed": true,
+    "method": "Actual delivered LaTeX RHS parsed, including powers and isospin weights; coefficients of all independent angular averages compared exactly with original audited projector polynomials.",
+    "checks": {
+      "eq:hat-M0-explicit": {
+        "all_independent_moment_coefficients_match": true,
+        "residuals": []
+      },
+      "eq:hat-M1-explicit": {
+        "all_independent_moment_coefficients_match": true,
+        "residuals": []
+      },
+      "eq:hat-Mtilde-explicit": {
+        "all_independent_moment_coefficients_match": true,
+        "residuals": []
+      }
+    }
+  },
+  "d_hat_actual_tex": {
+    "passed": true,
+    "method": "Actual delivered LaTeX RHS parsed; all coefficients of all independent angular moments agree exactly with prior independently validated kernels.",
+    "checks": {
+      "D0": {
+        "all_moment_coefficients_identical": true,
+        "residuals": []
+      },
+      "D1": {
+        "all_moment_coefficients_identical": true,
+        "residuals": []
+      },
+      "Dtilde": {
+        "all_moment_coefficients_identical": true,
+        "residuals": []
+      },
+      "no_auxiliary_notation": true
+    }
+  },
+  "local_compile": "success; no undefined references or overfull boxes; two pre-existing empty-appendix heading underfull warnings",
+  "reviewed_pages": [
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38
+  ],
+  "preserved_outside_revised_section_and_hat_formulas": true,
+  "overleaf_errors": 0,
+  "overleaf_warnings": 0,
+  "pdf_pages": 38,
+  "pdf_sha256": "e9993528c61b0c00dca5ab1562b84fd6c7977c333c441a839ec726c9cb7d5655",
+  "pdf_downloaded_from_overleaf": true
+}

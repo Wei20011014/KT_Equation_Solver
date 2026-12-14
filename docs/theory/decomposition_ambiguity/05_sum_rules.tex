@@ -1,0 +1,177 @@
+\section{Changing subtraction representations and sum rules}
+\label{amb:sum-rules}
+
+Stoffer ends his ambiguity discussion by noting that the less-subtracted
+representation can be written in the more-subtracted convention. Two
+operations are involved: first rewrite the dispersive kernels for the
+same functions; then, if necessary, apply the derived ambiguity
+transformation to reach the desired Taylor convention. The first
+operation supplies spectral moments. The second redistributes their
+polynomial contributions among the functions while leaving the full
+form factors unchanged.
+
+\subsection{The elementary kernel identity}
+
+For an integer $n\geq0$, away from the integration contour,
+\begin{align}
+\frac{z^n}{x'^n(x'-z)}
+-\frac{z^{n+1}}{x'^{n+1}(x'-z)}
+&=\frac{z^n(x'-z)}{x'^{n+1}(x'-z)}\notag\\*
+&=\frac{z^n}{x'^{n+1}}.
+\label{amb:oversubtraction-identity}
+\end{align}
+Thus one extra subtraction replaces an $n$-subtracted kernel by an
+$(n+1)$-subtracted kernel plus a monomial in the external variable.
+We use the same cut prescription and convergence assumptions as the
+reconstruction. If a common regulator is needed, the identity is used
+before removing that regulator; an individual moment is assigned a
+finite value only when this is justified by the adopted prescription.
+
+For example, the twice-subtracted $\mathcal M_0$ of our present
+representation is
+\begin{equation}
+\mathcal M_0(s)=m_0^0+m_0^1\frac{s}{M_{D_1}^2}
+ +\frac{s^2}{\pi}\int_{s_{\rm th}}^\infty
+ \frac{\operatorname{Im}\mathcal M_0(s')}{s'^2(s'-s-i0)}\,ds'.
+\end{equation}
+Applying \eqref{amb:oversubtraction-identity} with $n=2$ gives
+\begin{align}
+\mathcal M_0(s)={}&m_0^0+m_0^1\frac{s}{M_{D_1}^2}
+ +\frac{s^2}{\pi}\int_{s_{\rm th}}^\infty
+ \frac{\operatorname{Im}\mathcal M_0(s')}{s'^3}\,ds'\notag\\*
+&+\frac{s^3}{\pi}\int_{s_{\rm th}}^\infty
+ \frac{\operatorname{Im}\mathcal M_0(s')}{s'^3(s'-s-i0)}\,ds'.
+\label{amb:M0-extra-subtraction}
+\end{align}
+If the new quadratic term is written $m_0^2s^2/M_{D_1}^4$, its
+coefficient for this same function is fixed:
+\begin{equation}
+m_0^2=\frac{M_{D_1}^4}{\pi}\int_{s_{\rm th}}^\infty
+\frac{\operatorname{Im}\mathcal M_0(s')}{s'^3}\,ds'.
+\label{amb:M0-moment}
+\end{equation}
+It is not a new independent fit parameter when merely rewriting the
+existing two-subtraction solution.
+
+The unsubtracted crossed longitudinal function provides another useful
+case. With $n=0$ the same identity is
+\begin{equation}
+\frac1{x'-x-i0}=\frac1{x'}+
+\frac{x}{x'(x'-x-i0)}.
+\end{equation}
+Consequently,
+\begin{align}
+\mathcal D_1^I(x)
+&=\frac1\pi\int_{t_{\rm th}}^\infty
+ \frac{\operatorname{Im}\mathcal D_1^I(x')}{x'-x-i0}\,dx'\notag\\*
+&=\frac1\pi\int_{t_{\rm th}}^\infty
+ \frac{\operatorname{Im}\mathcal D_1^I(x')}{x'}\,dx'
+ +\frac{x}{\pi}\int_{t_{\rm th}}^\infty
+ \frac{\operatorname{Im}\mathcal D_1^I(x')}{x'(x'-x-i0)}\,dx'.
+\label{amb:D1-extra-subtraction}
+\end{align}
+The first term is its original value at $x=0$. It need not vanish.
+The additional constant slot in the once-subtracted representation
+first reproduces that value; a subsequent ambiguity transformation may
+set the chosen isospin-$3/2$ value to zero by compensating elsewhere.
+
+\subsection{Every additional polynomial contribution}
+
+For the three direct-channel functions, the polynomial pieces supplied
+by one additional subtraction are respectively
+\begin{align}
+\mathcal M_0:\quad&
+ \frac{s^2}{\pi}\int_{s_{\rm th}}^\infty
+ \frac{\operatorname{Im}\mathcal M_0(s')}{s'^3}\,ds',\notag\\*
+\mathcal M_1:\quad&
+ \frac{s}{\pi}\int_{s_{\rm th}}^\infty
+ \frac{\operatorname{Im}\mathcal M_1(s')}{s'^2}\,ds',\notag\\*
+\widetilde{\mathcal M}_1:\quad&
+ \frac{s^2}{\pi}\int_{s_{\rm th}}^\infty
+ \frac{\operatorname{Im}\widetilde{\mathcal M}_1(s')}{s'^3}\,ds'.
+\label{amb:three-M-moments}
+\end{align}
+For each of the two crossed isospins $I=1/2,3/2$, the three pieces are
+\begin{align}
+\mathcal D_0^I:\quad&
+ \frac{x^2}{\pi}\int_{t_{\rm th}}^\infty
+ \frac{\operatorname{Im}\mathcal D_0^I(x')}{x'^3}\,dx',\notag\\*
+\mathcal D_1^I:\quad&
+ \frac1\pi\int_{t_{\rm th}}^\infty
+ \frac{\operatorname{Im}\mathcal D_1^I(x')}{x'}\,dx',\notag\\*
+\widetilde{\mathcal D}_1^I:\quad&
+ \frac{x}{\pi}\int_{t_{\rm th}}^\infty
+ \frac{\operatorname{Im}\widetilde{\mathcal D}_1^I(x')}{x'^2}\,dx'.
+\label{amb:six-D-moments}
+\end{align}
+These are nine explicitly specified contributions: three direct-channel
+ones and three for each crossed isospin. They follow by applying the
+same displayed identity separately to every integral. The subtraction
+orders change from $(2,1,2;2,0,1;2,0,1)$ to
+$(3,2,3;3,1,2;3,1,2)$, where each entry gives the number of subtractions
+in the corresponding ordinary integral.
+
+\subsection{Reaching the three-subtraction Taylor convention}
+
+Begin with a solution in the present $n=2$ convention and rewrite all
+its integrals as above, leaving the functions themselves unchanged.
+The original five Taylor conditions are still satisfied. Its newly
+available isospin-$3/2$ quadratic, constant, and linear slots can now be
+removed with the three-parameter transformation derived in this note.
+The required parameters are
+\begin{align}
+ A&=-\frac1\pi\int_{t_{\rm th}}^\infty
+       \frac{\operatorname{Im}\mathcal D_1^{3/2}(x')}{x'}\,dx',
+ \notag\\*
+ B&=-\frac{M_{D_1}^2}{\pi}\int_{t_{\rm th}}^\infty
+       \frac{\operatorname{Im}\widetilde{\mathcal D}_1^{3/2}(x')}{x'^2}\,dx',
+ \notag\\*
+ C&=-\frac{M_{D_1}^4}{\pi}\int_{t_{\rm th}}^\infty
+       \frac{\operatorname{Im}\mathcal D_0^{3/2}(x')}{x'^3}\,dx'.
+\label{amb:ABC-moments}
+\end{align}
+Indeed, $\delta\mathcal D_1^{3/2}=A$ cancels the first value,
+$\delta\widetilde{\mathcal D}_1^{3/2}=Bx/M_{D_1}^2$ cancels the
+second linear term, and
+$\delta\mathcal D_0^{3/2}=Cx^2/M_{D_1}^4$ cancels the third quadratic
+term. The other six function shifts must be included at the same time;
+those are precisely the compensations required by the four invariance
+equations. The full form factors remain unchanged.
+
+A genuinely broader $n=3$ solution class may permit additional
+independent amplitude coefficients. In contrast, when an already fixed
+$n=2$ solution is only being rewritten, its additional coefficients
+are constrained by these moments and by the compensating shifts.
+This is the sense in which the less-subtracted representation is
+embedded in the more-subtracted one.
+
+\section{Meaning for the reconstruction and its use}
+\label{amb:consequences}
+
+The ambiguity analysis is logically subsequent to the dispersive
+reconstruction. The reconstruction establishes which original
+partial-wave combinations occur under the integrals and identifies
+the nine functions. At that point one may retain their general allowed
+polynomial pieces, solve the homogeneous invariance equations, and
+then impose the selected Taylor and asymptotic conditions.
+
+The six-coefficient allocation in the reconstruction note is a
+particular fully fixed $n=2$ convention. Its earlier coefficient map
+proved uniqueness within the selected slots. The present functional
+analysis supplies the additional statement that all allowed
+redefinitions have been classified and that the five conditions remove
+the entire regular $n=2$ polynomial freedom.
+
+Since the four complete form factors are unchanged, every partial-wave
+projection of them is unchanged as well. A polynomial shift of one
+single-variable function is accompanied by changes in the crossed
+contributions. In a dispersive numerical implementation, their projected
+inhomogeneities must therefore be transformed together. The phase
+information and physical observables cannot determine a redundant
+allocation of polynomial pieces.
+
+The result is a convention for the functions and their subtraction
+coefficients, not a removal of any physical amplitude contribution.
+The number of ambiguity parameters must not be confused with the
+number of independent amplitude coefficients or with the number of
+solutions of a subsequently imposed unitarity problem.

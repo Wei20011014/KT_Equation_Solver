@@ -1,0 +1,119 @@
+\subsection{Explicit $s$-channel hat functions}
+\label{app:hat-s-explicit}
+We use $\mu=M_{D_1}^2$, $\Delta=M_D^2-m_\pi^2$,
+$\Sigma=\Sigma_0$ and $A=(\mu-m_\pi^2)\Delta$.  In this subsection define
+\begin{align}
+ a_s&=\frac{\Sigma-s}{2},&
+ B_s&=\frac{\sigma_\pi(s)\sqrt{\lambda(s,\mu,M_D^2)}}{2}
+       =2X(s)q(s),\nonumber\\
+ t&=a_s-B_sz_s,&u&=a_s+B_sz_s,\label{eq:hat-s-affine}\\
+ \gamma_s&=\frac{E_{D_1}(s)\sigma_\pi(s)}{X(s)},&
+ U_s&=\frac{3\mu}{2B_s},&
+ V_s&=\frac{3\mu(s+\mu-M_D^2)}{2\lambda(s,\mu,M_D^2)}.
+ \label{eq:hat-s-projector-coefficients}
+\end{align}
+All square roots and angular integrals in this appendix have the continuation
+prescription specified in the contour-deformation section.  In particular, an
+angular average means a continued contour integral, not an instruction to
+sample a crossed-channel cut with real quadrature nodes.
+
+For any crossed function $H$, write
+\begin{equation}
+ \langle z^nH\rangle_{t|s}(s)
+ =\frac12\int_{\mathcal C_{t|s}(s)}dz\,z^nH(a_s-B_sz).
+ \label{eq:hat-s-moment}
+\end{equation}
+In the complex $z$ plane the contour is oriented from $-1$ to $+1$,
+with its shape determined by analytic continuation.
+Bose symmetry relates the $u$-channel contour to the reflected $t$-channel
+contour and gives
+$\langle z^nH(u)\rangle_{u|s}=(-1)^n\langle z^nH(t)\rangle_{t|s}$.
+This relation requires the same analytic continuation on both sides; it is
+not a Schwarz-reflection or complex-conjugation relation.
+For $\ell=0,1$, introduce the isospin combinations of moments
+\begin{align}
+ D_{\ell n}^{+}&=\langle z^n\mathcal D_\ell^{1/2}\rangle_{t|s}
+                 +2\langle z^n\mathcal D_\ell^{3/2}\rangle_{t|s},&
+ D_{\ell n}^{-}&=\langle z^n\mathcal D_\ell^{1/2}\rangle_{t|s}
+                 -\langle z^n\mathcal D_\ell^{3/2}\rangle_{t|s},\\
+ T_n^{+}&=\langle z^n\widetilde{\mathcal D}_1^{1/2}\rangle_{t|s}
+                 +2\langle z^n\widetilde{\mathcal D}_1^{3/2}\rangle_{t|s},&
+ T_n^{-}&=\langle z^n\widetilde{\mathcal D}_1^{1/2}\rangle_{t|s}
+                 -\langle z^n\widetilde{\mathcal D}_1^{3/2}\rangle_{t|s}.
+ \label{eq:hat-s-isospin-moments}
+\end{align}
+All quantities on the right depend on $s$.  The following coefficients are
+explicit functions of $s$ (the subscript $s$ on $a_s,B_s,\gamma_s,U_s,V_s$
+is suppressed in the coefficient and expanded-hat formulas below):
+\begin{align}
+ Q_0&=\frac{a(s-a)+A}{\mu^2},& Q_1&=-\frac{Bs}{\mu^2},&Q_2&=\frac{B^2}{\mu^2},\\
+ R_0&=\frac{3a-\Delta}{2\mu},&R_1&=-\frac{3B}{2\mu},&
+ S_0&=\frac{\Delta+a}{2\mu},\qquad S_1=-\frac{B}{2\mu}.
+ \label{eq:hat-s-polynomial-coefficients}
+\end{align}
+They follow directly by expanding the crossed-channel reconstruction:
+\begin{align}
+ \mathcal F_{A,t}^{I}
+ &=\mathcal D_0^I+(Q_0+Q_1z+Q_2z^2)\mathcal D_1^I
+                         +(R_0+R_1z)\widetilde{\mathcal D}_1^I,\\
+ \mathcal F_{B,t}^{I}
+ &=-\mathcal D_0^I-(Q_0+Q_1z+Q_2z^2)\mathcal D_1^I
+                         +(S_0+S_1z)\widetilde{\mathcal D}_1^I,
+ \label{eq:hat-s-crossed-polynomials}
+\end{align}
+where every SVF on the right is evaluated at $t=a-Bz$.
+
+The three required hat functions are
+\begin{align}
+\widehat{\mathcal M}_0(s)=\frac{2\sqrt6}{3}\Big\{&
+ D_{00}^{+}+\gamma D_{01}^{+}
+ +Q_0D_{10}^{+}+(Q_1+\gamma Q_0)D_{11}^{+}
+ +(Q_2+\gamma Q_1)D_{12}^{+}+\gamma Q_2D_{13}^{+}\notag\\
+ &+R_0T_0^{+}+(R_1-\gamma S_0)T_1^{+}-\gamma S_1T_2^{+}
+ \Big\},\label{eq:hat-M0-explicit}\\[1mm]
+\widehat{\mathcal M}_1(s)=-\frac43\Big\{&
+ -VD_{00}^{-}+UD_{01}^{-}+3VD_{02}^{-}
+ -VQ_0D_{10}^{-}+(UQ_0-VQ_1)D_{11}^{-}\notag\\
+ &+(UQ_1-VQ_2+3VQ_0)D_{12}^{-}
+ +(UQ_2+3VQ_1)D_{13}^{-}+3VQ_2D_{14}^{-}\notag\\
+ &+VS_0T_0^{-}+(UR_0+VS_1)T_1^{-}
+ +(UR_1-3VS_0)T_2^{-}-3VS_1T_3^{-}
+ \Big\},\label{eq:hat-M1-explicit}\\[1mm]
+\widehat{\widetilde{\mathcal M}}_1(s)=2\Big\{&
+ D_{00}^{-}-D_{02}^{-}
+ +Q_0D_{10}^{-}+Q_1D_{11}^{-}
+ +(Q_2-Q_0)D_{12}^{-}-Q_1D_{13}^{-}-Q_2D_{14}^{-}\notag\\
+ &-S_0T_0^{-}-S_1T_1^{-}+S_0T_2^{-}+S_1T_3^{-}
+ \Big\}.
+ \label{eq:hat-Mtilde-explicit}
+\end{align}
+No angular moments above $n=4$ occur.  In particular, the fourth moments are
+required even though only $S$- and $P$-wave discontinuities are retained:
+the quadratic crossed-channel coefficient multiplies the transverse
+projector $1-z^2$.
+
+To see the normalizations, apply the reduced helicity projectors to the
+crossed form factors and then apply the linear redefinitions
+\eqref{eq:poly-basis-s}. With $\langle f\rangle=\frac12\int dz\,f$ and
+the integral understood term by term on its continued contour, this gives
+\begin{align}
+ \widehat{\mathcal M}_0
+ &=\langle\mathcal F_{A,s}^{(0),\mathrm{cross}}\rangle
+   -\gamma_s\langle z\mathcal F_{B,s}^{(0),\mathrm{cross}}\rangle,\\
+ \widehat{\mathcal M}_1
+ &=U_s\langle z\mathcal F_{A,s}^{(1),\mathrm{cross}}\rangle
+   +V_s\langle(1-3z^2)\mathcal F_{B,s}^{(1),\mathrm{cross}}\rangle,\\
+ \widehat{\widetilde{\mathcal M}}_1
+ &=\frac32\langle(1-z^2)\mathcal F_{B,s}^{(1),\mathrm{cross}}\rangle.
+ \label{eq:hat-s-redefined-projectors}
+\end{align}
+For example, the $\mathcal M_1$ projector contains both longitudinal and
+transverse projections because $\mathcal M_1$ itself is their linear
+combination.  Applying only $P_1(z)$ to $\mathcal F_A$ would miss the
+$V_s(1-3z^2)\mathcal F_B$ term.  Substituting
+\eqref{eq:hat-s-crossed-polynomials}, the crossing factors
+$(\sqrt6/3,2\sqrt6/3)$ and $(-2/3,2/3)$, and the reflected-contour
+identity yields \eqref{eq:hat-M0-explicit}--\eqref{eq:hat-Mtilde-explicit}.
+The apparent inverse powers of $B_s$ and $\lambda$ are to be handled by
+limits of the complete projected expression, not by evaluating its
+individual terms at a vanishing kinematic factor.

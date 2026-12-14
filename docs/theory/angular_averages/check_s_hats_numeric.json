@@ -1,0 +1,108 @@
+{
+  "max_scaled_error": 1.9449662788450777e-15,
+  "tolerance": 1e-10,
+  "pass": true,
+  "checks": [
+    {
+      "regime": "ordinary_upper_rim",
+      "s_GeV2": 0.12140918987698177,
+      "n": 48,
+      "scaled_errors": {
+        "M0": 0.0,
+        "M1": 1.117169560914322e-16,
+        "Mtilde1": 2.498001805406602e-16
+      }
+    },
+    {
+      "regime": "ordinary_upper_rim",
+      "s_GeV2": 0.12140918987698177,
+      "n": 96,
+      "scaled_errors": {
+        "M0": 0.0,
+        "M1": 8.968335285531823e-16,
+        "Mtilde1": 2.2247786310271853e-16
+      }
+    },
+    {
+      "regime": "two_real_rims",
+      "s_GeV2": 0.23535390234747755,
+      "n": 48,
+      "scaled_errors": {
+        "M0": 1.410645248499779e-16,
+        "M1": 3.6601162022034705e-16,
+        "Mtilde1": 2.0014830212433605e-16
+      }
+    },
+    {
+      "regime": "two_real_rims",
+      "s_GeV2": 0.23535390234747755,
+      "n": 96,
+      "scaled_errors": {
+        "M0": 2.1164394271520454e-16,
+        "M1": 2.9281604271643436e-16,
+        "Mtilde1": 1.986996825864056e-16
+      }
+    },
+    {
+      "regime": "complex_detour",
+      "s_GeV2": 0.8171041637400007,
+      "n": 48,
+      "scaled_errors": {
+        "M0": 3.9237018171853207e-16,
+        "M1": 1.8248471636338596e-16,
+        "Mtilde1": 2.2887833992611187e-16
+      }
+    },
+    {
+      "regime": "complex_detour",
+      "s_GeV2": 0.8171041637400007,
+      "n": 96,
+      "scaled_errors": {
+        "M0": 1.7550135934727903e-16,
+        "M1": 7.768853487585255e-16,
+        "Mtilde1": 1.1102230246251565e-16
+      }
+    },
+    {
+      "regime": "post_detour_complex_chord",
+      "s_GeV2": 1.6283993274800015,
+      "n": 48,
+      "scaled_errors": {
+        "M0": 2.222112203579771e-16,
+        "M1": 3.324262117942124e-16,
+        "Mtilde1": 2.482534153247273e-16
+      }
+    },
+    {
+      "regime": "post_detour_complex_chord",
+      "s_GeV2": 1.6283993274800015,
+      "n": 96,
+      "scaled_errors": {
+        "M0": 1.1110733233807903e-16,
+        "M1": 4.3343500512280514e-16,
+        "Mtilde1": 2.2887833992611187e-16
+      }
+    },
+    {
+      "regime": "above_upper_parent_branch",
+      "s_GeV2": 19.378369,
+      "n": 48,
+      "scaled_errors": {
+        "M0": 1.1542313226312887e-16,
+        "M1": 9.196442628451968e-16,
+        "Mtilde1": 2.395578990387997e-16
+      }
+    },
+    {
+      "regime": "above_upper_parent_branch",
+      "s_GeV2": 19.378369,
+      "n": 96,
+      "scaled_errors": {
+        "M0": 0.0,
+        "M1": 1.9449662788450777e-15,
+        "Mtilde1": 5.776356098961234e-16
+      }
+    }
+  ],
+  "scope": "Algebra/projector/contour-regime compatibility, not a homotopy or convergence proof"
+}

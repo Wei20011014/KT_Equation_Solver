@@ -1,0 +1,289 @@
+\section{Extracting the kinematic factors: every polynomial remainder}
+\label{sec:kernels}
+
+We perform these manipulations off the cuts, suppressing $i0$ in this
+section only. The ordinary integral identities require convergence
+of the displayed integrals and moments. If a common regulator is
+used, it is retained until each integral and its polynomial remainder
+have been combined. These are assumptions of the dispersive construction.
+
+\subsection{The elementary identity and its iteration}
+
+The starting identity is the same as Eq.~(C.25) of the reference:
+\begin{equation}
+\frac{x}{(x'-x)x'}=\frac{1}{x'-x}-\frac{1}{x'}.
+\end{equation}
+Multiplication by $x^{n-1}/x'^{n-1}$ gives
+\begin{equation}
+\frac{x^n}{(x'-x)x'^n}
+=\frac{x^{n-1}}{(x'-x)x'^{n-1}}-\frac{x^{n-1}}{x'^n}.
+\label{eq:kernel-one}
+\end{equation}
+Applying the same identity once more to the first term yields
+\begin{equation}
+\frac{x^n}{(x'-x)x'^n}
+=\frac{x^{n-2}}{(x'-x)x'^{n-2}}
+-\frac{x^{n-2}}{x'^{n-1}}-\frac{x^{n-1}}{x'^n}.
+\label{eq:kernel-two}
+\end{equation}
+For constants $a,b,c$ with respect to $x,x'$, the linear numerator
+can now be treated term by term:
+\begin{align}
+\frac{x^n(a+bx')}{(x'-x)x'^n}
+&=a\left[\frac{x^{n-1}}{(x'-x)x'^{n-1}}
+-\frac{x^{n-1}}{x'^n}\right]
++\frac{bx^n}{(x'-x)x'^{n-1}}
+\nonumber\\
+&=(a+bx)\frac{x^{n-1}}{(x'-x)x'^{n-1}}
+-a\frac{x^{n-1}}{x'^n}.
+\label{eq:kernel-linear}
+\end{align}
+For the quadratic numerator all three contributions are
+\begin{align}
+\frac{x^n(a+bx'+cx'^2)}{(x'-x)x'^n}
+&=a\left[\frac{x^{n-2}}{(x'-x)x'^{n-2}}
+-\frac{x^{n-2}}{x'^{n-1}}-\frac{x^{n-1}}{x'^n}\right]
+\nonumber\\
+&\quad+bx\left[\frac{x^{n-2}}{(x'-x)x'^{n-2}}
+-\frac{x^{n-2}}{x'^{n-1}}\right]
++\frac{cx^n}{(x'-x)x'^{n-2}}
+\nonumber\\
+&=(a+bx+cx^2)\frac{x^{n-2}}{(x'-x)x'^{n-2}}
+\nonumber\\
+&\quad-(a+bx)\frac{x^{n-2}}{x'^{n-1}}
+-a\frac{x^{n-1}}{x'^n}.
+\label{eq:kernel-quadratic}
+\end{align}
+The remainder in either formula has degree at most $n-1$ in $x$.
+The letter $A$ in the worked integrals below is only a placeholder
+for a partial wave or the explicitly specified linear combination of
+partial waves. It does not introduce an additional unknown function.
+
+\subsection{The $s$-channel $P$-wave factor at fixed $u$}
+
+Here $a=2u-\Sigma_0$, $b=1$ and $x=s$. Keeping every moment,
+\begin{align}
+&\frac{s^n}{\pi}\int_{s_0}^{\infty}
+\frac{(s'+2u-\Sigma_0)\operatorname{Im}A(s')}{(s'-s)s'^n}\,ds'
+\nonumber\\
+&=\frac{(2u-\Sigma_0)s^n}{\pi}\int_{s_0}^{\infty}
+\frac{\operatorname{Im}A(s')}{(s'-s)s'^n}\,ds'
++\frac{s^n}{\pi}\int_{s_0}^{\infty}
+\frac{\operatorname{Im}A(s')}{(s'-s)s'^{n-1}}\,ds'
+\nonumber\\
+&=\frac{(2u-\Sigma_0)s^{n-1}}{\pi}\int_{s_0}^{\infty}
+\frac{\operatorname{Im}A(s')}{(s'-s)s'^{n-1}}\,ds'
+-\frac{(2u-\Sigma_0)s^{n-1}}{\pi}\int_{s_0}^{\infty}
+\frac{\operatorname{Im}A(s')}{s'^n}\,ds'
+\nonumber\\
+&\quad+\frac{s^n}{\pi}\int_{s_0}^{\infty}
+\frac{\operatorname{Im}A(s')}{(s'-s)s'^{n-1}}\,ds'
+\nonumber\\
+&=(u-t)\frac{s^{n-1}}{\pi}\int_{s_0}^{\infty}
+\frac{\operatorname{Im}A(s')}{(s'-s)s'^{n-1}}\,ds'
+-\frac{(2u-\Sigma_0)s^{n-1}}{\pi}\int_{s_0}^{\infty}
+\frac{\operatorname{Im}A(s')}{s'^n}\,ds'.
+\label{eq:kernel-s-u}
+\end{align}
+The last equality uses $s+2u-\Sigma_0=u-t$. The second term is an
+allowed fixed-$u$ polynomial; its coefficient depends on $u$.
+
+\subsection{The $s$-channel $P$-wave factor at fixed $t$}
+
+Now $a=\Sigma_0-2t$ and $b=-1$. Explicitly,
+\begin{align}
+&\frac{s^n}{\pi}\int_{s_0}^{\infty}
+\frac{(\Sigma_0-2t-s')\operatorname{Im}A(s')}{(s'-s)s'^n}\,ds'
+\nonumber\\
+&=\frac{(\Sigma_0-2t)s^n}{\pi}\int_{s_0}^{\infty}
+\frac{\operatorname{Im}A(s')}{(s'-s)s'^n}\,ds'
+-\frac{s^n}{\pi}\int_{s_0}^{\infty}
+\frac{\operatorname{Im}A(s')}{(s'-s)s'^{n-1}}\,ds'
+\nonumber\\
+&=\frac{(\Sigma_0-2t)s^{n-1}}{\pi}\int_{s_0}^{\infty}
+\frac{\operatorname{Im}A(s')}{(s'-s)s'^{n-1}}\,ds'
+-\frac{(\Sigma_0-2t)s^{n-1}}{\pi}\int_{s_0}^{\infty}
+\frac{\operatorname{Im}A(s')}{s'^n}\,ds'
+\nonumber\\
+&\quad-\frac{s^n}{\pi}\int_{s_0}^{\infty}
+\frac{\operatorname{Im}A(s')}{(s'-s)s'^{n-1}}\,ds'
+\nonumber\\
+&=(u-t)\frac{s^{n-1}}{\pi}\int_{s_0}^{\infty}
+\frac{\operatorname{Im}A(s')}{(s'-s)s'^{n-1}}\,ds'
+-\frac{(\Sigma_0-2t)s^{n-1}}{\pi}\int_{s_0}^{\infty}
+\frac{\operatorname{Im}A(s')}{s'^n}\,ds'.
+\label{eq:kernel-s-t}
+\end{align}
+The common nonpolynomial part is identical in
+\eqref{eq:kernel-s-u} and \eqref{eq:kernel-s-t}; their polynomial
+remainders differ. For our $F^{(1)}$ equations these identities are
+applied with
+\begin{equation}
+\operatorname{Im}A(s')=
+\operatorname{Im}f_1(s')+
+\frac{M^2(s'+M^2-m^2)}{\lambda_s(s')}\operatorname{Im}g_1(s'),
+\label{eq:kernel-s-wave}
+\end{equation}
+and multiplied by $1/M^2$. This specifies both the longitudinal and
+transverse pieces; neither is omitted.
+
+\subsection{The crossed quadratic factor at fixed $u$}
+
+Expand the numerator as
+\begin{equation}
+t'(\Sigma_0-2u-t')+\Delta_{D_1\pi}\Delta_{D\pi}
+=\Delta_{D_1\pi}\Delta_{D\pi}+(\Sigma_0-2u)t'-t'^2.
+\end{equation}
+Its three contributions, before recombination, give
+\begin{align}
+&\frac{t^n}{\pi}\int_{t_0}^{\infty}
+\frac{[t'(\Sigma_0-2u-t')+\Delta_{D_1\pi}\Delta_{D\pi}]
+\operatorname{Im}A(t')}{(t'-t)t'^n}\,dt'
+\nonumber\\
+&=\frac{\Delta_{D_1\pi}\Delta_{D\pi}}{\pi}
+\left[t^{n-2}\int_{t_0}^{\infty}
+\frac{\operatorname{Im}A(t')}{(t'-t)t'^{n-2}}\,dt'
+-t^{n-2}\int_{t_0}^{\infty}\frac{\operatorname{Im}A(t')}{t'^{n-1}}\,dt'
+-t^{n-1}\int_{t_0}^{\infty}\frac{\operatorname{Im}A(t')}{t'^n}\,dt'\right]
+\nonumber\\
+&\quad+\frac{\Sigma_0-2u}{\pi}
+\left[t^{n-1}\int_{t_0}^{\infty}
+\frac{\operatorname{Im}A(t')}{(t'-t)t'^{n-2}}\,dt'
+-t^{n-1}\int_{t_0}^{\infty}\frac{\operatorname{Im}A(t')}{t'^{n-1}}\,dt'\right]
+\nonumber\\
+&\quad-\frac{t^n}{\pi}\int_{t_0}^{\infty}
+\frac{\operatorname{Im}A(t')}{(t'-t)t'^{n-2}}\,dt'
+\nonumber\\
+&=[\Delta_{D_1\pi}\Delta_{D\pi}+(\Sigma_0-2u)t-t^2]
+\frac{t^{n-2}}{\pi}\int_{t_0}^{\infty}
+\frac{\operatorname{Im}A(t')}{(t'-t)t'^{n-2}}\,dt'
+\nonumber\\
+&\quad-\frac{t^{n-2}[\Delta_{D_1\pi}\Delta_{D\pi}+(\Sigma_0-2u)t]}{\pi}
+\int_{t_0}^{\infty}\frac{\operatorname{Im}A(t')}{t'^{n-1}}\,dt'
+\nonumber\\
+&\quad-\frac{\Delta_{D_1\pi}\Delta_{D\pi}\,t^{n-1}}{\pi}
+\int_{t_0}^{\infty}\frac{\operatorname{Im}A(t')}{t'^n}\,dt'.
+\label{eq:kernel-t-u-expand}
+\end{align}
+Since $\Sigma_0-2u-t=s-u$, the first coefficient is
+$t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}$. The other two lines have
+degree at most $n-1$ in $t$, and therefore in $s$ at fixed $u$.
+
+\subsection{The other three crossed quadratic factors}
+
+For the fixed-$t$ $u$ integral, the coefficients in
+\eqref{eq:kernel-quadratic} are
+$a=\Delta_{D_1\pi}\Delta_{D\pi}$, $b=\Sigma_0-2t$, $c=-1$.
+Substitution of these three coefficients gives the entire identity
+\begin{align}
+&\frac{u^n}{\pi}\int_{t_0}^{\infty}
+\frac{[u'(\Sigma_0-2t-u')+\Delta_{D_1\pi}\Delta_{D\pi}]
+\operatorname{Im}A(u')}{(u'-u)u'^n}\,du'
+\nonumber\\
+&=[u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}]
+\frac{u^{n-2}}{\pi}\int_{t_0}^{\infty}
+\frac{\operatorname{Im}A(u')}{(u'-u)u'^{n-2}}\,du'
+\nonumber\\
+&\quad-\frac{u^{n-2}[\Delta_{D_1\pi}\Delta_{D\pi}+(\Sigma_0-2t)u]}{\pi}
+\int_{t_0}^{\infty}\frac{\operatorname{Im}A(u')}{u'^{n-1}}\,du'
+\nonumber\\
+&\quad-\frac{\Delta_{D_1\pi}\Delta_{D\pi}\,u^{n-1}}{\pi}
+\int_{t_0}^{\infty}\frac{\operatorname{Im}A(u')}{u'^n}\,du'.
+\label{eq:kernel-u-t}
+\end{align}
+At fixed $s$, both quadratic coefficients have the opposite sign:
+\begin{align}
+t'(2s-\Sigma_0+t')+\Delta_{D_1\pi}\Delta_{D\pi}
+&=\Delta_{D_1\pi}\Delta_{D\pi}+(2s-\Sigma_0)t'+t'^2,\\
+u'(2s-\Sigma_0+u')+\Delta_{D_1\pi}\Delta_{D\pi}
+&=\Delta_{D_1\pi}\Delta_{D\pi}+(2s-\Sigma_0)u'+u'^2.
+\end{align}
+Thus $a=\Delta_{D_1\pi}\Delta_{D\pi}$, $b=2s-\Sigma_0$ and
+$c=+1$. In the $t$ integral this produces
+\begin{align}
+&\frac{t^n}{\pi}\int_{t_0}^{\infty}
+\frac{[t'(2s-\Sigma_0+t')+\Delta_{D_1\pi}\Delta_{D\pi}]
+\operatorname{Im}A(t')}{(t'-t)t'^n}\,dt'
+\nonumber\\
+&=[t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}]
+\frac{t^{n-2}}{\pi}\int_{t_0}^{\infty}
+\frac{\operatorname{Im}A(t')}{(t'-t)t'^{n-2}}\,dt'
+\nonumber\\
+&\quad-\frac{t^{n-2}[\Delta_{D_1\pi}\Delta_{D\pi}+(2s-\Sigma_0)t]}{\pi}
+\int_{t_0}^{\infty}\frac{\operatorname{Im}A(t')}{t'^{n-1}}\,dt'
+\nonumber\\
+&\quad-\frac{\Delta_{D_1\pi}\Delta_{D\pi}\,t^{n-1}}{\pi}
+\int_{t_0}^{\infty}\frac{\operatorname{Im}A(t')}{t'^n}\,dt'.
+\label{eq:kernel-t-s}
+\end{align}
+The $u$ integral gives
+\begin{align}
+&\frac{u^n}{\pi}\int_{t_0}^{\infty}
+\frac{[u'(2s-\Sigma_0+u')+\Delta_{D_1\pi}\Delta_{D\pi}]
+\operatorname{Im}A(u')}{(u'-u)u'^n}\,du'
+\nonumber\\
+&=[u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}]
+\frac{u^{n-2}}{\pi}\int_{t_0}^{\infty}
+\frac{\operatorname{Im}A(u')}{(u'-u)u'^{n-2}}\,du'
+\nonumber\\
+&\quad-\frac{u^{n-2}[\Delta_{D_1\pi}\Delta_{D\pi}+(2s-\Sigma_0)u]}{\pi}
+\int_{t_0}^{\infty}\frac{\operatorname{Im}A(u')}{u'^{n-1}}\,du'
+\nonumber\\
+&\quad-\frac{\Delta_{D_1\pi}\Delta_{D\pi}\,u^{n-1}}{\pi}
+\int_{t_0}^{\infty}\frac{\operatorname{Im}A(u')}{u'^n}\,du'.
+\label{eq:kernel-u-s}
+\end{align}
+In each crossed quadratic identity the placeholder is, explicitly,
+\begin{equation}
+\operatorname{Im}A(x')=
+\operatorname{Im}f_1^{(I)}(x')+
+\frac{M^2(x'+\Delta_{D_1\pi})}{2\lambda_t(x')}
+\operatorname{Im}g_1^{(I)}(x'),\qquad I=\tfrac12,\tfrac32.
+\label{eq:kernel-cross-wave}
+\end{equation}
+Multiply the identity by its displayed isospin coefficient and by
+$1/M^4$, retaining the sign appropriate to $F$ or $G$. This is an
+application of the same proved identity to both isospins; no crossed
+partial wave is discarded.
+
+\subsection{The two crossed transverse factors}
+
+The remaining numerator is linear, with coefficients
+$(a,b)=(\Delta_{D\pi},-3)$ for $F$ and
+$(a,b)=(\Delta_{D\pi},1)$ for $G$. Splitting the first numerator,
+\begin{align}
+&\frac{x^n}{\pi}\int_{t_0}^{\infty}
+\frac{(\Delta_{D\pi}-3x')\operatorname{Im}g_1^{(I)}(x')}{(x'-x)x'^n}\,dx'
+\nonumber\\
+&=\frac{\Delta_{D\pi}x^n}{\pi}\int_{t_0}^{\infty}
+\frac{\operatorname{Im}g_1^{(I)}(x')}{(x'-x)x'^n}\,dx'
+-\frac{3x^n}{\pi}\int_{t_0}^{\infty}
+\frac{\operatorname{Im}g_1^{(I)}(x')}{(x'-x)x'^{n-1}}\,dx'
+\nonumber\\
+&=(\Delta_{D\pi}-3x)\frac{x^{n-1}}{\pi}\int_{t_0}^{\infty}
+\frac{\operatorname{Im}g_1^{(I)}(x')}{(x'-x)x'^{n-1}}\,dx'
+-\frac{\Delta_{D\pi}x^{n-1}}{\pi}\int_{t_0}^{\infty}
+\frac{\operatorname{Im}g_1^{(I)}(x')}{x'^n}\,dx'.
+\label{eq:kernel-trans-F}
+\end{align}
+For the second numerator the calculation is
+\begin{align}
+&\frac{x^n}{\pi}\int_{t_0}^{\infty}
+\frac{(\Delta_{D\pi}+x')\operatorname{Im}g_1^{(I)}(x')}{(x'-x)x'^n}\,dx'
+\nonumber\\
+&=\frac{\Delta_{D\pi}x^n}{\pi}\int_{t_0}^{\infty}
+\frac{\operatorname{Im}g_1^{(I)}(x')}{(x'-x)x'^n}\,dx'
++\frac{x^n}{\pi}\int_{t_0}^{\infty}
+\frac{\operatorname{Im}g_1^{(I)}(x')}{(x'-x)x'^{n-1}}\,dx'
+\nonumber\\
+&=(\Delta_{D\pi}+x)\frac{x^{n-1}}{\pi}\int_{t_0}^{\infty}
+\frac{\operatorname{Im}g_1^{(I)}(x')}{(x'-x)x'^{n-1}}\,dx'
+-\frac{\Delta_{D\pi}x^{n-1}}{\pi}\int_{t_0}^{\infty}
+\frac{\operatorname{Im}g_1^{(I)}(x')}{x'^n}\,dx'.
+\label{eq:kernel-trans-G}
+\end{align}
+These formulas apply to $x=t$ and $x=u$, for each of
+$I=1/2,3/2$, with the original factor $1/(2M^2)$ and crossing sign.
+Their remainders are polynomials of degree $n-1$ in $x$; on every
+fixed-variable line $x$ is either fixed or affine in the active variable.
+This verifies the polynomial degree for every term used below.

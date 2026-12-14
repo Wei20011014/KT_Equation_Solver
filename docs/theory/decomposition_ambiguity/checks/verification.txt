@@ -1,0 +1,28 @@
+Verification of the delivered ambiguity note
+
+Mathematics:
+- Exact symbolic audit of 40 right-hand sides parsed from the actual
+  dimensional LaTeX source, with no numerical specialization of masses
+  or Mandelstam variables.
+- All thirteen independent ambiguity directions preserve all four
+  original form factors, including their isospin crossing coefficients.
+- The restrictions 13 -> 9 -> 8 -> 3 -> 0 and the alternative regular
+  two-subtraction restriction to five directions are verified exactly.
+- All nine printed A,B,C shifts and the five-parameter two-subtraction
+  family preserve the form factors and have the stated Taylor data.
+- Independent review of the even and odd differentiation derivations,
+  pole cancellations, and subtraction-kernel and spectral-moment formulas.
+
+Document:
+- 26 pages, all visually reviewed; the final changed pages were reviewed
+  after layout polishing.
+- 118 unique equation/section labels, with all source references resolved.
+- No overfull/underfull boxes, compiler warnings, or unresolved-reference
+  markers in the final PDF.
+- Extracted text remains inside the checked page boundaries.
+- SHA-256 hashes confirm all three supplied PDFs are unchanged.
+
+Scope:
+The parameter counts refer to the analytic domain and subtraction-degree
+classes stated in the note. The distinction between full-function Taylor
+conditions, polynomial coefficients, and spectral moments is explicit.

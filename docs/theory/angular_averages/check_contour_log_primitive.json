@@ -1,0 +1,418 @@
+{
+  "max_scaled_error": 4.633424417389211e-12,
+  "tolerance": 5e-08,
+  "pass_all": true,
+  "checks": [
+    {
+      "case": "s_from_Dpi",
+      "kind": "critical_endpoint",
+      "error": 8.881784197001252e-16
+    },
+    {
+      "case": "s_from_Dpi",
+      "kind": "ordinary",
+      "eps": 0.01,
+      "clearance": 0.02,
+      "max_scaled_error": 1.2994827337208943e-15
+    },
+    {
+      "case": "s_from_Dpi",
+      "kind": "ordinary",
+      "eps": 0.01,
+      "clearance": 0.07,
+      "max_scaled_error": 3.667463494126808e-16
+    },
+    {
+      "case": "s_from_Dpi",
+      "kind": "ordinary",
+      "eps": 0.001,
+      "clearance": 0.02,
+      "max_scaled_error": 8.328048434887175e-16
+    },
+    {
+      "case": "s_from_Dpi",
+      "kind": "ordinary",
+      "eps": 0.001,
+      "clearance": 0.07,
+      "max_scaled_error": 5.004398954719595e-16
+    },
+    {
+      "case": "s_from_Dpi",
+      "kind": "opposite_rims",
+      "eps": 0.01,
+      "clearance": 0.02,
+      "max_scaled_error": 8.95090418262362e-16
+    },
+    {
+      "case": "s_from_Dpi",
+      "kind": "opposite_rims",
+      "eps": 0.01,
+      "clearance": 0.07,
+      "max_scaled_error": 1.0235750533041808e-15
+    },
+    {
+      "case": "s_from_Dpi",
+      "kind": "opposite_rims",
+      "eps": 0.001,
+      "clearance": 0.02,
+      "max_scaled_error": 8.95090418262362e-16
+    },
+    {
+      "case": "s_from_Dpi",
+      "kind": "opposite_rims",
+      "eps": 0.001,
+      "clearance": 0.07,
+      "max_scaled_error": 9.917805661856836e-16
+    },
+    {
+      "case": "s_from_Dpi",
+      "kind": "complex_detour",
+      "eps": 0.01,
+      "clearance": 0.02,
+      "max_scaled_error": 3.9094063251250767e-16
+    },
+    {
+      "case": "s_from_Dpi",
+      "kind": "complex_detour",
+      "eps": 0.01,
+      "clearance": 0.07,
+      "max_scaled_error": 1.9228257517919623e-16
+    },
+    {
+      "case": "s_from_Dpi",
+      "kind": "complex_detour",
+      "eps": 0.001,
+      "clearance": 0.02,
+      "max_scaled_error": 1.4092026959555324e-16
+    },
+    {
+      "case": "s_from_Dpi",
+      "kind": "complex_detour",
+      "eps": 0.001,
+      "clearance": 0.07,
+      "max_scaled_error": 1.5582547444692554e-16
+    },
+    {
+      "case": "s_from_Dpi",
+      "kind": "post_detour",
+      "eps": 0.01,
+      "clearance": 0.02,
+      "max_scaled_error": 1.9987539789302142e-16
+    },
+    {
+      "case": "s_from_Dpi",
+      "kind": "post_detour",
+      "eps": 0.01,
+      "clearance": 0.07,
+      "max_scaled_error": 1.740535925081118e-16
+    },
+    {
+      "case": "s_from_Dpi",
+      "kind": "post_detour",
+      "eps": 0.001,
+      "clearance": 0.02,
+      "max_scaled_error": 1.1136111564141737e-16
+    },
+    {
+      "case": "s_from_Dpi",
+      "kind": "post_detour",
+      "eps": 0.001,
+      "clearance": 0.07,
+      "max_scaled_error": 2.1664706382828808e-16
+    },
+    {
+      "case": "s_from_Dpi",
+      "kind": "clearance",
+      "max_scaled_error": 1.6883057536160646e-16
+    },
+    {
+      "case": "s_from_Dpi",
+      "kind": "egg_70_digit",
+      "max_scaled_error": 3.033426099429978e-68
+    },
+    {
+      "case": "s_from_Dpi",
+      "kind": "egg_double_precision_diagnostic",
+      "diagnostic_scaled_error": 1.0681178164162475e-12
+    },
+    {
+      "case": "s_from_Dpi",
+      "kind": "forbidden_chord_difference",
+      "max_difference": 0.5635988247754071
+    },
+    {
+      "case": "Dpi_from_pipi",
+      "kind": "critical_endpoint",
+      "error": 6.38378239159465e-16
+    },
+    {
+      "case": "Dpi_from_pipi",
+      "kind": "ordinary",
+      "eps": 0.01,
+      "clearance": 0.02,
+      "max_scaled_error": 3.8415411228915926e-16
+    },
+    {
+      "case": "Dpi_from_pipi",
+      "kind": "ordinary",
+      "eps": 0.01,
+      "clearance": 0.07,
+      "max_scaled_error": 6.08792647055462e-16
+    },
+    {
+      "case": "Dpi_from_pipi",
+      "kind": "ordinary",
+      "eps": 0.001,
+      "clearance": 0.02,
+      "max_scaled_error": 4.241875762800461e-16
+    },
+    {
+      "case": "Dpi_from_pipi",
+      "kind": "ordinary",
+      "eps": 0.001,
+      "clearance": 0.07,
+      "max_scaled_error": 8.537941695458976e-16
+    },
+    {
+      "case": "Dpi_from_pipi",
+      "kind": "opposite_rims",
+      "eps": 0.01,
+      "clearance": 0.02,
+      "max_scaled_error": 4.742874840267547e-16
+    },
+    {
+      "case": "Dpi_from_pipi",
+      "kind": "opposite_rims",
+      "eps": 0.01,
+      "clearance": 0.07,
+      "max_scaled_error": 5.721958498152797e-16
+    },
+    {
+      "case": "Dpi_from_pipi",
+      "kind": "opposite_rims",
+      "eps": 0.001,
+      "clearance": 0.02,
+      "max_scaled_error": 3.1401849173675503e-16
+    },
+    {
+      "case": "Dpi_from_pipi",
+      "kind": "opposite_rims",
+      "eps": 0.001,
+      "clearance": 0.07,
+      "max_scaled_error": 8.886119947416683e-16
+    },
+    {
+      "case": "Dpi_from_pipi",
+      "kind": "complex_detour",
+      "eps": 0.01,
+      "clearance": 0.02,
+      "max_scaled_error": 3.886298187161921e-16
+    },
+    {
+      "case": "Dpi_from_pipi",
+      "kind": "complex_detour",
+      "eps": 0.01,
+      "clearance": 0.07,
+      "max_scaled_error": 2.651321729128411e-16
+    },
+    {
+      "case": "Dpi_from_pipi",
+      "kind": "complex_detour",
+      "eps": 0.001,
+      "clearance": 0.02,
+      "max_scaled_error": 1.5937879722918795e-16
+    },
+    {
+      "case": "Dpi_from_pipi",
+      "kind": "complex_detour",
+      "eps": 0.001,
+      "clearance": 0.07,
+      "max_scaled_error": 1.9540246923035558e-16
+    },
+    {
+      "case": "Dpi_from_pipi",
+      "kind": "post_detour",
+      "eps": 0.01,
+      "clearance": 0.02,
+      "max_scaled_error": 9.022229924233907e-17
+    },
+    {
+      "case": "Dpi_from_pipi",
+      "kind": "post_detour",
+      "eps": 0.01,
+      "clearance": 0.07,
+      "max_scaled_error": 1.4638640612039802e-16
+    },
+    {
+      "case": "Dpi_from_pipi",
+      "kind": "post_detour",
+      "eps": 0.001,
+      "clearance": 0.02,
+      "max_scaled_error": 1.1104347626709818e-16
+    },
+    {
+      "case": "Dpi_from_pipi",
+      "kind": "post_detour",
+      "eps": 0.001,
+      "clearance": 0.07,
+      "max_scaled_error": 1.1150912609939193e-16
+    },
+    {
+      "case": "Dpi_from_pipi",
+      "kind": "clearance",
+      "max_scaled_error": 1.7010907505015192e-16
+    },
+    {
+      "case": "Dpi_from_pipi",
+      "kind": "egg_70_digit",
+      "max_scaled_error": 8.621996947942277e-70
+    },
+    {
+      "case": "Dpi_from_pipi",
+      "kind": "egg_double_precision_diagnostic",
+      "diagnostic_scaled_error": 7.08461067588928e-14
+    },
+    {
+      "case": "Dpi_from_pipi",
+      "kind": "forbidden_chord_difference",
+      "max_difference": 1.3645182272557332
+    },
+    {
+      "case": "Dpi_from_Dpi",
+      "kind": "critical_endpoint",
+      "error": 8.881784197001252e-16
+    },
+    {
+      "case": "Dpi_from_Dpi",
+      "kind": "ordinary",
+      "eps": 0.01,
+      "clearance": 0.02,
+      "max_scaled_error": 1.984664319895084e-12
+    },
+    {
+      "case": "Dpi_from_Dpi",
+      "kind": "ordinary",
+      "eps": 0.01,
+      "clearance": 0.07,
+      "max_scaled_error": 6.26137057716689e-13
+    },
+    {
+      "case": "Dpi_from_Dpi",
+      "kind": "ordinary",
+      "eps": 0.001,
+      "clearance": 0.02,
+      "max_scaled_error": 6.368476658224852e-13
+    },
+    {
+      "case": "Dpi_from_Dpi",
+      "kind": "ordinary",
+      "eps": 0.001,
+      "clearance": 0.07,
+      "max_scaled_error": 1.6145000684424024e-12
+    },
+    {
+      "case": "Dpi_from_Dpi",
+      "kind": "opposite_rims",
+      "eps": 0.01,
+      "clearance": 0.02,
+      "max_scaled_error": 3.6259892898721444e-14
+    },
+    {
+      "case": "Dpi_from_Dpi",
+      "kind": "opposite_rims",
+      "eps": 0.01,
+      "clearance": 0.07,
+      "max_scaled_error": 1.3506592328955694e-13
+    },
+    {
+      "case": "Dpi_from_Dpi",
+      "kind": "opposite_rims",
+      "eps": 0.001,
+      "clearance": 0.02,
+      "max_scaled_error": 2.8051776140707815e-13
+    },
+    {
+      "case": "Dpi_from_Dpi",
+      "kind": "opposite_rims",
+      "eps": 0.001,
+      "clearance": 0.07,
+      "max_scaled_error": 7.481730615348841e-13
+    },
+    {
+      "case": "Dpi_from_Dpi",
+      "kind": "complex_detour",
+      "eps": 0.01,
+      "clearance": 0.02,
+      "max_scaled_error": 1.4621511132310504e-14
+    },
+    {
+      "case": "Dpi_from_Dpi",
+      "kind": "complex_detour",
+      "eps": 0.01,
+      "clearance": 0.07,
+      "max_scaled_error": 3.425545042080174e-13
+    },
+    {
+      "case": "Dpi_from_Dpi",
+      "kind": "complex_detour",
+      "eps": 0.001,
+      "clearance": 0.02,
+      "max_scaled_error": 2.0740562132894798e-13
+    },
+    {
+      "case": "Dpi_from_Dpi",
+      "kind": "complex_detour",
+      "eps": 0.001,
+      "clearance": 0.07,
+      "max_scaled_error": 4.633424417389211e-12
+    },
+    {
+      "case": "Dpi_from_Dpi",
+      "kind": "post_detour",
+      "eps": 0.01,
+      "clearance": 0.02,
+      "max_scaled_error": 4.0827952338561156e-14
+    },
+    {
+      "case": "Dpi_from_Dpi",
+      "kind": "post_detour",
+      "eps": 0.01,
+      "clearance": 0.07,
+      "max_scaled_error": 4.851823925708066e-14
+    },
+    {
+      "case": "Dpi_from_Dpi",
+      "kind": "post_detour",
+      "eps": 0.001,
+      "clearance": 0.02,
+      "max_scaled_error": 1.4953948958002185e-13
+    },
+    {
+      "case": "Dpi_from_Dpi",
+      "kind": "post_detour",
+      "eps": 0.001,
+      "clearance": 0.07,
+      "max_scaled_error": 5.169644240994304e-14
+    },
+    {
+      "case": "Dpi_from_Dpi",
+      "kind": "clearance",
+      "max_scaled_error": 5.739853037312059e-14
+    },
+    {
+      "case": "Dpi_from_Dpi",
+      "kind": "egg_70_digit",
+      "max_scaled_error": 4.118640920787581e-60
+    },
+    {
+      "case": "Dpi_from_Dpi",
+      "kind": "egg_double_precision_diagnostic",
+      "diagnostic_scaled_error": 3.124083855033271e-07
+    },
+    {
+      "case": "Dpi_from_Dpi",
+      "kind": "forbidden_chord_difference",
+      "max_difference": 1.107669643797717
+    }
+  ]
+}

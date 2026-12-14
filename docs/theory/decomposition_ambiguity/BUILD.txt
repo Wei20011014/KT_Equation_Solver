@@ -1,0 +1,30 @@
+Ambiguity of the decomposition for D1 -> D pi pi
+10 November 2026
+
+The delivered PDF has 26 pages. The original theoretical and reference
+PDFs were not modified.
+
+The file dpipi_decomposition_ambiguity.tex is standalone and editable.
+Compile it twice with a standard LaTeX installation (pdflatex or xelatex),
+or once with Tectonic, which automatically repeats the necessary passes.
+Only the amsmath, amssymb, and geometry packages are required.
+
+The numbered .tex files are the component sources. After editing those
+files, run:
+
+    python3 assemble_note.py
+
+This regenerates the standalone .tex file. If you edit the standalone
+file directly, do not rerun the assembler over those edits.
+
+For the principal exact symbolic audit, install SymPy and run:
+
+    python3 checks/audit_dimensional_family.py
+
+This audit reads the formulas from the component LaTeX sources. Its
+output is recorded in checks/dimensional_audit.log. The additional
+scripts in checks are supporting independent polynomial checks.
+
+checks/layout_check.json records the final PDF checks. The final
+Tectonic build log is checks/latex_build.log. checks/input_hashes.json
+records SHA-256 hashes of the three unmodified supplied PDFs.

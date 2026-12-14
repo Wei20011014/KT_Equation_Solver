@@ -1,0 +1,231 @@
+\section{What is held fixed in the ambiguity analysis}
+\label{amb:scope}
+
+The reconstruction of $D_1\to D\pi\pi$ has already been derived by
+inserting the original partial waves and the isospin crossing relations
+into fixed-variable dispersion relations. This note starts \emph{after}
+that derivation. We now ask which changes of its nine single-variable
+functions leave all four reconstructed form factors unchanged.
+This follows the method of Stoffer, Sec.~2.5.2, Eqs.~(2.92)--(2.96).
+
+The full form factors are $\mathcal F_A^{(0)},\mathcal F_B^{(0)},
+\mathcal F_A^{(1)},\mathcal F_B^{(1)}$. Their decomposition uses
+\begin{equation}
+\mathcal M_0,\quad\mathcal M_1,\quad\widetilde{\mathcal M}_1,\quad
+\mathcal D_0^{1/2},\quad\mathcal D_1^{1/2},\quad
+\widetilde{\mathcal D}_1^{1/2},\quad
+\mathcal D_0^{3/2},\quad\mathcal D_1^{3/2},\quad
+\widetilde{\mathcal D}_1^{3/2}.
+\end{equation}
+The same crossed function is evaluated at $t$ and $u$. A redefinition
+must preserve this Bose identification; the two evaluations cannot be
+shifted independently.
+
+The notation is that of the supplied theoretical note, with masses
+$M_{D_1},M_D,M_\pi$. We use its existing $\Sigma_0$,
+$\Delta_{D_1\pi}$ and $\Delta_{D\pi}$, and the constraint
+\begin{equation}
+s+t+u=\Sigma_0.
+\label{amb:sum}
+\end{equation}
+The kinematics and isospin construction are not rederived. No normalized
+Mandelstam variables or shortened mass symbols are introduced.
+
+We write, for example,
+\begin{align}
+\mathcal M_0(s)&\longmapsto\mathcal M_0(s)+\delta\mathcal M_0(s),\notag\\*
+\mathcal D_0^{I}(x)&\longmapsto\mathcal D_0^{I}(x)
+ +\delta\mathcal D_0^{I}(x),\qquad I=\tfrac12,\tfrac32.
+\end{align}
+The other seven functions are shifted in the same way. Stoffer calls
+such a redefinition a ``gauge transformation''. Here this term means
+only a redundancy of the decomposition. The condition is
+\begin{equation}
+\boxed{\delta\mathcal F_A^{(0)}=\delta\mathcal F_B^{(0)}
+=\delta\mathcal F_A^{(1)}=\delta\mathcal F_B^{(1)}=0.}
+\label{amb:four-zero}
+\end{equation}
+It must hold as a functional identity, not only at a fitted set of
+kinematic points.
+
+\textbf{Domain and analyticity.} The differentiations are performed on
+an open reference domain where the functions are analytic and the
+variables that are temporarily divided out are nonzero. Identities at
+coincident variables follow by continuation. We initially allow
+individual shifts to be meromorphic at the subtraction point $x=0$.
+This permits us to determine whether correlated pole terms can cancel
+from the complete form factors. Regularity of every individual
+single-variable function will be imposed explicitly later.
+
+The final ambiguity functions will be shown to be polynomials or
+polynomials plus simple poles. They carry no ordinary right-hand-cut
+discontinuity. In the real-analytic convention their free coefficients
+are real, consistently with the assumption
+$\operatorname{disc}=2i\operatorname{Im}$ used in the reconstruction.
+This is a redistribution of analytic pieces, not a change of the
+physical channel discontinuities.
+
+\section{The four invariance equations, with crossing coefficients}
+\label{amb:invariance}
+
+Setting all four form-factor shifts to zero gives the following equations.
+Every crossing coefficient and relative $t/u$ sign is kept explicit.
+\pagebreak[4]
+\begin{align}
+ 0={}&\delta\mathcal M_0(s)
+ +\frac{\sqrt6}{3}\delta\mathcal D_0^{1/2}(t)+\frac{\sqrt6}{3}\delta\mathcal D_0^{1/2}(u)\notag\\*
+ &+\frac{\sqrt6}{3}
+ \frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{1/2}(t)\notag\\
+ &+\frac{\sqrt6}{3}
+ \frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{1/2}(u)\notag\\
+ &-\frac{\sqrt6}{3}\frac{\Delta_{D\pi}-3t}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{1/2}(t)\notag\\
+ &-\frac{\sqrt6}{3}\frac{\Delta_{D\pi}-3u}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{1/2}(u)\notag\\
+ &+\frac{2\sqrt6}{3}\delta\mathcal D_0^{3/2}(t)+\frac{2\sqrt6}{3}\delta\mathcal D_0^{3/2}(u)\notag\\
+ &+\frac{2\sqrt6}{3}
+ \frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{3/2}(t)\notag\\
+ &+\frac{2\sqrt6}{3}
+ \frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{3/2}(u)\notag\\
+ &-\frac{2\sqrt6}{3}\frac{\Delta_{D\pi}-3t}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{3/2}(t)\notag\\
+ &-\frac{2\sqrt6}{3}\frac{\Delta_{D\pi}-3u}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{3/2}(u).
+ \label{amb:invariance-A0}
+\end{align}
+
+\begin{align}
+ 0={}&-\frac{\sqrt6}{3}\delta\mathcal D_0^{1/2}(t)+\frac{\sqrt6}{3}\delta\mathcal D_0^{1/2}(u)\notag\\
+ &-\frac{\sqrt6}{3}
+ \frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{1/2}(t)\notag\\
+ &+\frac{\sqrt6}{3}
+ \frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{1/2}(u)\notag\\
+ &+\frac{\sqrt6}{3}\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{1/2}(t)\notag\\
+ &-\frac{\sqrt6}{3}\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{1/2}(u)\notag\\
+ &-\frac{2\sqrt6}{3}\delta\mathcal D_0^{3/2}(t)+\frac{2\sqrt6}{3}\delta\mathcal D_0^{3/2}(u)\notag\\
+ &-\frac{2\sqrt6}{3}
+ \frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{3/2}(t)\notag\\
+ &+\frac{2\sqrt6}{3}
+ \frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{3/2}(u)\notag\\
+ &+\frac{2\sqrt6}{3}\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{3/2}(t)\notag\\
+ &-\frac{2\sqrt6}{3}\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{3/2}(u).
+ \label{amb:invariance-B0}
+\end{align}
+
+\begin{align}
+ 0={}&\frac{u-t}{M_{D_1}^2}\delta\mathcal M_1(s)
+ -\frac23\delta\mathcal D_0^{1/2}(t)+\frac23\delta\mathcal D_0^{1/2}(u)\notag\\*
+ &-\frac23
+ \frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{1/2}(t)\notag\\
+ &+\frac23
+ \frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{1/2}(u)\notag\\
+ &+\frac23\frac{\Delta_{D\pi}-3t}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{1/2}(t)\notag\\
+ &-\frac23\frac{\Delta_{D\pi}-3u}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{1/2}(u)\notag\\
+ &+\frac23\delta\mathcal D_0^{3/2}(t)-\frac23\delta\mathcal D_0^{3/2}(u)\notag\\
+ &+\frac23
+ \frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{3/2}(t)\notag\\
+ &-\frac23
+ \frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{3/2}(u)\notag\\
+ &-\frac23\frac{\Delta_{D\pi}-3t}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{3/2}(t)\notag\\
+ &+\frac23\frac{\Delta_{D\pi}-3u}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{3/2}(u).
+ \label{amb:invariance-A1}
+\end{align}
+
+\begin{align}
+ 0={}&\delta\widetilde{\mathcal M}_1(s)
+ +\frac23\delta\mathcal D_0^{1/2}(t)+\frac23\delta\mathcal D_0^{1/2}(u)\notag\\*
+ &+\frac23
+ \frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{1/2}(t)\notag\\
+ &+\frac23
+ \frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{1/2}(u)\notag\\
+ &-\frac23\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{1/2}(t)\notag\\
+ &-\frac23\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{1/2}(u)\notag\\
+ &-\frac23\delta\mathcal D_0^{3/2}(t)-\frac23\delta\mathcal D_0^{3/2}(u)\notag\\
+ &-\frac23
+ \frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{3/2}(t)\notag\\
+ &-\frac23
+ \frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\delta\mathcal D_1^{3/2}(u)\notag\\
+ &+\frac23\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{3/2}(t)\notag\\
+ &+\frac23\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}\delta\widetilde{\mathcal D}_1^{3/2}(u).
+ \label{amb:invariance-B1}
+\end{align}
+
+\section{Separating the two crossing combinations}
+\label{amb:crossing-combinations}
+
+Only two temporary linear combinations are useful for solving the
+four identities. For each of the three crossed functions define
+\begin{align}
+ E_0(x)&=\frac{\sqrt6}{3}
+ [\delta\mathcal D_0^{1/2}(x)+2\delta\mathcal D_0^{3/2}(x)],\notag\\*
+ E_1(x)&=\frac{\sqrt6}{3}
+ [\delta\mathcal D_1^{1/2}(x)+2\delta\mathcal D_1^{3/2}(x)],\notag\\*
+ \widetilde E_1(x)&=\frac{\sqrt6}{3}
+ [\delta\widetilde{\mathcal D}_1^{1/2}(x)
+       +2\delta\widetilde{\mathcal D}_1^{3/2}(x)],
+ \label{amb:E-definition}\\[1mm]
+ O_0(x)&=\frac23
+ [\delta\mathcal D_0^{3/2}(x)-\delta\mathcal D_0^{1/2}(x)],\notag\\*
+ O_1(x)&=\frac23
+ [\delta\mathcal D_1^{3/2}(x)-\delta\mathcal D_1^{1/2}(x)],\notag\\*
+ \widetilde O_1(x)&=\frac23
+ [\delta\widetilde{\mathcal D}_1^{3/2}(x)
+       -\delta\widetilde{\mathcal D}_1^{1/2}(x)].
+ \label{amb:O-definition}
+\end{align}
+These are the crossing combinations already visible in
+\eqref{amb:invariance-A0}--\eqref{amb:invariance-B1}; they are not new
+single-variable functions of the physical reconstruction.
+The letters $E$ and $O$ merely distinguish the two independent sets of
+shift equations. We return explicitly to the original
+$\delta\mathcal D^I$ at the end of the calculation.
+
+For any one of the three types, multiplying the first relation by
+$\sqrt6$ gives
+$\sqrt6 E=2\delta\mathcal D^{1/2}+4\delta\mathcal D^{3/2}$,
+whereas $3O/2=\delta\mathcal D^{3/2}-\delta\mathcal D^{1/2}$.
+Solving these two equations gives
+\begin{align}
+\delta\mathcal D_j^{1/2}(x)&=\frac{E_j(x)}{\sqrt6}-O_j(x),&
+\delta\mathcal D_j^{3/2}(x)&=\frac{E_j(x)}{\sqrt6}+\frac{O_j(x)}2,
+\quad j=0,1,\notag\\*
+\delta\widetilde{\mathcal D}_1^{1/2}(x)
+ &=\frac{\widetilde E_1(x)}{\sqrt6}-\widetilde O_1(x),&
+\delta\widetilde{\mathcal D}_1^{3/2}(x)
+ &=\frac{\widetilde E_1(x)}{\sqrt6}+\frac{\widetilde O_1(x)}2.
+\label{amb:inverse-crossing}
+\end{align}
+Thus no information has been lost.
+
+The two isospin-zero equations now read
+\begin{align}
+0={}&\delta\mathcal M_0(s)+E_0(t)+E_0(u)\notag\\*
+&+\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}E_1(t)
++\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}E_1(u)\notag\\*
+&-\frac{\Delta_{D\pi}-3t}{2M_{D_1}^2}\widetilde E_1(t)
+ -\frac{\Delta_{D\pi}-3u}{2M_{D_1}^2}\widetilde E_1(u),
+\label{amb:even-A}\\[2mm]
+0={}&-E_0(t)+E_0(u)\notag\\*
+&-\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}E_1(t)
++\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}E_1(u)\notag\\*
+&+\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}\widetilde E_1(t)
+ -\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}\widetilde E_1(u).
+\label{amb:even-B}
+\end{align}
+The two isospin-one equations are
+\begin{align}
+0={}&\frac{u-t}{M_{D_1}^2}\delta\mathcal M_1(s)+O_0(t)-O_0(u)\notag\\*
+&+\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}O_1(t)
+ -\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}O_1(u)\notag\\*
+&-\frac{\Delta_{D\pi}-3t}{2M_{D_1}^2}\widetilde O_1(t)
+ +\frac{\Delta_{D\pi}-3u}{2M_{D_1}^2}\widetilde O_1(u),
+\label{amb:odd-A}\\[2mm]
+0={}&\delta\widetilde{\mathcal M}_1(s)-O_0(t)-O_0(u)\notag\\*
+&-\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}O_1(t)
+ -\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}O_1(u)\notag\\*
+&+\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}\widetilde O_1(t)
+ +\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}\widetilde O_1(u).
+\label{amb:odd-B}
+\end{align}
+Equations~\eqref{amb:even-A}--\eqref{amb:even-B} involve only $E$ and
+$\delta\mathcal M_0$; Eqs.~\eqref{amb:odd-A}--\eqref{amb:odd-B}
+involve only $O$, $\delta\mathcal M_1$, and
+$\delta\widetilde{\mathcal M}_1$. This separates the differentiation
+problem into two independent parts without changing the isospin
+normalization.

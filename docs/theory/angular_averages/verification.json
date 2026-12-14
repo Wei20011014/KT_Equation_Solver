@@ -1,0 +1,26 @@
+{
+  "source_sha256": "52eddb9e35ac2c92bec26651c84de9639f4df4ab78be3b59c5c45e542f469aac",
+  "before_sha256": "e569b82fd4ac8fb0415a2655bef2960b4a49eaab3dd2c2cf785770fe6d4797da",
+  "references": [
+    "Hat_function_angular_projection.pdf",
+    "Hat_function_expression.pdf"
+  ],
+  "symbolic_checks": 40,
+  "projector_comparisons": 114,
+  "max_projector_scaled_difference": 8.4e-15,
+  "contour_primitive_case_count": 48,
+  "max_contour_scaled_difference": 4.7e-12,
+  "pdf_page_count": 37,
+  "new_section_pages": [
+    27,
+    32
+  ],
+  "new_appendix_pages": [
+    33,
+    37
+  ],
+  "scope": "Theory/documentation and independent audit scripts; solver unchanged.",
+  "overleaf_compiled": true,
+  "final_pdf": "output/pdf/Jiwei_Draft.pdf",
+  "pdf_sha256": "408a0b5429542da290db4386ac050bb4bab22488af993e28ce89b2b6060c8fca"
+}

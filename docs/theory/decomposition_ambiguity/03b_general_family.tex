@@ -1,0 +1,128 @@
+\section{The complete general ambiguity and its thirteen parameters}
+\label{amb:general-family}
+
+The even and odd equations were obtained by an invertible crossing
+transformation. The five even constants and eight odd constants are
+independent of each other. The full list is
+\begin{equation}
+\underbrace{c_0,c_1,b_0,e_0,e_1}_{5\ {m even}}
+\ ;\quad
+\underbrace{d_0,d_1,d_2,w_0,w_1,v_0,v_1,v_2}_{8\ {m odd}}.
+\label{amb:thirteen-constants}
+\end{equation}
+Here $c_0,c_1$ are the coefficients of $xE_1(x)$, and
+$d_0,d_1,d_2$ those of $xO_1(x)$. These integration constants should
+not be confused with the gauge-fixed subtraction coefficients of the
+reconstruction note.
+
+The six crossed shifts in the original notation are, individually,
+\begin{align}
+\delta\mathcal D_0^{1/2}(x)&=\frac{E_0(x)}{\sqrt6}-O_0(x),
+&\delta\mathcal D_0^{3/2}(x)&=\frac{E_0(x)}{\sqrt6}+\frac{O_0(x)}2,
+\notag\\*
+\delta\mathcal D_1^{1/2}(x)&=\frac{E_1(x)}{\sqrt6}-O_1(x),
+&\delta\mathcal D_1^{3/2}(x)&=\frac{E_1(x)}{\sqrt6}+\frac{O_1(x)}2,
+\notag\\*
+\delta\widetilde{\mathcal D}_1^{1/2}(x)
+&=\frac{\widetilde E_1(x)}{\sqrt6}-\widetilde O_1(x),
+&\delta\widetilde{\mathcal D}_1^{3/2}(x)
+&=\frac{\widetilde E_1(x)}{\sqrt6}+\frac{\widetilde O_1(x)}2.
+\label{amb:all-six-crossed}
+\end{align}
+Every function on these right-hand sides has been determined explicitly
+by the preceding differentiation and integrations. Together with the
+three direct-channel shifts obtained there, these equations give all
+nine shifts for arbitrary values of the thirteen constants.
+Substitution into the four original invariance equations is therefore
+a check of the complete solution, including its pole terms.
+
+\subsection{Comparison with the form of Stoffer's general solution}
+
+The functional forms that have been derived can be collected in the
+same way as Stoffer's Eq.~(2.95):
+\begin{align}
+\delta\mathcal M_0(s)&=c_0^{\mathcal M_0}
+ +c_1^{\mathcal M_0}s+c_2^{\mathcal M_0}s^2,\notag\\*
+\delta\mathcal M_1(s)&=c_0^{\mathcal M_1}
+ +c_1^{\mathcal M_1}s+c_2^{\mathcal M_1}s^2,\notag\\*
+\delta\widetilde{\mathcal M}_1(s)&=c_0^{\widetilde{\mathcal M}_1}
+ +c_1^{\widetilde{\mathcal M}_1}s
+ +c_2^{\widetilde{\mathcal M}_1}s^2
+ +c_3^{\widetilde{\mathcal M}_1}s^3,
+\label{amb:general-s-powers}\\[2mm]
+\delta\mathcal D_0^I(x)&=\frac{c_{-1}^{0,I}}x+c_0^{0,I}
+ +c_1^{0,I}x+c_2^{0,I}x^2,\notag\\*
+\delta\mathcal D_1^I(x)&=\frac{c_{-1}^{1,I}}x+c_0^{1,I}
+ +c_1^{1,I}x,\notag\\*
+\delta\widetilde{\mathcal D}_1^I(x)&=
+ \frac{\widetilde c_{-1}^{1,I}}x+\widetilde c_0^{1,I}
+ +\widetilde c_1^{1,I}x+\widetilde c_2^{1,I}x^2,
+\qquad I=\tfrac12,\tfrac32.
+\label{amb:general-crossed-powers}
+\end{align}
+The $c$ symbols carrying superscripts in these two equations are only
+coefficient labels for comparison; they are \emph{not} thirty-two
+independent parameters. The previously derived formulas express them
+in terms of \eqref{amb:thirteen-constants}. Before imposing the
+invariance equations, the displayed powers would give
+\begin{equation}
+(3+3+4)+2(4+3+4)=32
+\end{equation}
+coefficients. The invariance relations have rank nineteen, leaving
+\begin{equation}
+32-19=13=5+8.
+\end{equation}
+The differentiation proof is stronger than this count: it establishes
+that no additional higher powers or higher-order poles are missing
+from the finite list. The algebraic rank is an independent check of
+the explicit solution, not an assumption used to obtain it.
+
+\subsection{A pole can cancel from the complete form factors}
+
+Set all constants to zero except $c_0$. The even-sector solution reduces
+to
+\begin{align}
+E_1(x)&=\frac{c_0}{x},&\widetilde E_1(x)&=0,\notag\\*
+E_0(x)&=-\frac{c_0}{M_{D_1}^4}
+ \left(x+\frac{\Delta_{D_1\pi}\Delta_{D\pi}}x\right),&
+\delta\mathcal M_0(s)&=-\frac{2c_0}{M_{D_1}^4}(2s-\Sigma_0).
+\label{amb:pole-example}
+\end{align}
+All odd-sector functions and both other direct-channel shifts vanish.
+In the even $\mathcal F_A$ equation the crossed S-wave terms sum to
+\begin{equation}
+E_0(t)+E_0(u)=-\frac{c_0}{M_{D_1}^4}
+ \left[t+u+\Delta_{D_1\pi}\Delta_{D\pi}
+ \left(\frac1t+\frac1u\right)\right].
+\end{equation}
+The crossed longitudinal P-wave terms sum to
+\begin{align}
+&\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}
+ \frac{c_0}{t}
++\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}
+ \frac{c_0}{u}\notag\\*
+&\qquad=\frac{c_0}{M_{D_1}^4}
+ \left[2s-t-u+\Delta_{D_1\pi}\Delta_{D\pi}
+ \left(\frac1t+\frac1u\right)\right].
+\end{align}
+The poles cancel between these two lines. Their sum is
+$2c_0(2s-\Sigma_0)/M_{D_1}^4$, which cancels
+$\delta\mathcal M_0(s)$. For the even $\mathcal F_B$ equation, the
+remaining two contributions are
+\begin{align}
+E_0(u)-E_0(t)
+ &=-\frac{c_0}{M_{D_1}^4}
+ \left[u-t+\Delta_{D_1\pi}\Delta_{D\pi}
+ \left(\frac1u-\frac1t\right)\right].
+\end{align}
+\begin{align}
+&-\frac{t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}E_1(t)
++\frac{u(s-t)+\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}E_1(u)
+ \notag\\*
+ &\qquad=\frac{c_0}{M_{D_1}^4}
+ \left[u-t+\Delta_{D_1\pi}\Delta_{D\pi}
+ \left(\frac1u-\frac1t\right)\right].
+\end{align}
+They cancel identically as well. Thus regularity of the complete
+form factors alone would not remove this transformation. Requiring
+regular individual SVFs is a further condition, imposed next.

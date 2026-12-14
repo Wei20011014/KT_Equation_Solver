@@ -1,0 +1,288 @@
+\section{The even sector: derivation of the five-parameter freedom}
+\label{amb:even-sector}
+
+The two equations containing $E_0$, $E_1$, and $\widetilde E_1$
+must hold for all $s,t,u$ satisfying $s+t+u=\Sigma_0$. We first use
+the equation for $\delta\mathcal F_B^{(0)}$, because it contains no
+$s$-channel function. The argument below derives the possible functional
+forms by differentiation; no polynomial ansatz is imposed. Derivatives
+are taken on a connected open domain where the functions are smooth.
+The point $x=0$ need not belong to that domain, so possible poles at
+zero remain included at this stage.
+
+\subsection{The crossed longitudinal P wave}
+
+Eliminating $s=\Sigma_0-t-u$ in the equation for
+$\delta\mathcal F_B^{(0)}=0$ gives
+\begin{align}
+ 0={}&-\Biggl[
+ E_0(t)+\frac{\Sigma_0t-t^2+\Delta_{D_1\pi}\Delta_{D\pi}}
+ {M_{D_1}^4}E_1(t)
+ -\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}\widetilde E_1(t)
+ \Biggr]\notag\\*
+ &+\Biggl[
+ E_0(u)+\frac{\Sigma_0u-u^2+\Delta_{D_1\pi}\Delta_{D\pi}}
+ {M_{D_1}^4}E_1(u)
+ -\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}\widetilde E_1(u)
+ \Biggr]\notag\\*
+ &+\frac{2tu}{M_{D_1}^4}\bigl[E_1(t)-E_1(u)\bigr].
+ \label{amb:even-B-eliminated}
+\end{align}
+The first bracket depends only on $t$, and the second only on $u$.
+Their mixed derivatives vanish. For the remaining term,
+\begin{align}
+ \frac{\partial}{\partial u}
+ \bigl\{tu[E_1(t)-E_1(u)]\bigr\}
+ &=tE_1(t)-t\bigl[E_1(u)+uE_1'(u)\bigr],\notag\\*
+ \frac{\partial^2}{\partial t\,\partial u}
+ \bigl\{tu[E_1(t)-E_1(u)]\bigr\}
+ &=E_1(t)+tE_1'(t)-E_1(u)-uE_1'(u).
+ \label{amb:even-mixed-derivative-detail}
+\end{align}
+Thus the mixed derivative of \eqref{amb:even-B-eliminated} is
+\begin{equation}
+ 0=\frac{2}{M_{D_1}^4}
+ \left[
+ \frac{d}{dt}\bigl(tE_1(t)\bigr)
+ -\frac{d}{du}\bigl(uE_1(u)\bigr)
+ \right].
+ \label{amb:even-E1-derivative}
+\end{equation}
+Since $t$ and $u$ are independent after $s$ has been eliminated, the
+two derivatives must equal one constant, denoted $c_1$. Integrating
+once gives a second constant $c_0$:
+\begin{align}
+ \frac{d}{dx}\bigl(xE_1(x)\bigr)&=c_1,\notag\\*
+ xE_1(x)&=c_0+c_1x,\notag\\*
+ E_1(x)&=\frac{c_0}{x}+c_1.
+ \label{amb:even-E1-solution}
+\end{align}
+In particular, a simple pole has emerged from the differential
+equation. It has not been assumed or discarded.
+
+\subsection{The first integration constant from the S-wave equation}
+
+Substitute \eqref{amb:even-E1-solution} into
+\eqref{amb:even-B-eliminated}. The term mixing the two variables becomes
+\begin{equation}
+ \frac{2tu}{M_{D_1}^4}
+ \left[\frac{c_0}{t}+c_1-\frac{c_0}{u}-c_1\right]
+ =\frac{2c_0(u-t)}{M_{D_1}^4}.
+ \label{amb:even-mixed-term}
+\end{equation}
+The single-variable coefficient in the first bracket expands as
+\begin{align}
+ &\frac{\Sigma_0t-t^2+\Delta_{D_1\pi}\Delta_{D\pi}}
+ {M_{D_1}^4}\left(\frac{c_0}{t}+c_1\right)\notag\\*
+ &\qquad=
+ \frac{c_0}{M_{D_1}^4}
+ \left(\Sigma_0-t+\frac{\Delta_{D_1\pi}\Delta_{D\pi}}{t}\right)
+ +\frac{c_1}{M_{D_1}^4}
+ \left(\Sigma_0t-t^2+\Delta_{D_1\pi}\Delta_{D\pi}\right).
+ \label{amb:even-bracket-expansion}
+\end{align}
+The $u$ bracket has the identical expansion with $t$ replaced by $u$.
+The constants $c_0\Sigma_0/M_{D_1}^4$ and
+$c_1\Delta_{D_1\pi}\Delta_{D\pi}/M_{D_1}^4$ cancel between the
+brackets. Combining the remaining linear terms with
+\eqref{amb:even-mixed-term} leaves
+\begin{align}
+ 0={}&-\Biggl[
+ E_0(t)+\frac{c_0}{M_{D_1}^4}
+ \left(t+\frac{\Delta_{D_1\pi}\Delta_{D\pi}}{t}\right)
+ +\frac{c_1}{M_{D_1}^4}(\Sigma_0t-t^2)\notag\\*
+ &\hspace{22mm}
+ -\frac{\Delta_{D\pi}+t}{2M_{D_1}^2}\widetilde E_1(t)
+ \Biggr]\notag\\*
+ &+\Biggl[
+ E_0(u)+\frac{c_0}{M_{D_1}^4}
+ \left(u+\frac{\Delta_{D_1\pi}\Delta_{D\pi}}{u}\right)
+ +\frac{c_1}{M_{D_1}^4}(\Sigma_0u-u^2)\notag\\*
+ &\hspace{22mm}
+ -\frac{\Delta_{D\pi}+u}{2M_{D_1}^2}\widetilde E_1(u)
+ \Biggr].
+ \label{amb:even-B-separated}
+\end{align}
+Each bracket must therefore equal a constant $b_0$:
+\begin{align}
+ E_0(x)
+ &+\frac{c_0}{M_{D_1}^4}
+ \left(x+\frac{\Delta_{D_1\pi}\Delta_{D\pi}}{x}\right)
+ +\frac{c_1}{M_{D_1}^4}(\Sigma_0x-x^2)\notag\\*
+ &-\frac{\Delta_{D\pi}+x}{2M_{D_1}^2}\widetilde E_1(x)
+ =b_0.
+ \label{amb:even-b0}
+\end{align}
+Solving this equation for $E_0$ gives
+\begin{align}
+ E_0(x)={}&b_0
+ -\frac{c_0}{M_{D_1}^4}
+ \left(x+\frac{\Delta_{D_1\pi}\Delta_{D\pi}}{x}\right)
+ -\frac{c_1}{M_{D_1}^4}(\Sigma_0x-x^2)\notag\\*
+ &+\frac{\Delta_{D\pi}+x}{2M_{D_1}^2}\widetilde E_1(x).
+ \label{amb:even-E0-before-transverse}
+\end{align}
+
+\subsection{Determining the transverse P wave}
+
+Next insert \eqref{amb:even-E1-solution} and
+\eqref{amb:even-E0-before-transverse} into
+$\delta\mathcal F_A^{(0)}=0$. For its $t$ contribution, the terms
+proportional to $c_0$ and $c_1$ reduce separately to
+\begin{align}
+ &-\frac{c_0}{M_{D_1}^4}
+ \left(t+\frac{\Delta_{D_1\pi}\Delta_{D\pi}}{t}\right)
+ +\frac{c_0}{M_{D_1}^4}
+ \left(s-u+\frac{\Delta_{D_1\pi}\Delta_{D\pi}}{t}\right)\notag\\*
+ &\qquad=\frac{c_0}{M_{D_1}^4}(2s-\Sigma_0),\notag\\*
+ &-\frac{c_1}{M_{D_1}^4}(\Sigma_0t-t^2)
+ +\frac{c_1}{M_{D_1}^4}
+ \bigl[t(s-u)+\Delta_{D_1\pi}\Delta_{D\pi}\bigr]\notag\\*
+ &\qquad=\frac{c_1}{M_{D_1}^4}
+ \bigl[\Delta_{D_1\pi}\Delta_{D\pi}-2tu\bigr].
+ \label{amb:even-A-coefficient-reduction}
+\end{align}
+Here $s-t-u=2s-\Sigma_0$ and
+$t(s-u)-\Sigma_0t+t^2=-2tu$ have been used. The transverse
+coefficient is
+\begin{equation}
+ \frac{\Delta_{D\pi}+t}{2M_{D_1}^2}
+ -\frac{\Delta_{D\pi}-3t}{2M_{D_1}^2}
+ =\frac{2t}{M_{D_1}^2}.
+ \label{amb:even-A-transverse-coefficient}
+\end{equation}
+The $u$ contribution gives the same two scalar terms and
+$2u\widetilde E_1(u)/M_{D_1}^2$. Consequently the complete equation is
+\begin{align}
+ 0={}&\delta\mathcal M_0(s)+2b_0
+ +\frac{2c_0}{M_{D_1}^4}(2s-\Sigma_0)\notag\\*
+ &+\frac{2c_1}{M_{D_1}^4}
+   \bigl[\Delta_{D_1\pi}\Delta_{D\pi}-2tu\bigr]
+ +\frac{2}{M_{D_1}^2}
+   \bigl[t\widetilde E_1(t)+u\widetilde E_1(u)\bigr].
+ \label{amb:even-A-reduced}
+\end{align}
+
+Hold $s$ fixed and write $u=\Sigma_0-s-t$, so that $du/dt=-1$.
+Differentiating \eqref{amb:even-A-reduced} along this line removes
+$\delta\mathcal M_0(s)$ and all other terms depending only on $s$:
+\begin{align}
+ 0={}&-\frac{4c_1}{M_{D_1}^4}(u-t)
+ +\frac{2}{M_{D_1}^2}
+ \left[
+ \frac{d}{dt}\bigl(t\widetilde E_1(t)\bigr)
+ -\frac{d}{du}\bigl(u\widetilde E_1(u)\bigr)
+ \right],\notag\\*
+ \frac{d}{dt}\bigl(t\widetilde E_1(t)\bigr)
+ +\frac{2c_1t}{M_{D_1}^2}
+ &\ =\frac{d}{du}\bigl(u\widetilde E_1(u)\bigr)
+ +\frac{2c_1u}{M_{D_1}^2}.
+ \label{amb:even-transverse-derivative}
+\end{align}
+The identity holds on every fixed-$s$ line. Allowing $s$ to vary
+therefore gives independent $t$ and $u$, so the two sides equal a
+constant $e_1$. One further integration introduces $e_0$:
+\begin{align}
+ \frac{d}{dx}\bigl(x\widetilde E_1(x)\bigr)
+ &=e_1-\frac{2c_1x}{M_{D_1}^2},\notag\\*
+ x\widetilde E_1(x)
+ &=e_0+e_1x-\frac{c_1x^2}{M_{D_1}^2},\notag\\*
+ \widetilde E_1(x)
+ &=\frac{e_0}{x}+e_1-\frac{c_1x}{M_{D_1}^2}.
+ \label{amb:even-transverse-solution}
+\end{align}
+
+\subsection{Explicit S-wave and direct-channel shifts}
+
+Substitution of \eqref{amb:even-transverse-solution} into
+\eqref{amb:even-E0-before-transverse} gives the fully expanded result
+\begin{align}
+ E_0(x)={}&
+ \left[
+ \frac{\Delta_{D\pi}e_0}{2M_{D_1}^2}
+ -\frac{c_0\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}
+ \right]\frac1x\notag\\*
+ &+b_0+\frac{e_0+\Delta_{D\pi}e_1}{2M_{D_1}^2}\notag\\*
+ &+\left[
+ \frac{e_1}{2M_{D_1}^2}
+ -\frac{c_0+c_1\Sigma_0+c_1\Delta_{D\pi}/2}{M_{D_1}^4}
+ \right]x
+ +\frac{c_1x^2}{2M_{D_1}^4}.
+ \label{amb:even-E0-solution}
+\end{align}
+The possible residues in $E_0$, $E_1$, and $\widetilde E_1$ are thus
+correlated. They cannot be chosen independently.
+
+To determine $\delta\mathcal M_0$, first evaluate the transverse sum:
+\begin{align}
+ t\widetilde E_1(t)+u\widetilde E_1(u)
+ &=2e_0+e_1(t+u)-\frac{c_1}{M_{D_1}^2}(t^2+u^2)\notag\\*
+ &=2e_0+e_1(\Sigma_0-s)
+ -\frac{c_1}{M_{D_1}^2}\bigl[(\Sigma_0-s)^2-2tu\bigr].
+ \label{amb:even-transverse-sum}
+\end{align}
+The terms involving $tu$ in \eqref{amb:even-A-reduced} now cancel
+explicitly:
+\begin{align}
+ &\frac{2c_1}{M_{D_1}^4}
+ \bigl[\Delta_{D_1\pi}\Delta_{D\pi}-2tu\bigr]
+ -\frac{2c_1}{M_{D_1}^4}
+ \bigl[(\Sigma_0-s)^2-2tu\bigr]\notag\\*
+ &\qquad=
+ \frac{2c_1\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}
+ -\frac{2c_1(\Sigma_0-s)^2}{M_{D_1}^4}.
+ \label{amb:even-tu-cancellation}
+\end{align}
+What remains depends only on $s$, as required. Solving for the direct
+shift yields
+\begin{align}
+ \delta\mathcal M_0(s)={}&-2b_0
+ -\frac{2c_0}{M_{D_1}^4}(2s-\Sigma_0)
+ -\frac{2c_1\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\notag\\*
+ &-\frac{4e_0}{M_{D_1}^2}
+ -\frac{2e_1}{M_{D_1}^2}(\Sigma_0-s)
+ +\frac{2c_1}{M_{D_1}^4}(\Sigma_0-s)^2.
+ \label{amb:even-M0-solution}
+\end{align}
+In powers of the original variable $s$, the same expression is
+\begin{align}
+ \delta\mathcal M_0(s)={}&
+ -2b_0+\frac{2c_0\Sigma_0}{M_{D_1}^4}
+ -\frac{2c_1\Delta_{D_1\pi}\Delta_{D\pi}}{M_{D_1}^4}\notag\\*
+ &-\frac{4e_0}{M_{D_1}^2}
+ -\frac{2e_1\Sigma_0}{M_{D_1}^2}
+ +\frac{2c_1\Sigma_0^2}{M_{D_1}^4}\notag\\*
+ &+\left[
+ \frac{2e_1}{M_{D_1}^2}
+ -\frac{4c_0+4c_1\Sigma_0}{M_{D_1}^4}
+ \right]s
+ +\frac{2c_1}{M_{D_1}^4}s^2.
+ \label{amb:even-M0-expanded}
+\end{align}
+
+\subsection{Completeness and independence}
+
+Equations~\eqref{amb:even-E1-solution},
+\eqref{amb:even-transverse-solution},
+\eqref{amb:even-E0-solution}, and
+\eqref{amb:even-M0-solution} contain precisely the five constants
+\begin{equation}
+ c_0,\qquad c_1,\qquad b_0,\qquad e_0,\qquad e_1.
+ \label{amb:even-five-constants}
+\end{equation}
+Every solution of the two even-sector invariance equations was forced
+into these forms by the preceding differentiations and integrations.
+Conversely, substituting these expressions into
+\eqref{amb:even-B-separated} makes both brackets equal to $b_0$,
+and substitution into \eqref{amb:even-A-reduced} vanishes by
+\eqref{amb:even-tu-cancellation} and
+\eqref{amb:even-M0-solution}. Thus every choice of the five constants
+does give an allowed shift; no additional constraint remains.
+
+The five directions are independent. If all four shifts vanish
+identically, $E_1=0$ first implies $c_0=c_1=0$.
+Then $\widetilde E_1=0$ implies $e_0=e_1=0$, and $E_0=0$ implies
+$b_0=0$. The even-sector ambiguity therefore has dimension five.
+Requiring each individual function to be regular at zero would impose
+further conditions on this family; that restriction has not yet been
+made.
